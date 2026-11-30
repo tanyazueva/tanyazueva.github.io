@@ -14,7 +14,7 @@ import hashlib
 
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
-SITE_URL = "https://tanyazueva.github.io"  # после покупки домена поменять на https://tanyazueva.com
+SITE_URL = "https://tanyazu.com"  # свой домен (куплен в Cloudflare); файл CNAME в корне должен совпадать
 
 CASES = [
     # slug, название в чипсе (ru, en), группа
