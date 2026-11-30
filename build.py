@@ -89,7 +89,8 @@ def head(title: str, description: str, path: str, lang: str, prefix: str, image:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Manrope:wght@400;500;600;700&family=Roboto+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/css/tokens.css">
-<link rel="stylesheet" href="{prefix}assets/css/site.css">""" + (f'\n<script src="{prefix}assets/js/lightbox.js" defer></script>' if path.startswith("cases/") else "")
+<link rel="stylesheet" href="{prefix}assets/css/site.css">
+<script data-goatcounter="https://tanyazu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>""" +(f'\n<script src="{prefix}assets/js/lightbox.js" defer></script>' if path.startswith("cases/") else "")
 
 
 def header(lang: str, path: str, prefix: str, pages: str) -> str:
