@@ -205,6 +205,23 @@ def build() -> None:
         out.write_text(html, encoding="utf-8")
         print("built", rel)
 
+    # У папки кейсов нет своей страницы: /cases/ и /en/cases/ ведут на главную к блоку проектов
+    for home in ("", "en/"):
+        target = f"{SITE_URL}/{home}#projects"
+        out = ROOT / home / "cases" / "index.html"
+        out.write_text(f"""<!doctype html>
+<html lang="{"en" if home else "ru"}">
+<meta charset="utf-8">
+<title>{T["en" if home else "ru"]["name"]}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{SITE_URL}/{home}">
+<meta http-equiv="refresh" content="0; url=../#projects">
+<script>location.replace("../#projects")</script>
+<a href="../#projects">{target}</a>
+</html>
+""", encoding="utf-8")
+        print("built", out.relative_to(ROOT), "(переход на главную)")
+
 
 if __name__ == "__main__":
     build()
