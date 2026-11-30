@@ -15,6 +15,10 @@ import hashlib
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 SITE_URL = "https://tanyazu.com"  # свой домен (куплен в Cloudflare); файл CNAME в корне должен совпадать
+# Яндекс Метрика: номер счётчика из metrika.yandex.ru. Пустая строка — Метрика не подключается.
+# Вебвизор, карта кликов и переходы по внешним ссылкам включены. Счёт только на tanyazu.com,
+# чтобы локальное превью не попадало в статистику.
+YM_ID = "114785993"
 
 CASES = [
     # slug, название в чипсе (ru, en), группа
@@ -56,6 +60,74 @@ def flag_en(active: bool) -> str:
     return f'<svg viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fe"><rect width="20" height="20" rx="10"/></clipPath></defs><g{"" if active else ' opacity=".55"'}><g clip-path="url(#fe)"><rect width="20" height="20" fill="#012169"/><path d="M-1.67-1.67 21.67 21.67M21.67-1.67-1.67 21.67" stroke="#fff" stroke-width="4"/><path d="M-1.67-1.67 21.67 21.67M21.67-1.67-1.67 21.67" stroke="#C8102E" stroke-width="1.33"/><path d="M10 0v20M0 10h20" stroke="#fff" stroke-width="6.67"/><path d="M10 0v20M0 10h20" stroke="#C8102E" stroke-width="4"/></g><circle cx="10" cy="10" r="9.5" fill="none" stroke="#fff"/></g></svg>'
 
 
+# --- Статистика (GoatCounter) ---
+# Подписи кликов по-русски, в скобках язык страницы: «Контакт: Telegram (EN)».
+# data-goatcounter-title дублирует подпись, иначе счётчик берёт в заголовок HTML ссылки (SVG-иконки).
+LINK_NAMES = {  # внешние ссылки в кейсах: домен → как назвать в статистике
+    "apps.apple.com": "App Store",
+    "play.google.com": "Google Play",
+    "forbes.kz": "статья Forbes",
+    "pana-asia.kz": "сайт Pana",
+}
+
+
+def case_name(slug: str) -> str:
+    """Название кейса для статистики — всегда русское, чтобы RU и EN читались одинаково."""
+    for s, name_ru, _, _ in CASES:
+        if s == slug:
+            return name_ru.replace("&nbsp;", " ")
+    return slug
+
+
+def gc(name: str, lang: str = "") -> str:
+    """lang не передаём, когда язык уже есть в подписи (переключение языка)."""
+    label = f"{name} ({lang.upper()})" if lang else name
+    return f'data-goatcounter-click="{label}" data-goatcounter-title="{label}"'
+
+
+def track_links(html: str, lang: str, current: str) -> str:
+    """Размечает ссылки страницы: кейсы на главной, внешние ссылки в кейсах, PDF (резюме).
+    current — slug кейса или 'home'. Ссылки, уже размеченные вручную, не трогает."""
+    def _tag(m):
+        tag = m.group(0)
+        if "data-goatcounter-click" in tag:
+            return tag
+        href = re.search(r'href="([^"]*)"', tag)
+        if not href:
+            return tag
+        href = href.group(1)
+        cls = re.search(r'class="([^"]*)"', tag)
+        cls = cls.group(1).split() if cls else []
+        name = None
+        case = re.match(r"(?:\{\{P\}\})?cases/([\w-]+)\.html$", href)
+        if href.lower().split("?")[0].endswith(".pdf"):
+            name = "Резюме: открыли"
+        elif case and current == "home" and ({"feature", "project"} & set(cls)):
+            name = f"Кейс: {case_name(case.group(1))} — с главной"
+        elif href.startswith("http"):
+            host = re.sub(r"^www\.", "", href.split("/")[2])
+            where = case_name(current) if current != "home" else "главная"
+            name = f"Ссылка: {LINK_NAMES.get(host, host)} — {where}"
+        if not name:
+            return tag
+        return tag[:-1] + " " + gc(name, lang) + ">"
+    return re.sub(r"<a\b[^>]*>", _tag, html)
+
+def metrika() -> str:
+    if not YM_ID:
+        return ""
+    return f"""
+<script>
+if (location.hostname === "tanyazu.com") {{
+  (function(m,e,t,r,i,k,a){{m[i]=m[i]||function(){{(m[i].a=m[i].a||[]).push(arguments)}};m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {{ if (document.scripts[j].src === r) return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id={YM_ID}", "ym");
+  ym({YM_ID}, "init", {{ssr: true, webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true}});
+}}
+</script>"""
+
+
 def head(title: str, description: str, path: str, lang: str, prefix: str, image: str = "assets/img/og.png") -> str:
     """path — путь русской страницы ('' для главной, 'cases/x.html'); английская лежит в en/ + path."""
     t = T[lang]
@@ -90,7 +162,7 @@ def head(title: str, description: str, path: str, lang: str, prefix: str, image:
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Manrope:wght@400;500;600;700&family=Roboto+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/css/tokens.css">
 <link rel="stylesheet" href="{prefix}assets/css/site.css">
-<script data-goatcounter="https://tanyazu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>""" +(f'\n<script src="{prefix}assets/js/lightbox.js" defer></script>' if path.startswith("cases/") else "")
+<script data-goatcounter="https://tanyazu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>""" + metrika() +(f'\n<script src="{prefix}assets/js/lightbox.js" defer></script>' if path.startswith("cases/") else "")
 
 
 def header(lang: str, path: str, prefix: str, pages: str) -> str:
@@ -101,9 +173,9 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     en_href = prefix + "en/" + page
     if lang == "ru":
         ru = f'<span class="lang__item lang__item--active" aria-current="true">{flag_ru(True)}RU</span>'
-        en = f'<a class="lang__item" href="{en_href}" hreflang="en" lang="en" title="English version">{flag_en(False)}EN</a>'
+        en = f'<a class="lang__item" href="{en_href}" hreflang="en" lang="en" title="English version" {gc("Язык: RU → EN")}>{flag_en(False)}EN</a>'
     else:
-        ru = f'<a class="lang__item" href="{ru_href}" hreflang="ru" lang="ru" title="Русская версия">{flag_ru(False)}RU</a>'
+        ru = f'<a class="lang__item" href="{ru_href}" hreflang="ru" lang="ru" title="Русская версия" {gc("Язык: EN → RU")}>{flag_ru(False)}RU</a>'
         en = f'<span class="lang__item lang__item--active" aria-current="true">{flag_en(True)}EN</span>'
     return f"""<header class="site-header">
   <a class="site-header__name" href="{pages}index.html">{t["name"]}</a>
@@ -127,7 +199,7 @@ def footer(current: str, lang: str, prefix: str) -> str:
             if slug == current:
                 out.append(f'<span class="chip chip--current" aria-current="page">{name}</span>')
             else:
-                out.append(f'<a class="chip" href="{prefix}cases/{slug}.html">{name}</a>')
+                out.append(f'<a class="chip" href="{prefix}cases/{slug}.html" {gc(f"Кейс: {case_name(slug)} — из подвала", lang)}>{name}</a>')
         return "\n        ".join(out)
 
     projects = ""
@@ -150,9 +222,9 @@ def footer(current: str, lang: str, prefix: str) -> str:
     return f"""<footer class="footer">{projects}
   <div class="contacts">
     <ul class="contacts__list">
-      <li><a class="contact" href="https://t.me/worldofsea" target="_blank" rel="noopener" data-goatcounter-click="contact-telegram"><span class="contact__icon">{ICON_TG}</span><span><span class="contact__label">Telegram</span><span class="contact__value">@worldofsea</span></span></a></li>
-      <li><a class="contact" href="mailto:tzueva.work@gmail.com" data-goatcounter-click="contact-email"><span class="contact__icon">{ICON_MAIL}</span><span><span class="contact__label">{t["mail"]}</span><span class="contact__value">tzueva.work@gmail.com</span></span></a></li>
-      <li><a class="contact" href="tel:+79051173976" data-goatcounter-click="contact-phone"><span class="contact__icon">{ICON_PHONE}</span><span><span class="contact__label">{t["phone"]}</span><span class="contact__value">+7&nbsp;(905)&nbsp;117-39-76</span></span></a></li>
+      <li><a class="contact" href="https://t.me/worldofsea" target="_blank" rel="noopener" {gc("Контакт: Telegram", lang)}><span class="contact__icon">{ICON_TG}</span><span><span class="contact__label">Telegram</span><span class="contact__value">@worldofsea</span></span></a></li>
+      <li><a class="contact" href="mailto:tzueva.work@gmail.com" {gc("Контакт: почта", lang)}><span class="contact__icon">{ICON_MAIL}</span><span><span class="contact__label">{t["mail"]}</span><span class="contact__value">tzueva.work@gmail.com</span></span></a></li>
+      <li><a class="contact" href="tel:+79051173976" {gc("Контакт: телефон", lang)}><span class="contact__icon">{ICON_PHONE}</span><span><span class="contact__label">{t["phone"]}</span><span class="contact__value">+7&nbsp;(905)&nbsp;117-39-76</span></span></a></li>
     </ul>
     <p class="contacts__copy">{t["name"]} · 2026</p>
   </div>
@@ -188,6 +260,8 @@ def build() -> None:
             html,
         )
         html = html.replace("<!--HEADER-->", header(lang, path, prefix, pages))
+        fm = re.search(r"<!--FOOTER (\S+)-->", html)
+        html = track_links(html, lang, fm.group(1) if fm else "home")   # до подвала: его ссылки размечены в footer()
         html = re.sub(r"<!--FOOTER (\S+)-->", lambda m: footer(m.group(1), lang, pages), html)
         html = html.replace("{{P}}assets/", prefix + "assets/")
         html = html.replace("{{P}}", pages)
