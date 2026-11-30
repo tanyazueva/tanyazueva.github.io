@@ -59,8 +59,9 @@ def flag_en(active: bool) -> str:
 def head(title: str, description: str, path: str, lang: str, prefix: str, image: str = "assets/img/og.png") -> str:
     """path — путь русской страницы ('' для главной, 'cases/x.html'); английская лежит в en/ + path."""
     t = T[lang]
-    ru_url = SITE_URL + "/" + path
-    en_url = SITE_URL + "/en/" + path
+    clean = re.sub(r"\.html$", "", path)   # чистые адреса: /cases/ai, а не /cases/ai.html
+    ru_url = SITE_URL + "/" + clean
+    en_url = SITE_URL + "/en/" + clean
     url = en_url if lang == "en" else ru_url
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -157,6 +158,18 @@ def footer(current: str, lang: str, prefix: str) -> str:
 </footer>"""
 
 
+def clean_links(html: str) -> str:
+    """Внутренние ссылки без index.html и .html: ../index.html#x → ../#x, cases/ai.html → cases/ai.
+    GitHub Pages сам отдаёт cases/ai.html по адресу /cases/ai; для локального превью — serve.py."""
+    def _fix(m):
+        up, page, anchor = m.group(1), m.group(2), m.group(3) or ""
+        if page.endswith("index"):
+            target = up + page[: -len("index")]
+            return f'href="{target or "./"}{anchor}"'
+        return f'href="{up}{page}{anchor}"'
+    return re.sub(r'href="((?:\.\./)*)((?:en/)?(?:cases/[\w-]+|index))\.html(#[^"]*)?"', _fix, html)
+
+
 def build() -> None:
     pages = sorted(SRC.rglob("*.html"))
     for src in pages:
@@ -185,6 +198,7 @@ def build() -> None:
             v = hashlib.md5(f.read_bytes()).hexdigest()[:8]
             return f'{m.group(1)}="{m.group(2)}assets/{m.group(3)}?v={v}"'
         html = re.sub(r'(href|src)="((?:\.\./)*)assets/((?:css|js)/[^"?]+)"', _ver, html)
+        html = clean_links(html)
         out = ROOT / rel
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
