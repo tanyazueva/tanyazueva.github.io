@@ -22,7 +22,7 @@
 /* Вкладки экранов */
 .screens { display: flex; flex-direction: column; gap: 20px; }
 .screens__tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-.screens__tab { height: 32px; padding: 0 14px; border-radius: var(--r-pill); background: var(--card-raised); color: var(--ink); font: 400 14px/20px var(--sans); transition: background .2s, color .2s; }
+.screens__tab { height: 32px; padding: 0 14px; border-radius: var(--r-pill); background: var(--card-raised); color: var(--ink); font: var(--type-small); transition: background .2s, color .2s; }
 .screens__tab:hover { background: #313136; }
 .screens__tab[aria-selected="true"] { background: var(--ink); color: var(--bg); }
 .screens__frame { border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
@@ -39,8 +39,8 @@
 
 .callout { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--line); border-radius: var(--r-ml); padding: 24px; }
 .callout img { width: 24px; height: 24px; flex: none; }
-.callout h4 { font: 500 16px/22px var(--sans); }
-.callout p { font: 400 14px/20px var(--sans); color: var(--muted); margin-top: 4px; }
+.callout h4 { font: var(--type-body-medium); }
+.callout p { font: var(--type-small); color: var(--muted); margin-top: 4px; }
 
 @media (max-width: 1100px) {
   .rd-icons { grid-template-columns: 1fr; }

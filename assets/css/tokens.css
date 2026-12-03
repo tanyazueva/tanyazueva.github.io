@@ -28,35 +28,52 @@
   --serif: "Lora", Georgia, serif;
   --mono: "Roboto Mono", ui-monospace, monospace;
 
+  --type-heading-xl: 600 48px/58px var(--sans);
+  --type-number: 600 44px/52px var(--sans);
+  --type-heading-l: 600 32px/40px var(--sans);
+  --type-heading-m: 600 24px/32px var(--sans);
+  --type-heading-s: 600 20px/28px var(--sans);
+  --type-lead: 400 18px/26px var(--sans);
+  --type-text: 400 16px/24px var(--sans);
+  --type-body-medium: 500 16px/22px var(--sans);
+  --type-small: 400 14px/20px var(--sans);
+  --type-small-medium: 500 14px/20px var(--sans);
+  --type-caption: 400 13px/18px var(--sans);
+  --type-label-strong: 600 13px/18px var(--sans);
+  --type-micro: 500 12px/16px var(--sans);
+  --type-hero: 400 58px/68px var(--serif);
+  --type-hero-italic: italic 400 56px/62px var(--serif);
+  --type-hero-mobile: 400 38px/44px var(--serif);
+  --type-hero-mobile-italic: italic 400 34px/40px var(--serif);
+  --type-subtitle-italic: italic 400 28px/32px var(--serif);
+  --type-quote: italic 400 20px/26px var(--serif);
+  --type-ticker-mobile: italic 400 17px/22px var(--serif);
+  --type-note: italic 400 15px/17px var(--serif);
+  --type-code: 400 13px/21px var(--mono);
+
   --content: 1200px;
 }
 
-/* Стили текста FD/* */
-.t-h1 { font: 600 48px/58px var(--sans); letter-spacing: -0.01em; }
-.t-h2 { font: 600 32px/40px var(--sans); letter-spacing: -0.01em; }
-.t-h3 { font: 600 24px/32px var(--sans); }
-.t-h4 { font: 600 20px/28px var(--sans); }
-.t-heading { font: 600 20px/26px var(--sans); }
-.t-number { font: 600 44px/52px var(--sans); letter-spacing: -0.02em; }
-.t-text-l { font: 400 18px/26px var(--sans); }
-.t-text-l-m { font: 500 18px/24px var(--sans); }
-.t-text { font: 400 16px/24px var(--sans); }
-.t-body-m { font: 500 16px/22px var(--sans); }
-.t-text-s { font: 400 15px/22px var(--sans); }
-.t-text-s-m { font: 500 15px/22px var(--sans); }
-.t-text-s-sb { font: 600 15px/22px var(--sans); }
-.t-small { font: 400 14px/20px var(--sans); }
-.t-small-m { font: 500 14px/20px var(--sans); }
-.t-caption-s { font: 400 13px/18px var(--sans); }
-.t-label { font: 500 13px/18px var(--sans); }
-.t-micro { font: 500 11px/14px var(--sans); }
-.t-hero { font: 400 58px/68px var(--serif); }
-.t-display-i { font: italic 400 56px/62px var(--serif); }
-.t-subtitle-i { font: italic 400 32px/40px var(--serif); }
-.t-italic-m { font: italic 400 20px/26px var(--serif); }
-.t-quote { font: italic 400 22px/30px var(--serif); }
-.t-note { font: italic 400 15px/17px var(--serif); }
-.t-code { font: 400 13px/21px var(--mono); }
+/* Типографика портфолио */
+.t-h1 { font: var(--type-heading-xl); letter-spacing: -0.01em; }
+.t-h2 { font: var(--type-heading-l); letter-spacing: -0.01em; }
+.t-h3 { font: var(--type-heading-m); }
+.t-h4 { font: var(--type-heading-s); }
+.t-number { font: var(--type-number); letter-spacing: -0.02em; }
+.t-text-l { font: var(--type-lead); }
+.t-text { font: var(--type-text); }
+.t-body-m { font: var(--type-body-medium); }
+.t-small { font: var(--type-small); }
+.t-small-m { font: var(--type-small-medium); }
+.t-caption-s { font: var(--type-caption); }
+.t-label-sb { font: var(--type-label-strong); }
+.t-micro { font: var(--type-micro); }
+.t-hero { font: var(--type-hero); }
+.t-display-i { font: var(--type-hero-italic); }
+.t-subtitle-i { font: var(--type-subtitle-italic); }
+.t-italic-m { font: var(--type-quote); }
+.t-note { font: var(--type-note); }
+.t-code { font: var(--type-code); }
 
 .c-ink { color: var(--ink); }
 .c-soft { color: var(--ink-soft); }
@@ -64,17 +81,9 @@
 .c-accent { color: var(--accent); }
 
 @media (max-width: 760px) {
-  .t-h1 { font: 600 32px/38px var(--sans); }
-  .t-h2 { font: 600 24px/30px var(--sans); letter-spacing: -0.02em; }
-  .t-h3 { font: 600 24px/32px var(--sans); }
-  .t-number { font: 600 32px/38px var(--sans); }
-  .t-text-l { font: 400 16px/24px var(--sans); }
-  .t-text-l-m { font: 500 16px/22px var(--sans); }
-  .t-text { font: 400 15px/22px var(--sans); }
-  .t-body-m { font: 500 15px/22px var(--sans); }
-  .t-hero { font: 400 38px/44px var(--serif); }
-  .t-subtitle-i { font: italic 400 28px/32px var(--serif); }
-  .t-quote { font: italic 400 18px/26px var(--serif); }
-  .t-italic-m { font: italic 400 17px/22px var(--serif); }
-  .t-note { font: italic 400 13px/15px var(--serif); }
+  .t-h1, .t-number { font: var(--type-heading-l); letter-spacing: -0.01em; }
+  .t-h2 { font: var(--type-heading-m); letter-spacing: 0; }
+  .t-text-l { font: var(--type-text); }
+  .t-hero { font: var(--type-hero-mobile); }
+  .t-display-i { font: var(--type-hero-mobile-italic); }
 }

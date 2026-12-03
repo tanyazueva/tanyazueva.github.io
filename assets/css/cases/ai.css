@@ -15,8 +15,8 @@
 .ai-preview__body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
 .ai-preview__refs { display: flex; gap: 8px; }
 .ai-preview__refs img { width: 48px; height: 48px; border-radius: var(--r-sm); }
-.ai-preview__model { font: 500 16px/22px var(--sans); }
-.ai-preview__prompt { font: 400 14px/20px var(--sans); color: var(--muted); }
+.ai-preview__model { font: var(--type-body-medium); }
+.ai-preview__prompt { font: var(--type-small); color: var(--muted); }
 
 /* «Что пошло не так»: сетка 2×2, последняя плашка — по центру */
 .ai-args-2 { grid-template-columns: repeat(2, 1fr); }
