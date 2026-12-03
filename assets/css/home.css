@@ -115,9 +115,9 @@
     align-items: center;
     padding: 0 10px 0 8px;
   }
-  .feature { height: 66px; border-radius: 14px; background: rgba(255, 255, 255, .03); }
+  .feature { min-height: 66px; border-radius: 14px; background: rgba(255, 255, 255, .03); }
   .feature__sticker, .project__sticker { position: static; justify-self: center; }
-  .feature__sticker { width: 63px; }
+  .feature__sticker { width: 63px; height: 58px; object-fit: contain; }
   .feature__note, .project__ordinal { display: none; }
   .feature__title { display: block; padding: 8px 6px 8px 0; font: var(--type-small); }
   .project-arrow { display: block; color: #bbb7af; font: var(--type-body-medium); }
