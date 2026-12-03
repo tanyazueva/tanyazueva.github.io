@@ -1,0 +1,48 @@
+.ds-icons-section { gap: 24px; }
+
+.ds-icons {
+  display: grid;
+  gap: 24px;
+}
+
+.ds-icons__comparison {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 32px));
+  justify-content: center;
+  gap: 24px;
+  padding: 34px 40px;
+  border-radius: var(--r-ml);
+}
+
+.ds-icons__pair {
+  display: grid;
+  grid-template-rows: 32px 16px 32px;
+  place-items: center;
+  gap: 6px;
+}
+
+.ds-icons__old { opacity: .76; }
+
+.ds-icons__examples {
+  display: grid;
+  gap: 12px;
+}
+
+.ds-icons__example {
+  display: grid;
+  justify-items: center;
+  background: var(--card-raised);
+  border-radius: var(--r-ml);
+}
+
+.ds-icons__example .visual { max-width: 508px; }
+
+@media (max-width: 760px) {
+  .ds-icons__comparison {
+    gap: 7px;
+    padding: 22px 12px;
+    border-radius: var(--r-m);
+  }
+
+  .ds-icons__example { border-radius: var(--r-m); }
+}

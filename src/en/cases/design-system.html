@@ -3,6 +3,7 @@
 <head>
 <!--HEAD New design system&nbsp;— Tanya Zueva|One design system for iOS, Android and Web instead of&nbsp;17&nbsp;libraries: an&nbsp;audit, components for the redesign, icons, layer naming and a&nbsp;process without branches in&nbsp;Figma|cases/design-system.html-->
 <link rel="stylesheet" href="{{P}}assets/css/case.css">
+<link rel="stylesheet" href="{{P}}assets/css/cases/design-system.css">
 </head>
 <body>
 <div class="wrap">
@@ -87,7 +88,7 @@
       </div>
     </section>
 
-    <section class="card">
+    <section class="card ds-icons-section" id="icons">
       <div class="section__head">
         <p class="eyebrow">03 · Icons</p>
         <div class="title-block">
@@ -95,12 +96,52 @@
           <p>The icons varied in&nbsp;style and stroke weight. I&nbsp;redrew 213&nbsp;icons and wrote a&nbsp;guide with 53&nbsp;rules&nbsp;— stroke weight, gaps, corner radii, three sizes matched to&nbsp;font weight. With&nbsp;it, even Claude can draw new icons 😳</p>
         </div>
       </div>
-      <div class="icons-row">
-        <div class="visual-col">
-          <img class="visual" src="{{P}}assets/img/ds_fav_en.png" width="508" height="58" alt="The “Favorites” icon in&nbsp;three sizes next to&nbsp;text">
-          <img class="visual" src="{{P}}assets/img/ds_set.png" width="508" height="90" alt="Set of&nbsp;redrawn icons">
+      <div class="ds-icons">
+        <div class="ds-icons__comparison" role="img" aria-label="Before and after: old icons in&nbsp;mixed styles and new ones in&nbsp;a&nbsp;single style">
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-rocket.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-rocket.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-post.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-post.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-send.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-send.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-bell.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-bell.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-chat.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-chat.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-share.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-share.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="{{P}}assets/img/design-system/old-smile.svg" width="32" height="32" alt="">
+            <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="{{P}}assets/img/design-system/new-smile.svg" width="32" height="32" alt="">
+          </div>
         </div>
-        <img class="visual" src="{{P}}assets/img/ds_ba_en.png" width="588" height="160" alt="Before and after: old icons in&nbsp;mixed styles and new ones in&nbsp;a&nbsp;single style">
+        <div class="ds-icons__examples">
+          <div class="ds-icons__example">
+            <img class="visual" src="{{P}}assets/img/ds_set.png" width="508" height="90" alt="Set of&nbsp;redrawn icons">
+          </div>
+          <div class="ds-icons__example">
+            <img class="visual" src="{{P}}assets/img/ds_fav_en.png" width="508" height="58" alt="The “Favorites” icon in&nbsp;three sizes next to&nbsp;text">
+          </div>
+        </div>
       </div>
     </section>
 

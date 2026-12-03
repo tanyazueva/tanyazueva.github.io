@@ -40,6 +40,7 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../assets/css/case.css?v=a940e6f2">
+<link rel="stylesheet" href="../assets/css/cases/design-system.css?v=c9da881b">
 </head>
 <body>
 <div class="wrap">
@@ -130,7 +131,7 @@ if (location.hostname === "tanyazu.com") {
       </div>
     </section>
 
-    <section class="card">
+    <section class="card ds-icons-section" id="icons">
       <div class="section__head">
         <p class="eyebrow">03 · Иконки</p>
         <div class="title-block">
@@ -138,12 +139,52 @@ if (location.hostname === "tanyazu.com") {
           <p>Иконки были разные по&nbsp;стилю и&nbsp;толщине. Я перерисовала 213&nbsp;иконок и&nbsp;описала гайд: 53&nbsp;правила&nbsp;— толщина, зазоры, радиусы, три размера под&nbsp;толщину шрифта. По&nbsp;нему новые иконки может рисовать даже Claude 😳</p>
         </div>
       </div>
-      <div class="icons-row">
-        <div class="visual-col">
-          <img class="visual" src="../assets/img/ds_fav.png" width="508" height="58" alt="Иконка «Избранное» в&nbsp;трёх размерах рядом с&nbsp;текстом">
-          <img class="visual" src="../assets/img/ds_set.png" width="508" height="90" alt="Набор перерисованных иконок">
+      <div class="ds-icons">
+        <div class="ds-icons__comparison" role="img" aria-label="Было и&nbsp;стало: старые иконки разного стиля и&nbsp;новые в&nbsp;едином стиле">
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-rocket.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-rocket.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-post.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-post.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-send.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-send.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-bell.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-bell.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-chat.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-chat.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-share.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-share.svg" width="32" height="32" alt="">
+          </div>
+          <div class="ds-icons__pair">
+            <img class="ds-icons__old" src="../assets/img/design-system/old-smile.svg" width="32" height="32" alt="">
+            <img src="../assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+            <img src="../assets/img/design-system/new-smile.svg" width="32" height="32" alt="">
+          </div>
         </div>
-        <img class="visual" src="../assets/img/ds_ba.png" width="588" height="160" alt="Было и&nbsp;стало: старые иконки разного стиля и&nbsp;новые в&nbsp;едином стиле">
+        <div class="ds-icons__examples">
+          <div class="ds-icons__example">
+            <img class="visual" src="../assets/img/ds_set.png" width="508" height="90" alt="Набор перерисованных иконок">
+          </div>
+          <div class="ds-icons__example">
+            <img class="visual" src="../assets/img/ds_fav.png" width="508" height="58" alt="Иконка «Избранное» в&nbsp;трёх размерах рядом с&nbsp;текстом">
+          </div>
+        </div>
       </div>
     </section>
 
