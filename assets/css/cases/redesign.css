@@ -8,9 +8,37 @@
 .ba__handle { position: absolute; top: 50%; left: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: #fff; color: #141414; box-shadow: 0 4px 16px rgba(0, 0, 0, .35); display: flex; align-items: center; justify-content: center; }
 .ba__handle svg { width: 20px; height: 20px; flex: none; }
 .ba:has(.ba__range:focus-visible) .ba__handle { outline: 2px solid var(--accent); outline-offset: 3px; }
-.ba__label { position: absolute; bottom: 24px; padding: 10px 20px; border-radius: var(--r-pill); font: 600 18px/25px var(--sans); pointer-events: none; }
-.ba__label--before { left: 24px; background: var(--accent); color: #fff; }
-.ba__label--after { right: 24px; background: var(--accent); color: #fff; }
+.ba[data-ba-full] .ba__line { visibility: hidden; }
+.ba[data-ba-full]:has(.ba__range:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+.ba__label {
+  position: absolute;
+  bottom: 24px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+  color: #fff;
+  font: 600 18px/25px var(--sans);
+}
+.ba__label--before { left: 24px; }
+.ba__label--after { right: 24px; }
+.ba__label[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.ba__label:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 2px var(--bg); }
+.ba__label:active { filter: brightness(.92); }
+
+@media (hover: hover) and (pointer: fine) {
+  .ba__label:hover { filter: brightness(1.09); }
+  .ba__label:hover:active { filter: brightness(.92); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ba__label { transition: transform .16s ease-out, filter .16s ease-out; }
+  .ba__label:active { transform: scale(.97); }
+  @media (hover: hover) and (pointer: fine) {
+    .ba__label:hover { transform: translateY(-3px); }
+    .ba__label:hover:active { transform: scale(.97); }
+  }
+}
 
 /* Карточки */
 .rd-main { gap: 40px; }
