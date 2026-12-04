@@ -3,6 +3,7 @@
 <head>
 <!--HEAD Tanya Zueva&nbsp;— Product Designer|Senior Product Designer. I&nbsp;bring order to&nbsp;chaos: product redesigns, design systems, UX writing and&nbsp;AI in&nbsp;the design process|-->
 <link rel="stylesheet" href="{{P}}assets/css/home.css">
+<link rel="stylesheet" href="{{P}}assets/css/home-art.css">
 </head>
 <body class="home">
 <div class="wrap wrap--wide">
@@ -11,19 +12,12 @@
 
 <main>
   <section class="wrap wrap--wide hero" id="about">
-    <div class="hero__text">
-      <h1 class="hero__title">Product designer&nbsp;—<br>bringing <em>order</em><br>to&nbsp;chaos</h1>
-      <p class="hero__sub t-text-l c-muted">Currently in&nbsp;charge of&nbsp;design for the entire BAZAR product</p>
+    <div class="hero-art" role="img" aria-label="Tanya holds a paper banner reading “Job needed”">
+      <!--HERO-ART-->
     </div>
-    <div class="collage" aria-label="About me">
-      <img class="sticker collage__item collage__photo" src="{{P}}assets/img/photo_en.png" width="254" height="284" alt="Photo of&nbsp;Tanya with the caption “Hi, I’m Tanya”">
-      <button class="collage__item collage__video video-trigger" type="button" aria-haspopup="dialog" aria-controls="about-video" data-goatcounter-click="Видео: открыли (EN)" data-goatcounter-title="Видео: открыли (EN)">
-        <img class="sticker" src="{{P}}assets/img/video_en.png" width="231" height="231" alt="Video: 80&nbsp;seconds about me">
-      </button>
-      <img class="collage__item collage__ux" src="{{P}}assets/img/ux.png" width="218" height="116" alt="UX writing">
-      <img class="collage__item collage__years" src="{{P}}assets/img/years_en.png" width="388" height="132" alt="5&nbsp;years in&nbsp;product design">
-      <img class="collage__item collage__ds4" src="{{P}}assets/img/ds4_en.png" width="378" height="127" alt="4&nbsp;design systems from scratch">
-      <img class="collage__item collage__claude" src="{{P}}assets/img/claude.png" width="340" height="124" alt="Claude Code × Figma MCP">
+    <div class="hero__text">
+      <h1 class="hero__title">Tanya Zueva</h1>
+      <p class="hero__role">Senior product designer</p>
     </div>
   </section>
 
@@ -53,6 +47,28 @@
       </div>
     </div>
   </div>
+
+  <section class="wrap wrap--wide" aria-labelledby="about-video-heading">
+    <div class="about-video">
+      <div class="about-video__text">
+        <h2 id="about-video-heading">Who you’ll work with</h2>
+        <p>A minute about me</p>
+      </div>
+      <div class="about-video__action">
+        <picture class="about-video__arrow" aria-hidden="true">
+          <source media="(max-width: 760px)" srcset="{{P}}assets/img/home-v2/video-arrow-mobile.svg">
+          <img src="{{P}}assets/img/home-v2/video-arrow.svg" width="317" height="81" alt="">
+        </picture>
+        <button class="about-video__trigger video-trigger" type="button" aria-label="Watch the video about me" aria-haspopup="dialog" aria-controls="about-video" data-goatcounter-click="Видео: открыли (EN)" data-goatcounter-title="Видео: открыли (EN)">
+          <img class="about-video__photo" src="{{P}}assets/img/home-v2/video-photo.png" width="1784" height="1522" alt="" loading="lazy">
+          <picture class="about-video__play" aria-hidden="true">
+            <source media="(max-width: 760px)" srcset="{{P}}assets/img/home-v2/video-play-mobile.svg">
+            <img src="{{P}}assets/img/home-v2/video-play.svg" alt="">
+          </picture>
+        </button>
+      </div>
+    </div>
+  </section>
 
   <section class="wrap wrap--wide projects" id="projects">
     <div class="bazar">
@@ -121,7 +137,7 @@
   </section>
 </main>
 
-<dialog class="modal video-modal" id="about-video" aria-label="Video: 80&nbsp;seconds about me">
+<dialog class="modal video-modal" id="about-video" aria-label="Video about me">
   <div class="modal__box">
     <button class="modal__close video-modal__close" type="button" aria-label="Close video">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>

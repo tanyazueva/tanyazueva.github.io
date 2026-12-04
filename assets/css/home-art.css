@@ -1,0 +1,56 @@
+/* Слои бумажного коллажа: координаты внутри монтажной области для двух размеров. */
+.hero-art { position: relative; inline-size: min(100%, 458px); aspect-ratio: 458 / 420; translate: -9.484px 0; }
+.hero-art__layer { position: absolute; display: block; }
+.hero-art__layer img { width: 100%; height: 100%; max-width: none; }
+.hero-art__arm-left img, .hero-art__hand-left img, .hero-art__hand-right img { transform: scaleX(-1); }
+
+.hero-art__torso-base { left: 43.3586%; top: 60.1546%; width: 12.9485%; height: 15.9574%; }
+.hero-art__arm-left { left: 8.5942%; top: 31.3336%; width: 27.3157%; height: 55.8995%; }
+.hero-art__arm-right { left: 63.9344%; top: 31.3346%; width: 27.4607%; height: 56.3831%; }
+.hero-art__shirt { left: 20.9214%; top: 68.1814%; width: 56.5828%; height: 31.8181%; }
+.hero-art__portrait { left: 8.6072%; top: 2.7838%; width: 96.1369%; height: 139.78%; mask: url(../img/home-v2/portrait-mask.svg) 40.5317% 33.1047% / 29.0254% 29.5779% no-repeat; }
+.hero-art__hand-right { left: 81.3183%; top: 31.3352%; width: 5.0552%; height: 5.9962%; }
+.hero-art__hand-left { left: 12.3188%; top: 32.6892%; width: 4.4343%; height: 5.8026%; }
+.hero-art__letter-ru-1 { left: 13.125%; top: 11.2135%; width: 8.4245%; height: 14.4116%; }
+.hero-art__letter-ru-2 { left: 22.2325%; top: 11.9485%; width: 11.5711%; height: 16.4302%; }
+.hero-art__letter-ru-3 { left: 34.0141%; top: 10.8372%; width: 5.157%; height: 17.7076%; }
+.hero-art__letter-ru-4 { left: 45.4093%; top: 9.3428%; width: 5.4492%; height: 17.4897%; }
+.hero-art__letter-ru-5 { left: 50.1932%; top: 7.6056%; width: 7.3315%; height: 17.7301%; }
+.hero-art__letter-ru-6 { left: 51.0951%; top: 17.9147%; width: 6.5763%; height: 2.78%; }
+.hero-art__letter-ru-7 { left: 58.2497%; top: 7.948%; width: 6.9394%; height: 17.4371%; }
+.hero-art__letter-ru-8 { left: 65.731%; top: 8.7461%; width: 6.85%; height: 16.4039%; }
+.hero-art__letter-ru-9 { left: 72.3454%; top: 7.9884%; width: 9.1147%; height: 2.5429%; }
+.hero-art__letter-ru-10 { left: 76.2224%; top: 7.6552%; width: 2.1023%; height: 16.2509%; }
+.hero-art__letter-ru-11 { left: 79.4996%; top: 7.5309%; width: 7.435%; height: 16.7624%; }
+.hero-art__hat-red { left: 36.2072%; top: 29.4719%; width: 29.3661%; height: 20.7815%; }
+.hero-art__hat-band { left: 35.4303%; top: 47.0726%; width: 31.3099%; height: 6.3615%; }
+.hero-art__hat-pompom { left: 60.7104%; top: 37.5304%; width: 7.0018%; height: 7.21%; }
+.hero-art__paper { left: -0.0001%; top: -1.1905%; width: 100%; height: 37.8571%; }
+.hero-art__lettering-en { left: 6.3317%; top: 6.1905%; width: 87.2434%; height: 22.9692%; }
+
+@media (max-width: 760px) {
+  .hero-art { inline-size: min(100%, 350.235px); aspect-ratio: 350.235 / 320; translate: .117px 0; }
+  .hero-art__torso-base { left: 43.3581%; top: 60.6325%; width: 12.9484%; height: 16.0162%; }
+  .hero-art__arm-left { left: 8.5929%; top: 31.7069%; width: 27.3159%; height: 56.105%; }
+  .hero-art__arm-right { left: 63.9348%; top: 31.708%; width: 27.4607%; height: 56.5903%; }
+  .hero-art__shirt { left: 20.9214%; top: 68.6887%; width: 56.5829%; height: 31.935%; }
+  .hero-art__portrait { left: 8.6049%; top: 3.0498%; width: 96.1372%; height: 140.2941%; mask: url(../img/home-v2/portrait-mask-mobile.svg) 40.5315% 33.1048% / 29.0265% 29.5778% no-repeat; }
+  .hero-art__hand-right { left: 81.3162%; top: 31.7066%; width: 5.0552%; height: 6.0181%; }
+  .hero-art__hand-left { left: 12.3188%; top: 33.0661%; width: 4.4345%; height: 5.8241%; }
+  .hero-art__letter-ru-1 { left: 13.1249%; top: 11.5118%; width: 8.4245%; height: 14.4646%; }
+  .hero-art__letter-ru-2 { left: 22.2324%; top: 12.2509%; width: 11.5711%; height: 16.4906%; }
+  .hero-art__letter-ru-3 { left: 34.0141%; top: 11.136%; width: 5.157%; height: 17.7727%; }
+  .hero-art__letter-ru-4 { left: 45.4087%; top: 9.635%; width: 5.4492%; height: 17.554%; }
+  .hero-art__letter-ru-5 { left: 50.1923%; top: 7.8921%; width: 7.3315%; height: 17.7953%; }
+  .hero-art__letter-ru-6 { left: 51.0958%; top: 18.239%; width: 6.5763%; height: 2.7902%; }
+  .hero-art__letter-ru-7 { left: 58.2491%; top: 8.2336%; width: 6.9394%; height: 17.5012%; }
+  .hero-art__letter-ru-8 { left: 65.7316%; top: 9.0371%; width: 6.85%; height: 16.4642%; }
+  .hero-art__letter-ru-9 { left: 72.3455%; top: 8.2736%; width: 9.1147%; height: 2.5522%; }
+  .hero-art__letter-ru-10 { left: 76.2235%; top: 7.9413%; width: 2.1023%; height: 16.3107%; }
+  .hero-art__letter-ru-11 { left: 79.4981%; top: 7.8163%; width: 7.435%; height: 16.824%; }
+  .hero-art__hat-red { left: 36.206%; top: 29.8374%; width: 29.366%; height: 20.8578%; }
+  .hero-art__hat-band { left: 35.4291%; top: 47.5028%; width: 31.3099%; height: 6.3848%; }
+  .hero-art__hat-pompom { left: 60.7091%; top: 37.9255%; width: 7.0018%; height: 7.2365%; }
+  .hero-art__paper { left: 0.0008%; top: -0.9387%; width: 100%; height: 37.9962%; }
+  .hero-art__lettering-en { left: 6.3327%; top: 6.4693%; width: 87.2434%; height: 23.0536%; }
+}

@@ -1,23 +1,90 @@
 /* Главная */
+.home {
+  --home-primary: #fff;
+  --home-secondary: rgba(255, 255, 255, .72);
+  background: #121212;
+}
+
+.home > .wrap:first-child { padding-top: 2px; }
 .home main { display: flex; flex-direction: column; gap: 48px; padding-top: 48px; }
 
-/* Hero */
-.hero { display: flex; align-items: center; justify-content: space-between; min-height: 405px; padding-top: 40px; padding-bottom: 40px; gap: 29px; }
-.hero__text { display: flex; flex-direction: column; gap: 16px; max-width: 529px; flex: none; }
-.hero__title { font: var(--type-hero); }
-.hero__title em { font: var(--type-hero-italic); }
+/* Шапка */
+.home .site-header__name { display: inline-flex; align-items: center; gap: 12px; }
+.home .site-header__logo { width: 40px; }
+.home .lang__item { padding: 6px 12px 6px 10px; }
+.home .lang__item--active { background: var(--card); }
 
-.collage { position: relative; width: 754px; height: 325px; flex: none; }
-.collage__item { position: absolute; max-width: none; }
-.collage__photo  { left: 165px; top: 48px;  width: 250px; }
-.collage__ux     { left: 24px;  top: 186px; width: 218px; }
-.collage__years  { left: 47px;  top: -3px;  width: 363px; }
-.collage__ds4    { left: 388px; top: 7px;   width: 336px; }
-.collage__claude { left: 422px; top: 100px; width: 340px; }
-.collage__photo:hover, .collage__video:hover { z-index: 5; }  /* бейджи без наведения: они не ссылки */
+/* Вводная */
+.hero { display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center; }
+.hero__text { display: grid; justify-items: center; gap: 12px; }
+.hero__title { font: 600 39px/53px var(--sans); color: var(--home-primary); }
+.hero__role { font: 400 17px/23px var(--sans); color: var(--home-secondary); }
 
 /* Сферы */
-.spheres { padding-bottom: 40px; }
+.spheres { padding-block: 20px; }
+.spheres .marquee { mask-image: none; }
+.spheres .marquee__item { font: 400 17px/23px var(--sans); color: var(--home-secondary); }
+
+/* Видео обо мне */
+.about-video {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 15.2439% 60px;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-video__text { display: grid; gap: 12px; }
+.about-video__text h2 { font: 600 31px/42px var(--sans); color: var(--home-primary); }
+.about-video__text p { font: 400 17px/23px var(--sans); color: var(--home-secondary); }
+.about-video__action { flex: none; }
+.about-video__trigger {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(220px, 25vw, 320px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 5.333px solid var(--home-primary);
+  border-radius: 50%;
+  background: var(--sticker-ink);
+  box-shadow: 0 24.889px 24.889px rgba(0, 0, 0, .55);
+}
+
+.about-video__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-video__trigger::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 -7.111px 10.667px rgba(0, 0, 0, .25), inset 0 3.556px 1.778px rgba(255, 255, 255, .28);
+  pointer-events: none;
+  content: "";
+}
+
+.about-video__play { position: relative; z-index: 1; }
+.about-video__arrow {
+  position: absolute;
+  left: 45.66%;
+  top: 217.48px;
+  width: min(24.133%, 316.617px);
+  transform: translate(-50%, -50%) rotate(-8.74deg);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .about-video__play { transition: transform .2s ease-out; }
+  .about-video__trigger:hover .about-video__play,
+  .about-video__trigger:focus-visible .about-video__play { transform: scale(1.1); }
+}
 
 /* Проекты */
 .projects { display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 24px; }
@@ -86,8 +153,6 @@
 
 /* Планшет */
 @media (max-width: 1360px) {
-  .hero { flex-direction: column; align-items: flex-start; gap: 40px; }
-  .collage { align-self: center; }
   .bazar { flex-direction: column; align-items: flex-start; padding-bottom: 96px; }
   .bazar__features { width: 100%; max-width: none; margin: 16px 0 0; }
   .earlier { flex-direction: column; align-items: flex-start; }
@@ -97,22 +162,39 @@
 
 /* Мобильная главная */
 @media (max-width: 760px) {
-  .home main { gap: 20px; padding-top: 38px; }
-  .hero { min-height: 0; padding-top: 0; padding-bottom: 0; gap: 10px; }
-  .hero__text { width: 100%; max-width: none; gap: 10px; }
-  .hero__title { font: 400 clamp(28px, 9.74vw, 38px)/1.158 var(--serif); }
-  .hero__title em { font: italic 400 clamp(26px, 8.72vw, 34px)/1.176 var(--serif); }
-  .hero__sub { font: var(--type-text); }
+  .home { background: var(--bg); }
+  .home > .wrap:first-child { padding-top: 0; }
+  .home .site-header__logo { width: 32px; }
+  .home main { gap: 40px; padding-top: 40px; }
+  .hero { padding-block: 20px; }
+  .hero__title { font: var(--type-heading-xl); letter-spacing: -.01em; color: var(--ink); }
+  .hero__role { font: var(--type-text); color: var(--ink-soft); }
 
-  .collage { width: min(100%, 350px); height: auto; aspect-ratio: 350 / 240; }
-  .collage__photo { left: 10%; top: 14%; width: 46%; transform: rotate(-18deg); }
-  .collage__photo:hover { transform: rotate(-18deg) scale(1.1); }
-  .collage__ux { left: -2%; top: 50%; width: 32%; }
-  .collage__years { left: 24%; top: -2%; width: 66%; }
-  .collage__ds4 { left: 50%; top: 66%; width: 51%; }
-  .collage__claude { left: 13%; top: 81%; width: 63%; transform: rotate(-8deg); }
+  .spheres { padding-block: 0; }
+  .spheres .marquee__item { font: var(--type-ticker-mobile); color: var(--ink); }
 
-  .spheres { padding-bottom: 0; }
+  .about-video {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 20px 0;
+    border-bottom: 0;
+  }
+  .about-video__action { position: relative; display: flex; justify-content: flex-end; }
+  .about-video__trigger {
+    width: min(240px, 72%);
+    border-width: 4px;
+    box-shadow: 0 18.667px 18.667px rgba(0, 0, 0, .55);
+  }
+  .about-video__trigger::after {
+    box-shadow: inset 0 -5.333px 8px rgba(0, 0, 0, .25), inset 0 2.667px 1.333px rgba(255, 255, 255, .28);
+  }
+  .about-video__arrow {
+    left: max(40px, calc(100% - 301px));
+    top: 40.21px;
+    width: min(134.849px, 41%);
+    transform: translate(-50%, -50%) rotate(42.01deg);
+  }
   .projects { gap: 20px; }
   .bazar, .earlier { padding: 20px; gap: 16px; border-radius: 26px; }
   .bazar {
@@ -163,27 +245,14 @@
   .home .contacts::before { position: absolute; top: 0; inset-inline: -20px; border-top: 1px solid var(--line); content: ""; }
 }
 
-/* Видео «80 секунд обо мне» */
-.video-trigger { padding: 0; border: 0; background: none; cursor: pointer; border-radius: 50%; }
-.video-trigger img { width: 100%; max-width: none; }
-.video-trigger:hover .sticker, .video-trigger:focus-visible .sticker { transform: scale(1.1); }
-.collage__video { left: 340px; top: 135px; width: 226px; }
-/* окно видео: общий вид окна и крестика — в site.css (.modal, .modal__close) */
+/* Окно видео */
 .video-modal { width: min(1100px, calc(100vw - 168px)); }
 .video-modal__video { display: block; width: 100%; height: auto; max-height: calc(100vh - 80px); border-radius: var(--r-l); background: #000; }
 @media (max-width: 760px) {
-  .collage__video { left: 42%; top: 21%; width: 51%; }
   .video-modal { width: calc(100vw - 24px); }
   .video-modal__video { border-radius: var(--r-m); }
 }
 
-/* Английская версия: стикеры с английским текстом длиннее русских */
-html[lang="en"] .collage__years { width: 388px; }
-html[lang="en"] .collage__ds4   { left: 376px; width: 378px; }
-@media (max-width: 760px) {
-  html[lang="en"] .collage__years { left: 23%; width: 69%; }
-  html[lang="en"] .collage__ds4   { left: 47%; width: 55%; }
-}
 /* английские подписи под стикерами БАЗАР — свои отступы (русские стали однострочными) */
 html[lang="en"] .feature__note--redesign { left: 47px; }
 html[lang="en"] .feature__note--ds       { left: -13px; }

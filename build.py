@@ -171,19 +171,64 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     page = path or "index.html"
     ru_href = prefix + page
     en_href = prefix + "en/" + page
+    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/mandarin-logo.png" width="40" height="40" alt="">' if not path else ""
+    ru_flag = flag_ru(lang == "ru") if path else ""
+    en_flag = flag_en(lang == "en") if path else ""
     if lang == "ru":
-        ru = f'<span class="lang__item lang__item--active" aria-current="true">{flag_ru(True)}RU</span>'
-        en = f'<a class="lang__item" href="{en_href}" hreflang="en" lang="en" title="English version" {gc("Язык: RU → EN")}>{flag_en(False)}EN</a>'
+        ru = f'<span class="lang__item lang__item--active" aria-current="true">{ru_flag}RU</span>'
+        en = f'<a class="lang__item" href="{en_href}" hreflang="en" lang="en" title="English version" {gc("Язык: RU → EN")}>{en_flag}EN</a>'
     else:
-        ru = f'<a class="lang__item" href="{ru_href}" hreflang="ru" lang="ru" title="Русская версия" {gc("Язык: EN → RU")}>{flag_ru(False)}RU</a>'
-        en = f'<span class="lang__item lang__item--active" aria-current="true">{flag_en(True)}EN</span>'
+        ru = f'<a class="lang__item" href="{ru_href}" hreflang="ru" lang="ru" title="Русская версия" {gc("Язык: EN → RU")}>{ru_flag}RU</a>'
+        en = f'<span class="lang__item lang__item--active" aria-current="true">{en_flag}EN</span>'
     return f"""<header class="site-header">
-  <a class="site-header__name" href="{pages}index.html">{t["name"]}</a>
+  <a class="site-header__name" href="{pages}index.html">{logo}{t["name"]}</a>
   <div class="lang" role="group" aria-label="{t["lang"]}">
     {ru}
     {en}
   </div>
 </header>"""
+
+
+def home_hero_art(lang: str, prefix: str) -> str:
+    """Слои оригинального коллажа из Figma в порядке наложения."""
+    layers = (
+        ("torso-base", "torso-base.png", "torso-base-mobile.png"),
+        ("arm-left", "arm-left.png", "arm-left-mobile.png"),
+        ("arm-right", "arm-right.png", "arm-right-mobile.png"),
+        ("shirt", "shirt.png", "shirt-mobile.png"),
+        ("portrait", "portrait.png"),
+        ("hat-red", "hat-red.png", "hat-red-mobile.png"),
+        ("hat-band", "hat-band.png", "hat-band-mobile.png"),
+        ("hat-pompom", "hat-pompom.png", "hat-pompom-mobile.png"),
+        ("paper", "paper.png", "paper-mobile.png"),
+        ("letter-ru-1", "letter-ru-1.svg", "letter-ru-1-mobile.svg"),
+        ("letter-ru-2", "letter-ru-2.svg", "letter-ru-2-mobile.svg"),
+        ("letter-ru-3", "letter-ru-3.svg", "letter-ru-3-mobile.svg"),
+        ("letter-ru-4", "letter-ru-4.svg", "letter-ru-4-mobile.svg"),
+        ("letter-ru-5", "letter-ru-5.svg", "letter-ru-5-mobile.svg"),
+        ("letter-ru-6", "letter-ru-6.svg", "letter-ru-6-mobile.svg"),
+        ("letter-ru-7", "letter-ru-7.svg", "letter-ru-7-mobile.svg"),
+        ("letter-ru-8", "letter-ru-8.svg", "letter-ru-8-mobile.svg"),
+        ("letter-ru-9", "letter-ru-9.svg", "letter-ru-9-mobile.svg"),
+        ("letter-ru-10", "letter-ru-10.svg", "letter-ru-10-mobile.svg"),
+        ("letter-ru-11", "letter-ru-11.svg", "letter-ru-11-mobile.svg"),
+        ("lettering-en", "lettering-en.svg"),
+        ("hand-right", "hand-right.png"),
+        ("hand-left", "hand-left.png"),
+    )
+    base = prefix + "assets/img/home-v2/"
+    out = []
+    for name, desktop, *mobile in layers:
+        if (name.startswith("letter-ru-") and lang != "ru") or (name == "lettering-en" and lang != "en"):
+            continue
+        cls = f"hero-art__layer hero-art__{name}"
+        img = f'<img src="{base}{desktop}" alt="" draggable="false">'
+        if mobile:
+            source = f'<source media="(max-width: 760px)" srcset="{base}{mobile[0]}">'
+            out.append(f'<picture class="{cls}">{source}{img}</picture>')
+        else:
+            out.append(f'<span class="{cls}">{img}</span>')
+    return "\n      ".join(out)
 
 
 def footer(current: str, lang: str, prefix: str) -> str:
@@ -260,6 +305,8 @@ def build() -> None:
             html,
         )
         html = html.replace("<!--HEADER-->", header(lang, path, prefix, pages))
+        if "<!--HERO-ART-->" in html:
+            html = html.replace("<!--HERO-ART-->", home_hero_art(lang, prefix))
         fm = re.search(r"<!--FOOTER (\S+)-->", html)
         html = track_links(html, lang, fm.group(1) if fm else "home")   # до подвала: его ссылки размечены в footer()
         html = re.sub(r"<!--FOOTER (\S+)-->", lambda m: footer(m.group(1), lang, pages), html)

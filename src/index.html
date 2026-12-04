@@ -3,6 +3,7 @@
 <head>
 <!--HEAD Таня Зуева&nbsp;— Product Designer|Senior Product Designer. Навожу порядок в&nbsp;хаосе: редизайн продукта, дизайн-системы, UX writing и&nbsp;ИИ в&nbsp;дизайн-процессе|-->
 <link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/home-art.css">
 </head>
 <body class="home">
 <div class="wrap wrap--wide">
@@ -11,19 +12,12 @@
 
 <main>
   <section class="wrap wrap--wide hero" id="about">
-    <div class="hero__text">
-      <h1 class="hero__title">Product designer&nbsp;—<br>навожу <em>порядок</em><br>в&nbsp;хаосе</h1>
-      <p class="hero__sub t-text-l c-muted">Сейчас отвечаю за&nbsp;дизайн всего продукта в&nbsp;БАЗАР</p>
+    <div class="hero-art" role="img" aria-label="Таня держит бумажный плакат «Ищу работу»">
+      <!--HERO-ART-->
     </div>
-    <div class="collage" aria-label="Обо&nbsp;мне">
-      <img class="sticker collage__item collage__photo" src="assets/img/photo.png" width="250" height="279" alt="Фото Тани с&nbsp;подписью «Привет, я Таня»">
-      <button class="collage__item collage__video video-trigger" type="button" aria-haspopup="dialog" aria-controls="about-video" data-goatcounter-click="Видео: открыли (RU)" data-goatcounter-title="Видео: открыли (RU)">
-        <img class="sticker" src="assets/img/video.png" width="226" height="226" alt="Видео: 80&nbsp;секунд обо&nbsp;мне">
-      </button>
-      <img class="collage__item collage__ux" src="assets/img/ux.png" width="218" height="116" alt="UX writing">
-      <img class="collage__item collage__years" src="assets/img/years.png" width="363" height="127" alt="5&nbsp;лет в&nbsp;продуктовом дизайне">
-      <img class="collage__item collage__ds4" src="assets/img/ds4.png" width="336" height="119" alt="4&nbsp;дизайн-системы с&nbsp;нуля">
-      <img class="collage__item collage__claude" src="assets/img/claude.png" width="340" height="124" alt="Claude Code × Figma MCP">
+    <div class="hero__text">
+      <h1 class="hero__title">Таня Зуева</h1>
+      <p class="hero__role">Senior product designer</p>
     </div>
   </section>
 
@@ -53,6 +47,28 @@
       </div>
     </div>
   </div>
+
+  <section class="wrap wrap--wide" aria-labelledby="about-video-heading">
+    <div class="about-video">
+      <div class="about-video__text">
+        <h2 id="about-video-heading">С кем предстоит работать</h2>
+        <p>Минуточка обо мне</p>
+      </div>
+      <div class="about-video__action">
+        <picture class="about-video__arrow" aria-hidden="true">
+          <source media="(max-width: 760px)" srcset="assets/img/home-v2/video-arrow-mobile.svg">
+          <img src="assets/img/home-v2/video-arrow.svg" width="317" height="81" alt="">
+        </picture>
+        <button class="about-video__trigger video-trigger" type="button" aria-label="Смотреть видео обо мне" aria-haspopup="dialog" aria-controls="about-video" data-goatcounter-click="Видео: открыли (RU)" data-goatcounter-title="Видео: открыли (RU)">
+          <img class="about-video__photo" src="assets/img/home-v2/video-photo.png" width="1784" height="1522" alt="" loading="lazy">
+          <picture class="about-video__play" aria-hidden="true">
+            <source media="(max-width: 760px)" srcset="assets/img/home-v2/video-play-mobile.svg">
+            <img src="assets/img/home-v2/video-play.svg" alt="">
+          </picture>
+        </button>
+      </div>
+    </div>
+  </section>
 
   <section class="wrap wrap--wide projects" id="projects">
     <div class="bazar">
@@ -121,7 +137,7 @@
   </section>
 </main>
 
-<dialog class="modal video-modal" id="about-video" aria-label="Видео: 80&nbsp;секунд обо&nbsp;мне">
+<dialog class="modal video-modal" id="about-video" aria-label="Видео обо&nbsp;мне">
   <div class="modal__box">
     <button class="modal__close video-modal__close" type="button" aria-label="Закрыть видео">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
