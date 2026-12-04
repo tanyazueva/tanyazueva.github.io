@@ -47,26 +47,42 @@
 
 .earlier {
   display: flex; align-items: center; gap: 40px;
-  padding: 24px 40px 64px 32px;
+  padding: 32px 40px 32px 32px;
   border: 1px solid var(--line); border-radius: var(--r-xl);
 }
 .earlier__title { font: var(--type-subtitle-italic); width: 178px; flex: none; }
-.earlier__list { display: flex; justify-content: space-between; flex: 1; max-width: 1020px; margin-left: auto; }
-.project { position: relative; display: block; width: 210px; height: 100px; }
+.earlier__list { flex: 1; max-width: 1050px; margin-left: auto; }
+.project { position: relative; }
 .project__sticker { position: absolute; max-width: none; }
-.project__sticker--sandyq  { left: -12px; top: -5px; width: 234px; }
-.project__sticker--daladev { left: 40px;  top: -4px; width: 130px; }
-.project__sticker--chayla  { left: 41px;  top: -4px; width: 128px; }
-.project__sticker--pana    { left: 1px;   top: 5px;  width: 208px; }
-.project__sticker--taza    { left: 43px;  top: -1px; width: 124px; }
+.project__sticker--sandyq  { top: -5px; --project-art-width: 234px; }
+.project__sticker--daladev { top: -4px; --project-art-width: 130px; }
+.project__sticker--chayla  { top: -4px; --project-art-width: 128px; }
+.project__sticker--pana    { top: 5px;  --project-art-width: 208px; }
+.project__sticker--taza    { top: -1px; --project-art-width: 124px; }
 .project__index {
-  position: absolute; left: 0; right: 0; top: 108px;
   display: flex; flex-direction: column; align-items: center; gap: 4px;
-  font: var(--type-caption); color: var(--ink);
+  font: var(--type-small-medium); color: var(--ink);
 }
-.project__ordinal { font: var(--type-micro); color: var(--muted); }
+.project__description { color: #bbb7af; }
 
-.feature__title, .project__description, .project-arrow { display: none; }
+.feature__title, .project-arrow { display: none; }
+
+@media (min-width: 761px) {
+  .earlier__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .project { display: grid; grid-template-rows: 100px auto; row-gap: 20px; height: 100%; }
+  .project__sticker {
+    left: 50%;
+    translate: -50% 0;
+    width: min(var(--project-art-width), 112%);
+  }
+  .project__index { grid-row: 2; text-align: center; }
+  .project__description { font: var(--type-micro); }
+  .project__description-line { display: block; }
+}
+
+@media (min-width: 1361px) {
+  .earlier__list { margin-right: -30px; }
+}
 
 /* Планшет */
 @media (max-width: 1360px) {
@@ -74,7 +90,7 @@
   .collage { align-self: center; }
   .bazar { flex-direction: column; align-items: flex-start; padding-bottom: 96px; }
   .bazar__features { width: 100%; max-width: none; margin: 16px 0 0; }
-  .earlier { flex-direction: column; align-items: flex-start; padding-bottom: 72px; }
+  .earlier { flex-direction: column; align-items: flex-start; }
   .earlier__title { width: auto; }
   .earlier__list { width: 100%; max-width: none; margin: 0; }
 }
@@ -118,7 +134,7 @@
   .feature { min-height: 66px; border-radius: 14px; background: rgba(255, 255, 255, .03); }
   .feature__sticker, .project__sticker { position: static; justify-self: center; }
   .feature__sticker { width: 63px; height: 58px; object-fit: contain; }
-  .feature__note, .project__ordinal { display: none; }
+  .feature__note { display: none; }
   .feature__title { display: block; padding: 8px 6px 8px 0; font: var(--type-small); }
   .project-arrow { display: block; color: #bbb7af; font: var(--type-body-medium); }
   .feature:hover, .project:hover { background: rgba(255, 255, 255, .06); }
@@ -135,8 +151,7 @@
   .project__sticker--sandyq { width: 94px; }
   .project__sticker--pana { width: 93px; }
   .project__sticker--daladev, .project__sticker--chayla, .project__sticker--taza { width: 66px; }
-  .project__index { position: static; align-items: flex-start; gap: 3px; font: var(--type-small); }
-  .project__description { display: block; color: #bbb7af; }
+  .project__index { align-items: flex-start; gap: 3px; font: var(--type-small); }
 }
 
 /* Подвал главной: без линии над контактами, отступы как в макете (48 + 32) */
