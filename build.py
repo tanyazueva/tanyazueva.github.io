@@ -135,6 +135,7 @@ def head(title: str, description: str, path: str, lang: str, prefix: str, image:
     ru_url = SITE_URL + "/" + clean
     en_url = SITE_URL + "/en/" + clean
     url = en_url if lang == "en" else ru_url
+    icon_version = hashlib.md5((ROOT / "favicon.ico").read_bytes()).hexdigest()[:8]
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -153,10 +154,10 @@ def head(title: str, description: str, path: str, lang: str, prefix: str, image:
 <meta property="og:image" content="{SITE_URL}/{image}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f0f11">
-<link rel="icon" href="{prefix}favicon.ico" sizes="48x48">
-<link rel="icon" href="{prefix}assets/img/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="{prefix}assets/img/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="{prefix}assets/img/apple-touch-icon.png">
+<link rel="icon" href="{prefix}favicon.ico?v={icon_version}" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{prefix}assets/img/favicon-32.png?v={icon_version}" type="image/png" sizes="32x32">
+<link rel="icon" href="{prefix}assets/img/favicon-192.png?v={icon_version}" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{prefix}assets/img/apple-touch-icon.png?v={icon_version}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Manrope:wght@400;500;600;700&family=Roboto+Mono&display=swap" rel="stylesheet">
