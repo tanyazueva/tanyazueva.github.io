@@ -10,7 +10,6 @@
 
 /* Шапка */
 .home .site-header__name { display: inline-flex; align-items: center; gap: 12px; }
-.home .site-header__logo { width: 40px; }
 .home .lang__item { padding: 6px 12px 6px 10px; }
 .home .lang__item--active { background: var(--card); }
 
@@ -164,7 +163,6 @@
 @media (max-width: 760px) {
   .home { background: var(--bg); }
   .home > .wrap:first-child { padding-top: 0; }
-  .home .site-header__logo { width: 32px; }
   .home main { gap: 40px; padding-top: 40px; }
   .hero { padding-block: 20px; }
   .hero__title { font: var(--type-heading-xl); letter-spacing: -.01em; color: var(--ink); }
