@@ -28,14 +28,15 @@
 
 /* Графика и исходные референсы. */
 .ai-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-.ai-preview { margin: 0; flex: none; width: 308px; align-self: flex-start; border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
-.ai-preview__art { display: grid; place-items: center; height: 218px; background: #fff; }
+.ai-preview { margin: 0; flex: none; width: 308px; align-self: flex-start; background: #2a2a2a; border-radius: var(--r-l); overflow: hidden; }
+.ai-preview__art { display: grid; place-items: center; height: 218px; background: var(--sticker-lime); }
 .ai-preview__art img, .ai-preview__refs img { object-fit: contain; }
 .ai-preview__body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
 .ai-preview__refs { display: flex; gap: 8px; }
-.ai-preview__refs span { display: grid; place-items: center; width: 48px; height: 48px; background: #fff; border-radius: var(--r-sm); overflow: hidden; }
+.ai-preview__refs span { display: grid; place-items: center; width: 48px; height: 48px; background: var(--sticker-lime); border-radius: var(--r-sm); overflow: hidden; }
 .ai-preview__model { font: var(--ai-body-medium); }
 .ai-preview__prompt { font: var(--ai-body); color: var(--muted); }
+.ai-case .lightbox__img[src$="/sticker-art.png"] { background: var(--sticker-lime); }
 
 .ai-args-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ai-args-2 .arg:last-child { justify-content: center; }
