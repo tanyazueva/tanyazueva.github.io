@@ -174,8 +174,8 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     page = path or "index.html"
     ru_href = prefix + page
     en_href = prefix + "en/" + page
-    compact_header = not path or path in ("cases/redpolitika.html", "cases/redesign.html")
-    logo_file = "mandarin-logo.png" if path else "mandarin-logo-128.webp"
+    compact_header = not path or path in ("cases/redpolitika.html", "cases/redesign.html", "cases/ai.html")
+    logo_file = "mandarin-logo-128.webp" if path in ("", "cases/ai.html") else "mandarin-logo.png"
     logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/{logo_file}" width="32" height="32" alt="">' if compact_header else ""
     ru_flag = "" if compact_header else flag_ru(lang == "ru")
     en_flag = "" if compact_header else flag_en(lang == "en")
@@ -270,7 +270,7 @@ def footer(current: str, lang: str, prefix: str, asset_prefix: str) -> str:
     </div>
   </nav>"""
     telegram, mail, phone = ICON_TG, ICON_MAIL, ICON_PHONE
-    if current in ("redpolitika", "redesign"):
+    if current in ("redpolitika", "redesign", "ai"):
         base = f"{asset_prefix}assets/img/redpolitika/rp_ic_"
         telegram = f'<img src="{base}telegram.svg" width="20" height="20" alt="">'
         mail = f'<img src="{base}mail.svg" width="20" height="20" alt="">'

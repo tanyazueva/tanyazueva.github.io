@@ -1,36 +1,58 @@
-/* Кейс «ИИ в команде»: только то, чего нет в case.css */
+/* Кейс «AI в команде», поверх общего шаблона кейсов. */
+.ai-case {
+  --ai-title-xl: 600 39px/53px var(--sans);
+  --ai-title-l: 600 31px/42px var(--sans);
+  --ai-title-m: 600 23px/31px var(--sans);
+  --ai-body: 400 17px/23px var(--sans);
+  --ai-body-medium: 500 17px/23px var(--sans);
+}
 
-/* В разделах этого кейса между шапкой раздела и доводами 24px (а не 32) */
+.ai-case .site-header__name { display: flex; align-items: center; gap: 12px; }
+.ai-case .lang__item--active { background: var(--card); }
+.ai-case .case-top { padding-top: 16px; padding-bottom: 40px; }
+.case--ai { padding-top: 20px; }
+.case--ai .t-h1 { font: var(--ai-title-xl); letter-spacing: 0; }
+.case--ai .t-h2, .case--ai .tile__num { font: var(--ai-title-l); letter-spacing: 0; }
+.case--ai .t-h3 { font: var(--ai-title-m); }
+.case--ai .tag { border: 0; background: #fff; color: #121212; font: 600 13px/19px var(--sans); }
+.case--ai .title-block .sub,
+.case--ai .section__head .title-block p,
+.case--ai .block > p,
+.case--ai .tile p,
+.case--ai .done__item p,
+.case--ai .arg p { font: var(--ai-body); }
+.case--ai .done__item h3, .case--ai .arg h3 { font: var(--ai-body-medium); }
+.case--ai .eyebrow { font: 400 13px/19px var(--sans); color: rgba(255, 255, 255, .58); }
 .case--ai .sections .card:not(.card--row) { gap: 24px; }
+.ai-ico { display: flex; align-items: center; justify-content: center; background: var(--line); }
 
-/* Иконки в «Где помогает ИИ»: подложка fd/line, иконка 24px */
-.ai-ico { display: flex; align-items: center; justify-content: center; background: var(--line); color: var(--ink); }
-.ai-ico svg { width: 24px; height: 24px; }
-.case--ai .done { grid-auto-rows: minmax(66px, auto); }
-
-/* Раздел «Графика»: текст слева, превью картинки справа */
+/* Графика и исходные референсы. */
 .ai-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
 .ai-preview { margin: 0; flex: none; width: 308px; align-self: flex-start; border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
-.ai-preview > img { width: 100%; }
+.ai-preview__art { display: grid; place-items: center; height: 218px; background: #fff; }
+.ai-preview__art img, .ai-preview__refs img { object-fit: contain; }
 .ai-preview__body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
 .ai-preview__refs { display: flex; gap: 8px; }
-.ai-preview__refs img { width: 48px; height: 48px; border-radius: var(--r-sm); }
-.ai-preview__model { font: var(--type-body-medium); }
-.ai-preview__prompt { font: var(--type-small); color: var(--muted); }
+.ai-preview__refs span { display: grid; place-items: center; width: 48px; height: 48px; background: #fff; border-radius: var(--r-sm); overflow: hidden; }
+.ai-preview__model { font: var(--ai-body-medium); }
+.ai-preview__prompt { font: var(--ai-body); color: var(--muted); }
 
-/* «Что пошло не так»: сетка 2×2, последняя плашка — по центру */
-.ai-args-2 { grid-template-columns: repeat(2, 1fr); }
+.ai-args-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ai-args-2 .arg:last-child { justify-content: center; }
+.tiles.ai-tiles-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ai-case .footer-projects { padding-bottom: 24px; margin-bottom: 48px; }
+.ai-case .contacts { padding: 64px 0 48px; }
 
-/* Результаты: три плитки в ряд */
-.ai-tiles-3 { grid-template-columns: repeat(3, 1fr); }
-
-@media (max-width: 1100px) {
-  .ai-tiles-3 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 900px) {
+  .case--ai .card--row { flex-direction: column; gap: 24px; }
 }
 
 @media (max-width: 760px) {
-  .case--ai .done { grid-auto-rows: auto; }
-  .ai-args-2, .ai-tiles-3 { grid-template-columns: 1fr; }
+  .ai-case { --ai-title-xl: 600 31px/42px var(--sans); --ai-title-l: 600 26px/35px var(--sans); }
+  .ai-case .case-top { padding-top: 12px; padding-bottom: 16px; }
+  .case--ai { padding-top: 0; }
+  .ai-args-2, .tiles.ai-tiles-3 { grid-template-columns: 1fr; }
   .ai-preview { width: 100%; max-width: 308px; }
+  .ai-case .footer-projects { margin-bottom: 16px; }
+  .ai-case .contacts { padding: 32px 0 24px; }
 }
