@@ -172,7 +172,7 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     page = path or "index.html"
     ru_href = prefix + page
     en_href = prefix + "en/" + page
-    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/holiday-logo.png" width="32" height="32" alt="">' if not path else ""
+    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/mandarin-logo.png" width="32" height="32" alt="">' if not path else ""
     ru_flag = flag_ru(lang == "ru") if path else ""
     en_flag = flag_en(lang == "en") if path else ""
     if lang == "ru":
