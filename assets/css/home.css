@@ -89,27 +89,34 @@
 .projects { display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 24px; }
 
 .bazar {
-  display: flex; align-items: center; gap: 40px;
-  padding: 24px 40px 96px;
-  border: 1px solid var(--line); border-radius: var(--r-xl);
-  background:
-    radial-gradient(ellipse 55% 75% at 48% 78%, rgba(191, 255, 0, .14), rgba(191, 255, 0, 0) 70%),
-    var(--card);
+  display: grid;
+  gap: 32px;
 }
-.bazar__info { display: flex; flex-direction: column; gap: 12px; width: 340px; flex: none; }
-.bazar__logo { width: 175px; margin: 3px 0 6px 1px; }
-.bazar__features { display: flex; justify-content: space-between; flex: 1; max-width: 850px; margin-left: auto; }
-.feature { position: relative; display: block; width: 120px; height: 110px; }
-.feature__sticker { position: absolute; max-width: none; }
-.feature__sticker--redesign { left: 2px;  top: -23px; width: 112px; }
-.feature__sticker--ds       { left: 2px;  top: -9px;  width: 112px; }
-.feature__sticker--redpol   { left: -4px; top: -15px; width: 118px; }
-.feature__sticker--ai       { left: -5px; top: -11px; width: 119px; }
-.feature__note { position: absolute; max-width: none; pointer-events: none; }
-.feature__note--redesign { left: 13px;  top: 114px; width: 125px; }
-.feature__note--ds       { left: -24px; top: 114px; width: 166px; }
-.feature__note--redpol   { left: 11px;  top: 118px; width: 96px; }
-.feature__note--ai       { left: -11px; top: 104px; width: 98px; }
+.bazar__info {
+  display: grid;
+  gap: 8px;
+  color: var(--home-secondary);
+  font: 400 17px/23px var(--sans);
+}
+.bazar__logo { width: 176px; }
+.bazar__features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.feature {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--r-m);
+  background: #1e1e1e;
+}
+.feature:hover { background: var(--card-raised); }
+.feature:focus-visible { border-radius: var(--r-m); }
+.feature__preview { display: block; aspect-ratio: 313 / 176; }
+.feature__preview img { width: 100%; height: 100%; object-fit: cover; }
+.feature__preview--contain { background: #1b1c20; }
+.feature__preview--contain img { object-fit: contain; }
+.feature__copy { display: grid; gap: 8px; padding: 20px 16px; }
+.feature__title { font: 600 17px/23px var(--sans); }
+.feature__description { font: 400 15px/21px var(--sans); color: var(--ink-soft); }
 
 .earlier {
   display: flex; align-items: center; gap: 40px;
@@ -131,7 +138,7 @@
 }
 .project__description { color: #bbb7af; }
 
-.feature__title, .project-arrow { display: none; }
+.project-arrow { display: none; }
 
 @media (min-width: 761px) {
   .earlier__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -152,11 +159,13 @@
 
 /* Планшет */
 @media (max-width: 1360px) {
-  .bazar { flex-direction: column; align-items: flex-start; padding-bottom: 96px; }
-  .bazar__features { width: 100%; max-width: none; margin: 16px 0 0; }
   .earlier { flex-direction: column; align-items: flex-start; }
   .earlier__title { width: auto; }
   .earlier__list { width: 100%; max-width: none; margin: 0; }
+}
+
+@media (max-width: 1040px) {
+  .bazar__features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Мобильная главная */
@@ -194,16 +203,12 @@
     transform: translate(-50%, -50%) rotate(42.01deg);
   }
   .projects { gap: 20px; }
-  .bazar, .earlier { padding: 20px; gap: 16px; border-radius: 26px; }
-  .bazar {
-    background: radial-gradient(ellipse 64% 51% at 50% 68%, rgba(191, 255, 0, .18), transparent), var(--card);
-  }
-  .bazar__logo { width: 150px; margin: 0; }
-  .bazar__info { width: 100%; gap: 9px; }
-  .bazar__info p { color: #bbb7af; }
-  .bazar__features, .earlier__list { display: flex; flex-direction: column; width: 100%; margin: 0; }
-  .bazar__features { gap: 12px; }
-  .feature, .project {
+  .earlier { padding: 20px; gap: 16px; border-radius: 26px; }
+  .bazar { gap: 24px; }
+  .bazar__logo { width: 150px; }
+  .bazar__features { gap: 16px; }
+  .earlier__list { display: flex; flex-direction: column; width: 100%; margin: 0; }
+  .project {
     width: 100%;
     height: auto;
     display: grid;
@@ -211,13 +216,9 @@
     align-items: center;
     padding: 0 10px 0 8px;
   }
-  .feature { min-height: 66px; border-radius: 14px; background: rgba(255, 255, 255, .03); }
-  .feature__sticker, .project__sticker { position: static; justify-self: center; }
-  .feature__sticker { width: 63px; height: 58px; object-fit: contain; }
-  .feature__note { display: none; }
-  .feature__title { display: block; padding: 8px 6px 8px 0; font: var(--type-small); }
+  .project__sticker { position: static; justify-self: center; }
   .project-arrow { display: block; color: #bbb7af; font: var(--type-body-medium); }
-  .feature:hover, .project:hover { background: rgba(255, 255, 255, .06); }
+  .project:hover { background: rgba(255, 255, 255, .06); }
 
   .earlier__title { font: var(--type-subtitle-italic); }
   .earlier__list { reading-flow: flex-visual; }
@@ -232,6 +233,10 @@
   .project__sticker--pana { width: 93px; }
   .project__sticker--daladev, .project__sticker--chayla, .project__sticker--taza { width: 66px; }
   .project__index { align-items: flex-start; gap: 3px; font: var(--type-small); }
+}
+
+@media (max-width: 540px) {
+  .bazar__features { grid-template-columns: 1fr; }
 }
 
 /* Подвал главной: без линии над контактами, отступы как в макете (48 + 32) */
@@ -250,7 +255,3 @@
   .video-modal { width: calc(100vw - 24px); }
   .video-modal__video { border-radius: var(--r-m); }
 }
-
-/* английские подписи под стикерами БАЗАР — свои отступы (русские стали однострочными) */
-html[lang="en"] .feature__note--redesign { left: 47px; }
-html[lang="en"] .feature__note--ds       { left: -13px; }

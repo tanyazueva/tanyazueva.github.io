@@ -38,7 +38,7 @@ if (location.hostname === "tanyazu.com") {
   ym(114785993, "init", {ssr: true, webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true});
 }
 </script>
-<link rel="stylesheet" href="assets/css/home.css?v=976f4b54">
+<link rel="stylesheet" href="assets/css/home.css?v=ecfb735a">
 <link rel="stylesheet" href="assets/css/home-art.css?v=c1535421">
 </head>
 <body class="home">
@@ -134,38 +134,50 @@ if (location.hostname === "tanyazu.com") {
   </section>
 
   <section class="wrap wrap--wide projects" id="projects">
-    <div class="bazar">
+    <section class="bazar" aria-labelledby="bazar-title">
       <div class="bazar__info">
-        <img class="bazar__logo" src="assets/img/logo.png" width="175" height="41" alt="БАЗАР">
-        <p class="t-small c-soft">Соцсеть об&nbsp;инвестициях и&nbsp;личных финансах</p>
+        <h2 id="bazar-title"><img class="bazar__logo" src="assets/img/home-v2/bazar-logo.svg" width="176" height="50" alt="БАЗАР"></h2>
+        <p>Соцсеть об&nbsp;инвестициях и&nbsp;личных финансах</p>
       </div>
-      <ul class="bazar__features">
+      <ul class="bazar__features" role="list">
         <li><a class="feature" href="cases/redesign" data-goatcounter-click="Кейс: Полный редизайн — с главной (RU)" data-goatcounter-title="Кейс: Полный редизайн — с главной (RU)">
-          <img class="sticker feature__sticker feature__sticker--redesign" src="assets/img/f_redesign.png" width="112" height="133" alt="">
-          <img class="feature__note feature__note--redesign" src="assets/img/n_redesign.png" width="125" height="48" alt="Полный редизайн">
-          <span class="feature__title">Полный редизайн</span>
-          <span class="project-arrow" aria-hidden="true">→</span>
-        </a></li>
-        <li><a class="feature" href="cases/design-system" data-goatcounter-click="Кейс: Новая дизайн-система — с главной (RU)" data-goatcounter-title="Кейс: Новая дизайн-система — с главной (RU)">
-          <img class="sticker feature__sticker feature__sticker--ds" src="assets/img/f_ds.png" width="112" height="119" alt="">
-          <img class="feature__note feature__note--ds" src="assets/img/n_ds.png" width="166" height="48" alt="Новая дизайн-система">
-          <span class="feature__title">Новая дизайн-система</span>
-          <span class="project-arrow" aria-hidden="true">→</span>
+          <span class="feature__preview">
+            <img src="assets/img/home-v2/bazar-redesign-preview.webp" width="1200" height="600" alt="" loading="lazy" decoding="async">
+          </span>
+          <span class="feature__copy">
+            <span class="feature__title">Полный редизайн</span>
+            <span class="feature__description">Новый визуальный язык для iOS, Android и&nbsp;Web</span>
+          </span>
         </a></li>
         <li><a class="feature" href="cases/redpolitika" data-goatcounter-click="Кейс: Редполитика — с главной (RU)" data-goatcounter-title="Кейс: Редполитика — с главной (RU)">
-          <img class="sticker feature__sticker feature__sticker--redpol" src="assets/img/f_redpol.png" width="118" height="125" alt="">
-          <img class="feature__note feature__note--redpol" src="assets/img/n_redpol.png" width="96" height="41" alt="Редполитика">
-          <span class="feature__title">Редполитика</span>
-          <span class="project-arrow" aria-hidden="true">→</span>
+          <span class="feature__preview">
+            <img src="assets/img/home-v2/bazar-redpolitika-preview.webp" width="1200" height="600" alt="" loading="lazy" decoding="async">
+          </span>
+          <span class="feature__copy">
+            <span class="feature__title">Редполитика</span>
+            <span class="feature__description">Гайд по интерфейсным текстам БАЗАР</span>
+          </span>
         </a></li>
         <li><a class="feature" href="cases/ai" data-goatcounter-click="Кейс: ИИ в команде — с главной (RU)" data-goatcounter-title="Кейс: ИИ в команде — с главной (RU)">
-          <img class="sticker feature__sticker feature__sticker--ai" src="assets/img/f_ai.png" width="119" height="121" alt="">
-          <img class="feature__note feature__note--ai" src="assets/img/n_ai.png" width="98" height="48" alt="ИИ в&nbsp;команде">
-          <span class="feature__title">ИИ в команде</span>
-          <span class="project-arrow" aria-hidden="true">→</span>
+          <span class="feature__preview">
+            <img src="assets/img/home-v2/bazar-ai-preview.webp" width="1200" height="600" alt="" loading="lazy" decoding="async">
+          </span>
+          <span class="feature__copy">
+            <span class="feature__title">ИИ в команде</span>
+            <span class="feature__description">Claude Code и Figma MCP в работе команды</span>
+          </span>
+        </a></li>
+        <li><a class="feature" href="cases/design-system" data-goatcounter-click="Кейс: Новая дизайн-система — с главной (RU)" data-goatcounter-title="Кейс: Новая дизайн-система — с главной (RU)">
+          <span class="feature__preview feature__preview--contain">
+            <img src="assets/img/home-v2/bazar-design-system-preview.webp" width="1200" height="600" alt="" loading="lazy" decoding="async">
+          </span>
+          <span class="feature__copy">
+            <span class="feature__title">Новая дизайн-система</span>
+            <span class="feature__description">Одна система вместо 17 библиотек</span>
+          </span>
         </a></li>
       </ul>
-    </div>
+    </section>
 
     <div class="earlier" id="other-projects">
       <h2 class="earlier__title">Другие проекты</h2>
