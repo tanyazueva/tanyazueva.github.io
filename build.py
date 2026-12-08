@@ -172,9 +172,10 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     page = path or "index.html"
     ru_href = prefix + page
     en_href = prefix + "en/" + page
-    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/mandarin-logo.png" width="32" height="32" alt="">' if not path else ""
-    ru_flag = flag_ru(lang == "ru") if path else ""
-    en_flag = flag_en(lang == "en") if path else ""
+    compact_header = not path or path == "cases/redpolitika.html"
+    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/mandarin-logo.png" width="32" height="32" alt="">' if compact_header else ""
+    ru_flag = "" if compact_header else flag_ru(lang == "ru")
+    en_flag = "" if compact_header else flag_en(lang == "en")
     if lang == "ru":
         ru = f'<span class="lang__item lang__item--active" aria-current="true">{ru_flag}RU</span>'
         en = f'<a class="lang__item" href="{en_href}" hreflang="en" lang="en" title="English version" {gc("Язык: RU → EN")}>{en_flag}EN</a>'
@@ -232,8 +233,8 @@ def home_hero_art(lang: str, prefix: str) -> str:
     return "\n      ".join(out)
 
 
-def footer(current: str, lang: str, prefix: str) -> str:
-    """prefix — путь к главной своего языка (для чипсов кейсов)."""
+def footer(current: str, lang: str, prefix: str, asset_prefix: str) -> str:
+    """prefix — путь к главной своего языка, asset_prefix — к ресурсам сайта."""
     t = T[lang]
 
     def chips(group: str) -> str:
@@ -265,12 +266,18 @@ def footer(current: str, lang: str, prefix: str) -> str:
       </div>
     </div>
   </nav>"""
+    telegram, mail, phone = ICON_TG, ICON_MAIL, ICON_PHONE
+    if current == "redpolitika":
+        base = f"{asset_prefix}assets/img/redpolitika/rp_ic_"
+        telegram = f'<img src="{base}telegram.svg" width="20" height="20" alt="">'
+        mail = f'<img src="{base}mail.svg" width="20" height="20" alt="">'
+        phone = f'<img src="{base}phone.svg" width="24" height="24" alt="">'
     return f"""<footer class="footer">{projects}
   <div class="contacts">
     <ul class="contacts__list">
-      <li><a class="contact" href="https://t.me/worldofsea" target="_blank" rel="noopener" {gc("Контакт: Telegram", lang)}><span class="contact__icon">{ICON_TG}</span><span><span class="contact__label">Telegram</span><span class="contact__value">@worldofsea</span></span></a></li>
-      <li><a class="contact" href="mailto:tzueva.work@gmail.com" {gc("Контакт: почта", lang)}><span class="contact__icon">{ICON_MAIL}</span><span><span class="contact__label">{t["mail"]}</span><span class="contact__value">tzueva.work@gmail.com</span></span></a></li>
-      <li><a class="contact" href="tel:+79051173976" {gc("Контакт: телефон", lang)}><span class="contact__icon">{ICON_PHONE}</span><span><span class="contact__label">{t["phone"]}</span><span class="contact__value">+7&nbsp;(905)&nbsp;117-39-76</span></span></a></li>
+      <li><a class="contact" href="https://t.me/worldofsea" target="_blank" rel="noopener" {gc("Контакт: Telegram", lang)}><span class="contact__icon">{telegram}</span><span><span class="contact__label">Telegram</span><span class="contact__value">@worldofsea</span></span></a></li>
+      <li><a class="contact" href="mailto:tzueva.work@gmail.com" {gc("Контакт: почта", lang)}><span class="contact__icon">{mail}</span><span><span class="contact__label">{t["mail"]}</span><span class="contact__value">tzueva.work@gmail.com</span></span></a></li>
+      <li><a class="contact" href="tel:+79051173976" {gc("Контакт: телефон", lang)}><span class="contact__icon">{phone}</span><span><span class="contact__label">{t["phone"]}</span><span class="contact__value">+7&nbsp;(905)&nbsp;117-39-76</span></span></a></li>
     </ul>
     <p class="contacts__copy">{t["name"]} · 2026</p>
   </div>
@@ -310,7 +317,7 @@ def build() -> None:
             html = html.replace("<!--HERO-ART-->", home_hero_art(lang, prefix))
         fm = re.search(r"<!--FOOTER (\S+)-->", html)
         html = track_links(html, lang, fm.group(1) if fm else "home")   # до подвала: его ссылки размечены в footer()
-        html = re.sub(r"<!--FOOTER (\S+)-->", lambda m: footer(m.group(1), lang, pages), html)
+        html = re.sub(r"<!--FOOTER (\S+)-->", lambda m: footer(m.group(1), lang, pages, prefix), html)
         html = html.replace("{{P}}assets/", prefix + "assets/")
         html = html.replace("{{P}}", pages)
         # метка версии для CSS/JS, чтобы после обновления браузер не брал старый файл из кэша

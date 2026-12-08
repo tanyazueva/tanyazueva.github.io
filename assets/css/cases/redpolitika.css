@@ -1,32 +1,59 @@
 /* Кейс «Редполитика»: разделы гайда, примеры «до и после», блок про Claude (дополняет case.css) */
 
+.redpolitika {
+  --rp-title-xl: 600 39px/53px var(--sans);
+  --rp-title-l: 600 31px/42px var(--sans);
+  --rp-title-m: 600 23px/31px var(--sans);
+  --rp-body-l: 400 17px/23px var(--sans);
+  --rp-body-l-strong: 600 17px/23px var(--sans);
+  --rp-body-m: 400 15px/21px var(--sans);
+  --rp-body-m-strong: 600 15px/21px var(--sans);
+  --rp-body-s: 400 13px/19px var(--sans);
+}
+
+.redpolitika .site-header__name { display: flex; align-items: center; gap: 12px; }
+.redpolitika .lang__item--active { background: var(--card); }
+.case-top { padding-top: 16px; padding-bottom: 40px; }
+.intro .t-h1, .tile__num { font: var(--rp-title-xl); letter-spacing: 0; }
+.case .t-h2 { font: var(--rp-title-l); letter-spacing: 0; }
+.intro .t-h3, .ex__text .t-h4 { font: var(--rp-title-m); }
+.title-block .sub, .section__head .title-block p, .block p { font: var(--rp-body-l); }
+.tag { color: #121212; background: white; border: 0; font: 600 13px/19px var(--sans); }
+.rp-claude .tag { gap: 6px; }
+.rp-claude .tag::before { content: ""; background: #d77655; border-radius: 50%; width: 8px; height: 8px; flex: none; }
+.fact__label { font: var(--rp-body-s); }
+.fact__value { font: var(--rp-body-l-strong); }
 .intro .done { column-gap: 40px; }
+.done__item h3 { font: var(--rp-body-m-strong); }
+.done__item p { font: var(--rp-body-m); }
 .block--tiles { gap: 16px; }
-.tiles--3 { grid-template-columns: repeat(3, 1fr); }
+.tiles.tiles--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tile p { font: var(--rp-body-l); }
 .ic-box { display: flex; align-items: center; justify-content: center; background: var(--line); }
-.ic-box img { width: 24px; height: 24px; }
 
 /* Разделы гайда 2×2 */
-.rp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
+.rp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .rp-part { gap: 40px; }
-.rp-part .title-block p { color: var(--ink-soft); font: var(--type-lead); }
-.rp-shot { width: 100%; border-radius: var(--r-m); }
+.rp-part .title-block p { color: var(--ink-soft); font: var(--rp-body-l); }
+.rp-shot { width: 100%; border-radius: var(--r-m); object-fit: cover; }
 
-.topics { border-top: 1px solid var(--line); }
-.topics__row { display: grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.topics dt { font: var(--type-body-medium); }
-.topics dd { font: var(--type-small); color: var(--muted); }
+.topics { display: flex; flex: 1; flex-direction: column; }
+.topics__row { display: grid; flex: 1; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.topics dt { font: var(--rp-body-l-strong); }
+.topics dd { font: var(--rp-body-m); color: var(--muted); }
 
 /* До и после */
 .rp-ba { gap: 40px; }
 .examples { display: flex; flex-direction: column; gap: 40px; }
-.ex { display: grid; grid-template-columns: 300px 300px 1fr; gap: 20px; align-items: start; }
+.ex { display: grid; grid-template-columns: 300px 300px minmax(0, 1fr); gap: 20px; align-items: start; }
 .ex__shot { margin: 0; background: var(--card-raised); border-radius: var(--r-l); padding: 20px; display: flex; flex-direction: column; gap: 16px; }
 .ex__shot figcaption { font: var(--type-small-medium); color: var(--muted); }
 .ex__shot img { width: 100%; border-radius: var(--r-m); }
 .ex__text { padding-top: 20px; display: flex; flex-direction: column; gap: 16px; }
-.ex__rule { font: var(--type-text); color: var(--ink-soft); }
+.ex__rule { font: var(--rp-body-l); color: var(--ink-soft); }
 .ex .args--col .arg { flex: none; }
+.ex .arg h4 { font: var(--rp-body-l-strong); }
+.ex .arg p { font: var(--rp-body-m); }
 
 /* Редполитика для Claude */
 .rp-claude {
@@ -35,47 +62,56 @@
     radial-gradient(58.3% 69.3% at 100% 0%, rgba(217, 119, 87, .22) 0%, rgba(217, 119, 87, .06) 55%, rgba(217, 119, 87, 0) 100%),
     var(--card);
 }
-.rp-claude .title-block p { color: var(--muted); font: var(--type-lead); }
-.rp-claude__visual { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.rp-claude__blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.rp-claude .title-block p { color: var(--muted); font: var(--rp-body-l); }
+.rp-claude__visual { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.rp-claude__blocks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
 .panel { background: var(--card-raised); border-radius: var(--r-l); padding: 24px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .panel__head { display: flex; align-items: center; gap: 8px; color: var(--muted); }
-.panel__head img { width: 16px; height: 16px; flex: none; }
-.panel__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--claude); flex: none; }
-.panel__title { display: flex; align-items: center; gap: 8px; font: var(--type-body-medium); }
-.panel__title img { width: 20px; height: 20px; flex: none; }
+.panel__head--chat { font: 500 13px/19px var(--sans); }
+.panel__head img, .panel__title img { flex: none; }
+.panel__title { display: flex; align-items: center; gap: 8px; font: var(--rp-body-l); }
 
 .md { margin: 0; color: var(--ink-soft); white-space: pre-wrap; overflow-wrap: anywhere; }
 .md__h { color: var(--claude); }
 
-.chat-me { align-self: flex-start; background: var(--line); border-radius: var(--r-m); padding: 12px 16px; font: var(--type-small); }
-.chat-claude { background: var(--card); border-radius: var(--r-m); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
-.chat-claude__title { font: var(--type-body-medium); }
-.fix p { font: var(--type-small); }
-.fix .fix__ref { color: var(--claude); }
+.chat-me { background: var(--line); border-radius: var(--r-m) var(--r-m) var(--r-xxs) var(--r-m); padding: 12px 16px; font: var(--rp-body-m); }
+.chat-claude { background: var(--card); border-radius: var(--r-m) var(--r-m) var(--r-m) var(--r-xxs); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.chat-claude__title { font: var(--rp-body-m); }
+.fix p { font: var(--rp-body-s); }
+.fix .fix__ref { color: var(--claude); font: 400 11px/16px var(--sans); }
 
-.dots { display: flex; flex-direction: column; gap: 8px; }
-.dots li { display: flex; gap: 12px; font: var(--type-small); color: var(--ink-soft); }
-.dots li::before { content: "•"; flex: none; width: 10px; color: var(--claude); }
+.dots { display: flex; flex-direction: column; gap: 12px; }
+.dots li { display: flex; gap: 12px; font: var(--rp-body-m); color: var(--ink-soft); }
+.dots li::before { content: "•"; flex: none; font: var(--type-small); color: var(--claude); }
 
-@media (max-width: 1100px) {
-  .tiles.tiles--3 { grid-template-columns: repeat(3, 1fr); }
+.redpolitika .footer-projects { padding-bottom: 24px; margin-bottom: 48px; }
+.redpolitika .contacts { padding: 64px 0 48px; }
+
+@media (max-width: 1240px) {
+  .ex { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.6fr); }
+}
+
+@media (max-width: 980px) {
   .ex { grid-template-columns: 1fr 1fr; }
   .ex__text { grid-column: 1 / -1; padding-top: 0; }
   .rp-claude__blocks { grid-template-columns: 1fr; }
+  .topics__row { grid-template-columns: 1fr; gap: 4px; }
 }
 
 @media (max-width: 760px) {
+  .redpolitika { --rp-title-xl: 600 31px/42px var(--sans); --rp-title-l: 600 26px/35px var(--sans); }
+  .case-top { padding-top: 12px; padding-bottom: 16px; }
   .tiles.tiles--3 { grid-template-columns: 1fr; }
   .rp-grid { grid-template-columns: 1fr; gap: 16px; }
   .rp-part, .rp-ba, .rp-claude { gap: 24px; }
-  .rp-part .title-block p, .rp-claude .title-block p { font: var(--type-text); }
-  .topics__row { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
+  .topics__row { padding: 16px 0; }
   .examples { gap: 32px; }
   .ex { gap: 8px; }
   .ex__shot { padding: 12px; gap: 12px; border-radius: var(--r-m); }
   .ex__shot img { border-radius: var(--r-s); }
   .rp-claude__visual { grid-template-columns: 1fr; }
   .panel { padding: 16px; border-radius: var(--r-m); }
+  .redpolitika .footer-projects { margin-bottom: 16px; }
+  .redpolitika .contacts { padding: 32px 0 24px; }
 }
