@@ -13,7 +13,8 @@
 
 .redpolitika .site-header__name { display: flex; align-items: center; gap: 12px; }
 .redpolitika .lang__item--active { background: var(--card); }
-.case-top { padding-top: 16px; padding-bottom: 40px; }
+.case-top { padding-top: 16px; }
+.case { padding-top: 0; }
 .intro .t-h1, .tile__num { font: var(--rp-title-xl); letter-spacing: 0; }
 .case .t-h2 { font: var(--rp-title-l); letter-spacing: 0; }
 .intro .t-h3, .ex__text .t-h4 { font: var(--rp-title-m); }
@@ -101,7 +102,7 @@
 
 @media (max-width: 760px) {
   .redpolitika { --rp-title-xl: 600 31px/42px var(--sans); --rp-title-l: 600 26px/35px var(--sans); }
-  .case-top { padding-top: 12px; padding-bottom: 16px; }
+  .case-top { padding-top: 12px; }
   .tiles.tiles--3 { grid-template-columns: 1fr; }
   .rp-grid { grid-template-columns: 1fr; gap: 16px; }
   .rp-part, .rp-ba, .rp-claude { gap: 24px; }
