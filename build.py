@@ -25,7 +25,7 @@ CASES = [
     ("redesign", "Полный редизайн", "Full redesign", "bazar"),
     ("design-system", "Новая дизайн-система", "New design system", "bazar"),
     ("redpolitika", "Редполитика", "Editorial guidelines", "bazar"),
-    ("ai", "ИИ в&nbsp;команде", "AI in&nbsp;the&nbsp;team", "bazar"),
+    ("ai", "AI в&nbsp;команде", "AI in&nbsp;the&nbsp;team", "bazar"),
     ("sandyq", "Sandyq Prime", "Sandyq Prime", "other"),
     ("daladev", "DalaDev Core", "DalaDev Core", "other"),
     ("chayla", "Chayla App", "Chayla App", "other"),
@@ -73,6 +73,8 @@ LINK_NAMES = {  # внешние ссылки в кейсах: домен → к
 
 def case_name(slug: str) -> str:
     """Название кейса для статистики — всегда русское, чтобы RU и EN читались одинаково."""
+    if slug == "ai":
+        return "ИИ в команде"  # Сохраняем историю событий после переименования.
     for s, name_ru, _, _ in CASES:
         if s == slug:
             return name_ru.replace("&nbsp;", " ")
