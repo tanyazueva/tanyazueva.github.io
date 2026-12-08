@@ -9,6 +9,14 @@
 .hero-art__arm-right { left: 63.9344%; top: 31.3346%; width: 27.4607%; height: 56.3831%; }
 .hero-art__shirt { left: 20.9214%; top: 68.1814%; width: 56.5828%; height: 31.8181%; }
 .hero-art__portrait { left: 8.6072%; top: 2.7838%; width: 96.1369%; height: 139.78%; mask: url(../img/home-v2/portrait-mask.svg) 40.5317% 33.1047% / 29.0254% 29.5779% no-repeat; }
+/* Кроп x=1200, y=1300, 1300×1750 в координатах исходника 4284×5712. */
+.hero-art__portrait img {
+  position: absolute;
+  left: calc(100% * 1200 / 4284);
+  top: calc(100% * 1300 / 5712);
+  width: calc(100% * 1300 / 4284);
+  height: calc(100% * 1750 / 5712);
+}
 .hero-art__hand-right { left: 81.3183%; top: 31.3352%; width: 5.0552%; height: 5.9962%; }
 .hero-art__hand-left { left: 12.3188%; top: 32.6892%; width: 4.4343%; height: 5.8026%; }
 .hero-art__letter-ru-1 { left: 13.125%; top: 11.2135%; width: 8.4245%; height: 14.4116%; }

@@ -173,7 +173,8 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     ru_href = prefix + page
     en_href = prefix + "en/" + page
     compact_header = not path or path == "cases/redpolitika.html"
-    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/mandarin-logo.png" width="32" height="32" alt="">' if compact_header else ""
+    logo_file = "mandarin-logo.png" if path else "mandarin-logo-128.webp"
+    logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/{logo_file}" width="32" height="32" alt="">' if compact_header else ""
     ru_flag = "" if compact_header else flag_ru(lang == "ru")
     en_flag = "" if compact_header else flag_en(lang == "en")
     if lang == "ru":
@@ -194,15 +195,15 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
 def home_hero_art(lang: str, prefix: str) -> str:
     """Слои оригинального коллажа из Figma в порядке наложения."""
     layers = (
-        ("torso-base", "torso-base.png", "torso-base-mobile.png"),
-        ("arm-left", "arm-left.png", "arm-left-mobile.png"),
-        ("arm-right", "arm-right.png", "arm-right-mobile.png"),
-        ("shirt", "shirt.png", "shirt-mobile.png"),
-        ("portrait", "portrait.png"),
-        ("hat-red", "hat-red.png", "hat-red-mobile.png"),
-        ("hat-band", "hat-band.png", "hat-band-mobile.png"),
-        ("hat-pompom", "hat-pompom.png", "hat-pompom-mobile.png"),
-        ("paper", "paper.png", "paper-mobile.png"),
+        ("torso-base", "torso-base.webp", "torso-base-mobile.webp"),
+        ("arm-left", "arm-left.webp", "arm-left-mobile.webp"),
+        ("arm-right", "arm-right.webp", "arm-right-mobile.webp"),
+        ("shirt", "shirt.webp", "shirt-mobile.webp"),
+        ("portrait", "portrait-visible.webp"),
+        ("hat-red", "hat-red.webp", "hat-red-mobile.webp"),
+        ("hat-band", "hat-band.webp", "hat-band-mobile.webp"),
+        ("hat-pompom", "hat-pompom.webp", "hat-pompom-mobile.webp"),
+        ("paper", "paper.webp", "paper-mobile.webp"),
         ("letter-ru-1", "letter-ru-1.svg", "letter-ru-1-mobile.svg"),
         ("letter-ru-2", "letter-ru-2.svg", "letter-ru-2-mobile.svg"),
         ("letter-ru-3", "letter-ru-3.svg", "letter-ru-3-mobile.svg"),
@@ -215,8 +216,8 @@ def home_hero_art(lang: str, prefix: str) -> str:
         ("letter-ru-10", "letter-ru-10.svg", "letter-ru-10-mobile.svg"),
         ("letter-ru-11", "letter-ru-11.svg", "letter-ru-11-mobile.svg"),
         ("lettering-en", "lettering-en.svg"),
-        ("hand-right", "hand-right.png"),
-        ("hand-left", "hand-left.png"),
+        ("hand-right", "hand-right.webp"),
+        ("hand-left", "hand-left.webp"),
     )
     base = prefix + "assets/img/home-v2/"
     out = []
