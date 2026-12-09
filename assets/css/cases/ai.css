@@ -19,23 +19,70 @@
 .case--ai .section__head .title-block p,
 .case--ai .block > p,
 .case--ai .tile p,
-.case--ai .done__item p,
 .case--ai .arg p { font: var(--ai-body); }
-.case--ai .done__item h3, .case--ai .arg h3 { font: var(--ai-body-medium); }
+.case--ai .arg h3 { font: var(--ai-body-medium); }
 .case--ai .eyebrow { font: 400 13px/19px var(--sans); color: rgba(255, 255, 255, .58); }
-.case--ai .sections .card:not(.card--row) { gap: 24px; }
-.ai-ico { display: flex; align-items: center; justify-content: center; background: var(--line); }
+.case--ai .sections .card { gap: 24px; }
+.case--ai .sections .ai-system, .case--ai .sections .ai-graphics { gap: 40px; }
 
-/* Графика и исходные референсы. */
-.ai-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-.ai-preview { margin: 0; flex: none; width: 308px; align-self: flex-start; background: #2a2a2a; border-radius: var(--r-l); overflow: hidden; }
-.ai-preview__art { display: grid; place-items: center; height: 218px; background: var(--sticker-lime); }
-.ai-preview__art img, .ai-preview__refs img { object-fit: contain; }
-.ai-preview__body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
-.ai-preview__refs { display: flex; gap: 8px; }
-.ai-preview__refs span { display: grid; place-items: center; width: 48px; height: 48px; background: var(--sticker-lime); border-radius: var(--r-sm); overflow: hidden; }
-.ai-preview__model { font: var(--ai-body-medium); }
-.ai-preview__prompt { font: var(--ai-body); color: var(--muted); }
+.ai-process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.ai-stage { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.ai-stage__marker { display: flex; align-items: center; gap: 8px; }
+.ai-stage__marker span {
+  display: grid; place-items: center; width: 32px; height: 32px; flex: none;
+  background: var(--sticker-lime); color: var(--sticker-ink); border-radius: var(--r-pill);
+  font: 400 13px/19px var(--sans);
+}
+.ai-stage__marker::after { content: ""; flex: 1; height: 1px; background: var(--line-strong); opacity: .56; }
+.ai-stage__card {
+  flex: 1; display: flex; flex-direction: column; gap: 16px; padding: 20px;
+  border-radius: var(--r-m); background: var(--card-raised);
+}
+.ai-stage__roles { display: grid; grid-template-rows: minmax(96px, auto) auto; gap: 16px; margin: 0; }
+.ai-stage__roles div { display: flex; flex-direction: column; gap: 4px; }
+.ai-stage__roles dt {
+  display: flex; align-items: center; gap: 4px;
+  font: 600 11px/16px var(--sans); color: rgba(255, 255, 255, .58);
+}
+.ai-stage__roles dd { margin: 0; font: var(--ai-body); color: var(--ink-soft); }
+.ai-results { display: flex; flex-direction: column; gap: 24px; }
+
+.ai-system .section__head { flex: 1; min-width: 0; }
+.ai-terminal {
+  flex: 0 1 520px; min-width: 0; margin: 0; padding: 24px; display: flex;
+  flex-direction: column; gap: 24px; border-radius: var(--r-l);
+  background: var(--bg); color: var(--ink-soft);
+}
+.ai-terminal figcaption { font: 400 13px/19px var(--sans); }
+.ai-terminal p { font: 400 15px/24px var(--mono); overflow-wrap: anywhere; }
+.ai-terminal__steps { display: grid; gap: 8px; }
+.ai-terminal__command { color: var(--claude); }
+.ai-terminal__success { color: #19c338; }
+
+.ai-graphics__grid {
+  display: grid; grid-template-columns: minmax(0, 320fr) minmax(0, 320fr) minmax(0, 448fr);
+  gap: 16px; align-items: start; min-height: 276px;
+}
+.ai-graphics__panel, .ai-graphics__result { min-height: 200px; border-radius: var(--r-l); }
+.ai-graphics__panel {
+  display: flex; flex-direction: column; justify-content: center; gap: 16px;
+  padding: 20px; background: var(--card-raised);
+}
+.ai-graphics__references { gap: 24px; }
+.ai-graphics__panel h3 { font: var(--ai-body-medium); }
+.ai-graphics__refs { display: flex; flex-wrap: wrap; gap: 8px; }
+.ai-graphics__refs span {
+  display: grid; place-items: center; width: 88px; height: 88px;
+  background: var(--sticker-lime); border-radius: var(--r-m);
+}
+.ai-graphics__prompt { font: var(--ai-body); color: var(--ink-soft); }
+.ai-graphics__model { font: 400 13px/19px var(--sans); color: var(--muted); }
+.ai-graphics__result {
+  margin: 0; padding: 0 16px 0 24px; display: flex; align-items: center;
+  justify-content: space-between; gap: 8px; background: var(--sticker-lime); color: var(--sticker-ink);
+}
+.ai-graphics__result figcaption { font: var(--ai-title-m); }
+.ai-graphics__result img { width: 200px; height: auto; max-width: 62%; object-fit: contain; }
 .ai-case .lightbox__img[src$="/sticker-art.png"] { background: var(--sticker-lime); }
 
 .ai-args-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -44,8 +91,16 @@
 .ai-case .footer-projects { padding-bottom: 24px; margin-bottom: 48px; }
 .ai-case .contacts { padding: 64px 0 48px; }
 
-@media (max-width: 900px) {
-  .case--ai .card--row { flex-direction: column; gap: 24px; }
+@media (max-width: 1040px) {
+  .ai-process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-stage__roles { grid-template-rows: auto; }
+  .ai-graphics__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; align-items: stretch; }
+  .ai-graphics__result { grid-column: 1 / -1; }
+}
+
+@media (max-width: 840px) {
+  .case--ai .sections .ai-system { flex-direction: column; gap: 24px; }
+  .ai-terminal { flex: auto; }
 }
 
 @media (max-width: 760px) {
@@ -53,7 +108,18 @@
   .ai-case .case-top { padding-top: 12px; padding-bottom: 16px; }
   .case--ai { padding-top: 0; }
   .ai-args-2, .tiles.ai-tiles-3 { grid-template-columns: 1fr; }
-  .ai-preview { width: 100%; max-width: 308px; }
+  .case--ai .sections .ai-graphics { gap: 24px; }
   .ai-case .footer-projects { margin-bottom: 16px; }
   .ai-case .contacts { padding: 32px 0 24px; }
+}
+
+@media (max-width: 540px) {
+  .ai-process, .ai-graphics__grid { grid-template-columns: minmax(0, 1fr); }
+  .ai-graphics__panel { min-height: 0; }
+  .ai-graphics__result { padding: 0 12px 0 16px; }
+}
+
+@media (max-width: 360px) {
+  .ai-graphics__result { flex-direction: column; padding: 16px; }
+  .ai-graphics__result img { max-width: 100%; }
 }

@@ -40,7 +40,7 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../../assets/css/case.css?v=a940e6f2">
-<link rel="stylesheet" href="../../assets/css/cases/ai.css?v=fa1cf45b">
+<link rel="stylesheet" href="../../assets/css/cases/ai.css?v=92ee4d01">
 </head>
 <body class="ai-case">
 <div class="wrap">
@@ -61,27 +61,96 @@ if (location.hostname === "tanyazu.com") {
     <ul class="tags"><li class="tag">AI</li><li class="tag">Processes</li><li class="tag">Team</li></ul>
     <div class="title-block">
       <h1 class="t-h1">AI&nbsp;in&nbsp;the team</h1>
-      <p class="sub">Claude works with&nbsp;us at&nbsp;every stage&nbsp;— from research to&nbsp;developer handoff. All designers share the same rules, skills and automated checks for mockups and components.</p>
+      <p class="sub">We&nbsp;integrated Claude Code and Figma MCP into the workflow of&nbsp;four designers. Claude works with&nbsp;us at&nbsp;every stage&nbsp;— from research to&nbsp;developer handoff. All designers share the same rules, skills and automated checks for mockups and components. Here’s how the agent builds mockups using our design system and what we&nbsp;check before handoff.</p>
     </div>
     <div class="block">
       <h2 class="t-h3">How it&nbsp;started</h2>
       <p>Developers got access to&nbsp;Claude first and cleared a&nbsp;lot of&nbsp;backlog tasks. That made one thing clear: development work starts with mockups, so&nbsp;design should have been first. We&nbsp;asked for access ourselves. Now the agent pulls tasks from Jira and requirements from Confluence&nbsp;— which saves time in&nbsp;discovery.</p>
     </div>
-    <div class="block block--list">
-      <h2 class="t-h3">Where AI&nbsp;helps</h2>
-      <ul class="done">
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/redesign/rd-glyph-search.svg" width="24" height="24" alt=""></span><div><h3>Research and analysis</h3><p>Collects benchmarks in&nbsp;Mobbin and puts them into a&nbsp;comparison table</p></div></li>
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/redesign/rd_ic_stars.svg" width="24" height="24" alt=""></span><div><h3>Concepts</h3><p>Builds mockups on&nbsp;our design system from concept requirements</p></div></li>
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h3>Components</h3><p>Builds components for new features and migrates old ones to&nbsp;the redesign by&nbsp;our rules</p></div></li>
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h3>Dev handoff prep and design review</h3><p>Checks mockups against the design system, marks up&nbsp;localization, writes descriptions</p></div></li>
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt=""></span><div><h3>Graphics</h3><p>We&nbsp;generate 3D&nbsp;illustrations and stickers ourselves in&nbsp;Higgsfield and Figma AI</p></div></li>
-        <li class="done__item"><span class="done__icon ai-ico"><img src="../../assets/img/ai/ic-document.svg" width="24" height="24" alt=""></span><div><h3>Shared knowledge base</h3><p>Rules, prompts and instructions are shared by&nbsp;all designers</p></div></li>
+    <div class="block">
+      <h2 class="t-h3">How AI fits into the design process</h2>
+      <ol class="ai-process">
+        <li class="ai-stage">
+          <div class="ai-stage__marker" aria-hidden="true"><span>01</span></div>
+          <div class="ai-stage__card">
+            <h3 class="t-h3">Research</h3>
+            <dl class="ai-stage__roles">
+              <div>
+                <dt><img src="../../assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                <dd>Collects examples from Mobbin into a&nbsp;table</dd>
+              </div>
+              <div>
+                <dt><img src="../../assets/img/ai/role-designer.svg" width="12" height="12" alt="">Designer</dt>
+                <dd>Compares approaches and clarifies product questions</dd>
+              </div>
+            </dl>
+          </div>
+        </li>
+        <li class="ai-stage">
+          <div class="ai-stage__marker" aria-hidden="true"><span>02</span></div>
+          <div class="ai-stage__card">
+            <h3 class="t-h3">Concept</h3>
+            <dl class="ai-stage__roles">
+              <div>
+                <dt><img src="../../assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                <dd>Builds a&nbsp;draft from design system components</dd>
+              </div>
+              <div>
+                <dt><img src="../../assets/img/ai/role-designer.svg" width="12" height="12" alt="">Designer</dt>
+                <dd>Chooses a&nbsp;scenario and refines the prototype</dd>
+              </div>
+            </dl>
+          </div>
+        </li>
+        <li class="ai-stage">
+          <div class="ai-stage__marker" aria-hidden="true"><span>03</span></div>
+          <div class="ai-stage__card">
+            <h3 class="t-h3">Components</h3>
+            <dl class="ai-stage__roles">
+              <div>
+                <dt><img src="../../assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                <dd>Builds and migrates components by&nbsp;the rules</dd>
+              </div>
+              <div>
+                <dt><img src="../../assets/img/ai/role-designer.svg" width="12" height="12" alt="">Designer</dt>
+                <dd>Checks properties, tokens and instance connections</dd>
+              </div>
+            </dl>
+          </div>
+        </li>
+        <li class="ai-stage">
+          <div class="ai-stage__marker" aria-hidden="true"><span>04</span></div>
+          <div class="ai-stage__card">
+            <h3 class="t-h3">Handoff</h3>
+            <dl class="ai-stage__roles">
+              <div>
+                <dt><img src="../../assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                <dd>Checks the mockup, marks localization and writes descriptions</dd>
+              </div>
+              <div>
+                <dt><img src="../../assets/img/ai/role-designer.svg" width="12" height="12" alt="">Designer</dt>
+                <dd>Reviews the changes and hands off the mockup</dd>
+              </div>
+            </dl>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <div class="ai-results">
+      <div class="title-block">
+        <h2 class="t-h2">What changed in&nbsp;6&nbsp;months</h2>
+        <p class="sub">90-day Jira medians, June&nbsp;– November 2026. The team’s process also changed over this period.</p>
+      </div>
+      <ul class="tiles ai-tiles-3">
+        <li class="tile"><span class="tile__num">29 → 18</span><p>days from task creation to&nbsp;<strong>release</strong>, whole team</p></li>
+        <li class="tile"><span class="tile__num">24 → 11</span><p>days of&nbsp;work on&nbsp;a&nbsp;task for <strong>design</strong> and analytics</p></li>
+        <li class="tile"><span class="tile__num">0</span><p><strong>returns</strong> from lead review on&nbsp;my&nbsp;mockups since June&nbsp;— across about 23&nbsp;tasks</p></li>
       </ul>
     </div>
   </section>
 
   <div class="sections">
-    <section class="card">
+    <section class="card card--row ai-system">
       <div class="section__head">
         <p class="eyebrow">01 · System</p>
         <div class="title-block">
@@ -89,6 +158,16 @@ if (location.hostname === "tanyazu.com") {
           <p>Over the summer we&nbsp;wrote our own MCP bridge and tested&nbsp;it. Since August we’ve been working through the official Figma MCP and Claude Code</p>
         </div>
       </div>
+      <figure class="ai-terminal">
+        <figcaption>Claude Code &nbsp;/&nbsp; Figma MCP</figcaption>
+        <div class="ai-terminal__steps">
+          <p class="ai-terminal__command">&gt; build an Alert using the design system rules</p>
+          <p>Importing components from the library</p>
+          <p>Binding tokens: 24 of&nbsp;24</p>
+          <p>Keeping instance names unchanged</p>
+        </div>
+        <p class="ai-terminal__success">✓ Component ready&nbsp;— check it&nbsp;in&nbsp;Figma</p>
+      </figure>
     </section>
 
     <section class="card">
@@ -133,31 +212,32 @@ if (location.hostname === "tanyazu.com") {
       </div>
     </section>
 
-    <section class="card card--row">
-      <div class="ai-col">
-        <div class="section__head">
-          <p class="eyebrow">05 · Graphics</p>
-          <div class="title-block">
-            <h2 class="t-h2">We&nbsp;make our own graphics in&nbsp;one style across the whole product</h2>
-            <p>We&nbsp;generate them in&nbsp;Higgsfield and Figma AI&nbsp;from saved prompts</p>
-          </div>
-        </div>
-        <div class="args">
-          <div class="arg"><h3>The prompt sits next to&nbsp;the image</h3><p>Every image in&nbsp;Figma comes with its references, prompt and model&nbsp;— any designer can reproduce the style</p></div>
-          <div class="arg"><h3>No&nbsp;illustrator needed</h3><p>We&nbsp;make 3D&nbsp;graphics, holiday icons and stickers ourselves</p></div>
+    <section class="card ai-graphics">
+      <div class="section__head">
+        <p class="eyebrow">05 · Graphics</p>
+        <div class="title-block">
+          <h2 class="t-h2">We&nbsp;make our own graphics in&nbsp;one style across the whole product</h2>
+          <p>We&nbsp;generate them in&nbsp;Higgsfield and Figma AI&nbsp;from saved prompts</p>
         </div>
       </div>
-      <figure class="ai-preview">
-        <div class="ai-preview__art"><img src="../../assets/img/ai/sticker-art.png" width="190" height="190" alt="Generated image: three glossy black 3D&nbsp;sparkle stars on&nbsp;a&nbsp;lime background" loading="lazy"></div>
-        <figcaption class="ai-preview__body">
-          <div class="ai-preview__refs">
-            <span><img src="../../assets/img/ai/ref-roller.png" width="44" height="44" alt="Reference: 3D&nbsp;paint roller icon" loading="lazy"></span>
-            <span><img src="../../assets/img/ai/ref-shapes.png" width="44" height="44" alt="Reference: 3D&nbsp;icon with shapes" loading="lazy"></span>
+      <div class="ai-graphics__grid">
+        <div class="ai-graphics__panel ai-graphics__references">
+          <h3>References</h3>
+          <div class="ai-graphics__refs">
+            <span><img src="../../assets/img/ai/ref-roller.png" width="76" height="76" alt="Reference: 3D&nbsp;paint roller icon" loading="lazy"></span>
+            <span><img src="../../assets/img/ai/ref-shapes.png" width="76" height="76" alt="Reference: 3D&nbsp;icon with shapes" loading="lazy"></span>
           </div>
-          <p class="ai-preview__model">Higgsfield</p>
-          <p class="ai-preview__prompt">Glossy black 3D&nbsp;sparkle stars, front view, lime background, no&nbsp;shadows</p>
-        </figcaption>
-      </figure>
+        </div>
+        <div class="ai-graphics__panel">
+          <h3>Prompt</h3>
+          <p class="ai-graphics__prompt">Glossy black 3D&nbsp;sparkle stars, front view, lime background, no&nbsp;shadows</p>
+          <p class="ai-graphics__model">Model · Higgsfield</p>
+        </div>
+        <figure class="ai-graphics__result">
+          <figcaption>Result</figcaption>
+          <img src="../../assets/img/ai/sticker-art.png" width="200" height="200" alt="Generated image: three glossy black 3D&nbsp;sparkle stars on&nbsp;a&nbsp;lime background" loading="lazy">
+        </figure>
+      </div>
     </section>
 
     <section class="card">
@@ -191,7 +271,7 @@ if (location.hostname === "tanyazu.com") {
 
     <section class="card">
       <div class="section__head">
-        <p class="eyebrow">08 · Downsides</p>
+        <p class="eyebrow">08 · Problems</p>
         <div class="title-block">
           <h2 class="t-h2">What went wrong</h2>
           <p>Not everything worked the first time, but every mistake became a&nbsp;new rule for the whole team</p>
@@ -201,24 +281,10 @@ if (location.hostname === "tanyazu.com") {
         <div class="arg"><h3>Components needed cleanup</h3><p>I&nbsp;thought I’d built a&nbsp;component in&nbsp;a&nbsp;day. But the agent had renamed all the instances and the links broke&nbsp;— cleanup took longer than building it&nbsp;by&nbsp;hand</p></div>
         <div class="arg"><h3>“Done” doesn’t always mean done</h3><p>The agent would say “done” but skip images or&nbsp;paste a&nbsp;screenshot instead of&nbsp;a&nbsp;mockup. Now we&nbsp;review its work the way we’d review a&nbsp;colleague’s</p></div>
         <div class="arg"><h3>I&nbsp;write my&nbsp;own messages</h3><p>You could forward Claude’s questions to&nbsp;developers and the product manager as&nbsp;is. But then I’m&nbsp;just a&nbsp;go-between for two Claudes&nbsp;— so&nbsp;I&nbsp;write them myself</p></div>
-        <div class="arg"><h3>And a&nbsp;whole lot more 😅</h3></div>
+        <div class="arg"><h3>And a&nbsp;whole lot more 😁</h3></div>
       </div>
     </section>
 
-    <section class="card">
-      <div class="section__head">
-        <p class="eyebrow">09 · Results</p>
-        <div class="title-block">
-          <h2 class="t-h2">What changed in&nbsp;six months</h2>
-          <p>From Jira, June → November 2026, 90-day medians. AI&nbsp;wasn’t the only factor: the process changed during this time too</p>
-        </div>
-      </div>
-      <ul class="tiles ai-tiles-3">
-        <li class="tile"><span class="tile__num">29 → 18</span><p>days from task creation to&nbsp;release, whole team</p></li>
-        <li class="tile"><span class="tile__num">24 → 11</span><p>days of&nbsp;work on&nbsp;a&nbsp;task for design and analytics</p></li>
-        <li class="tile"><span class="tile__num">0</span><p>returns from lead review on&nbsp;my&nbsp;mockups since June&nbsp;— across about 23&nbsp;tasks</p></li>
-      </ul>
-    </section>
   </div>
 </main>
 
