@@ -40,26 +40,26 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../../assets/css/case.css?v=a940e6f2">
-<link rel="stylesheet" href="../../assets/css/cases/design-system.css?v=c9da881b">
+<link rel="stylesheet" href="../../assets/css/cases/design-system.css?v=ef3ba275">
 </head>
-<body>
+<body class="ds-case">
 <div class="wrap">
 <header class="site-header">
-  <a class="site-header__name" href="../">Tanya Zueva</a>
+  <a class="site-header__name" href="../"><img class="site-header__logo" src="../../assets/img/home-v2/mandarin-logo-128.webp" width="32" height="32" alt="">Tanya Zueva</a>
   <div class="lang" role="group" aria-label="Language">
-    <a class="lang__item" href="../../cases/design-system" hreflang="ru" lang="ru" title="Русская версия" data-goatcounter-click="Язык: EN → RU" data-goatcounter-title="Язык: EN → RU"><svg viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fr"><rect width="20" height="20" rx="10"/></clipPath></defs><g opacity=".55"><g clip-path="url(#fr)"><rect width="20" height="7" fill="#fff"/><rect y="6.67" width="20" height="6.67" fill="#0039A6"/><rect y="13.33" width="20" height="6.67" fill="#D52B1E"/></g><circle cx="10" cy="10" r="9.5" fill="none" stroke="#fff"/></g></svg>RU</a>
-    <span class="lang__item lang__item--active" aria-current="true"><svg viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fe"><rect width="20" height="20" rx="10"/></clipPath></defs><g><g clip-path="url(#fe)"><rect width="20" height="20" fill="#012169"/><path d="M-1.67-1.67 21.67 21.67M21.67-1.67-1.67 21.67" stroke="#fff" stroke-width="4"/><path d="M-1.67-1.67 21.67 21.67M21.67-1.67-1.67 21.67" stroke="#C8102E" stroke-width="1.33"/><path d="M10 0v20M0 10h20" stroke="#fff" stroke-width="6.67"/><path d="M10 0v20M0 10h20" stroke="#C8102E" stroke-width="4"/></g><circle cx="10" cy="10" r="9.5" fill="none" stroke="#fff"/></g></svg>EN</span>
+    <a class="lang__item" href="../../cases/design-system" hreflang="ru" lang="ru" title="Русская версия" data-goatcounter-click="Язык: EN → RU" data-goatcounter-title="Язык: EN → RU">RU</a>
+    <span class="lang__item lang__item--active" aria-current="true">EN</span>
   </div>
 </header>
   <div class="case-top">
     <a class="back" href="../#projects">← All projects</a>
   </div>
-  <div class="cover">
+  <div class="cover ds-cover">
     <img src="../../assets/img/ds_cover_en.webp" width="1200" height="600" alt="Cover of&nbsp;the “New design system” case: BAZAR components&nbsp;— tabs, an&nbsp;input field, chips, buttons, toggles, a&nbsp;snackbar">
   </div>
 </div>
 
-<main class="wrap wrap--case case">
+<main class="wrap wrap--case case case--ds">
   <section class="card intro">
     <ul class="tags"><li class="tag">Design system</li><li class="tag">Figma</li><li class="tag">iOS · Android · Web</li></ul>
     <div class="title-block">
@@ -78,14 +78,28 @@ if (location.hostname === "tanyazu.com") {
     <div class="block block--list">
       <h3 class="t-h3">What I&nbsp;did</h3>
       <ul class="done">
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i1.png" width="48" height="48" alt=""><div><h4>Icons</h4><p>Redrew all 213&nbsp;icons and wrote a&nbsp;guide&nbsp;— an&nbsp;agent can use it&nbsp;to&nbsp;draw and check icons</p></div></li>
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i2.png" width="48" height="48" alt=""><div><h4>A&nbsp;sandbox for the agent</h4><p>The agent edits a&nbsp;copy of&nbsp;a&nbsp;component, I&nbsp;review&nbsp;it&nbsp;— and only then do&nbsp;the changes go&nbsp;into the library</p></div></li>
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i3.png" width="48" height="48" alt=""><div><h4>Layer naming</h4><p>We&nbsp;agreed to&nbsp;give identical layers identical names: one name instead of&nbsp;default layer names or&nbsp;3–5&nbsp;variants</p></div></li>
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i4.png" width="48" height="48" alt=""><div><h4>Specifications</h4><p>Documented how to&nbsp;build, check and hand off a&nbsp;component to&nbsp;development</p></div></li>
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i5.png" width="48" height="48" alt=""><div><h4>Rules for AI</h4><p>Wrote rules Claude uses to&nbsp;check components before they go&nbsp;to&nbsp;development</p></div></li>
-        <li class="done__item"><img class="done__icon" src="../../assets/img/ds_i6.png" width="48" height="48" alt=""><div><h4>Components for the redesign</h4><p>Updated 16&nbsp;components and filed 48&nbsp;development tasks for them</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt=""></span><div><h4>Icons</h4><p>Redrew all 213&nbsp;icons and wrote a&nbsp;guide&nbsp;— an&nbsp;agent can use it&nbsp;to&nbsp;draw and check icons</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt=""></span><div><h4>A&nbsp;sandbox for the agent</h4><p>The agent edits a&nbsp;copy of&nbsp;a&nbsp;component, I&nbsp;review&nbsp;it&nbsp;— and only then do&nbsp;the changes go&nbsp;into the library</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/ai/ic-document.svg" width="24" height="24" alt=""></span><div><h4>Layer naming</h4><p>We&nbsp;agreed to&nbsp;give identical layers identical names: one name instead of&nbsp;default layer names or&nbsp;3–5&nbsp;variants</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/redesign/rd_ic_info.svg" width="24" height="24" alt=""></span><div><h4>Specifications</h4><p>Documented how to&nbsp;build, check and hand off a&nbsp;component to&nbsp;development</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h4>Rules for AI</h4><p>Wrote rules Claude uses to&nbsp;check components before they go&nbsp;to&nbsp;development</p></div></li>
+        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="../../assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h4>Components for the redesign</h4><p>Updated 16&nbsp;components and filed 48&nbsp;development tasks for them</p></div></li>
       </ul>
     </div>
+    <section class="ds-results-intro">
+      <div class="section__head">
+        <div class="title-block">
+          <h2 class="t-h2">What changed in&nbsp;six months</h2>
+          <p>Team numbers and mine&nbsp;— over six months</p>
+        </div>
+      </div>
+      <ul class="tiles">
+        <li class="tile"><span class="tile__num">507 → ~190</span><p>colors in&nbsp;the palette&nbsp;— no&nbsp;duplicates or&nbsp;typos</p></li>
+        <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;scattered files</p></li>
+        <li class="tile"><span class="tile__num">48</span><p>component tasks for three platforms in&nbsp;two weeks</p></li>
+        <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
+      </ul>
+    </section>
   </section>
 
   <div class="sections">
@@ -97,9 +111,14 @@ if (location.hostname === "tanyazu.com") {
           <p>We&nbsp;went through all of&nbsp;Figma and cut the excess: fewer tokens, one typeface and unified components for every platform</p>
         </div>
       </div>
-      <div class="split" style="grid-template-columns: 529fr 579fr">
+      <div class="split ds-audit">
         <div class="args--col">
-          <div class="arg"><h4>Less choice, fewer mistakes</h4><p>Designers no&nbsp;longer pick from 507&nbsp;colors full of&nbsp;duplicates and typos</p></div>
+          <div class="arg ds-token-example">
+            <h4>Shared tokens by role</h4>
+            <p>We use one semantic token for fills that serve the same role.</p>
+            <p class="ds-token-example__mapping"><span>Before</span> <code>badge/bg/secondary</code> → <span>after</span> <code>bg/secondary</code></p>
+            <p class="ds-only-mobile ds-token-example__note">Another example · <code>bg/brand</code> for a button, chip and FAB</p>
+          </div>
           <div class="arg"><h4>One mockup for every platform</h4><p>Manrope instead of&nbsp;three system fonts, plus shared components for iOS, Android and Web</p></div>
         </div>
         <div class="ba">
@@ -125,9 +144,16 @@ if (location.hostname === "tanyazu.com") {
           <p>16&nbsp;components in&nbsp;the new style. Each comes with a&nbsp;spec and a&nbsp;task for Web, iOS and Android</p>
         </div>
       </div>
-      <div class="args">
-        <div class="arg"><h4>Old mockups don’t break</h4><p>If&nbsp;a&nbsp;change affects product mockups, I&nbsp;create a&nbsp;new component next to&nbsp;the old one</p></div>
-        <div class="arg"><h4>48&nbsp;tasks in&nbsp;two weeks</h4><p>One description for three platforms</p></div>
+      <div class="arg ds-component-versions">
+        <h4>Created new component versions</h4>
+        <p>I updated both the visual design and internal structure. New versions let me make those changes and preserve existing product mockups.</p>
+      </div>
+      <div class="ds-status">
+        <div>
+          <h4>Additional · <span class="ds-only-desktop">New component statuses</span><span class="ds-only-mobile">Component statuses</span></h4>
+          <p>Statuses show what’s still in progress and what’s ready for development.</p>
+        </div>
+        <ul class="ds-status__list" aria-label="Component statuses"><li>🚧 In progress</li><li>👀 In review</li><li>✅ Ready</li><li>⛔ Deprecated</li></ul>
       </div>
     </section>
 
@@ -178,11 +204,34 @@ if (location.hostname === "tanyazu.com") {
           </div>
         </div>
         <div class="ds-icons__examples">
-          <div class="ds-icons__example">
-            <img class="visual" src="../../assets/img/ds_set.png" width="508" height="90" alt="Set of&nbsp;redrawn icons">
+          <div class="ds-icons__set" role="img" aria-label="Redrawn icons">
+            <img src="../../assets/img/redesign/rd-glyph-home.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-search.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-bell.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-chat-bubble.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-user.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-share.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-pie-chart.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-images.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-smile.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-settings.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-calendar.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-lock.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-camera.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-eye.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-link.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-pdf.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-pinned.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-suitcase.svg" width="24" height="24" alt="">
+            <img src="../../assets/img/redesign/rd-glyph-thumbs-up.svg" width="24" height="24" alt="">
           </div>
-          <div class="ds-icons__example">
-            <img class="visual" src="../../assets/img/ds_fav_en.png" width="508" height="58" alt="The “Favorites” icon in&nbsp;three sizes next to&nbsp;text">
+          <div class="ds-icons__sizes" role="img" aria-label="Bookmark icon in three sizes">
+            <span><img src="../../assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="">Bookmark</span>
+            <span><img src="../../assets/img/redesign/rd-glyph-bookmark1.svg" width="20" height="20" alt="">Bookmark</span>
+            <span><img src="../../assets/img/redesign/rd-glyph-bookmark2.svg" width="16" height="16" alt="">Bookmark</span>
           </div>
         </div>
       </div>
@@ -193,8 +242,23 @@ if (location.hostname === "tanyazu.com") {
         <p class="eyebrow">04 · Layer naming</p>
         <div class="title-block">
           <h2 class="t-h2">Same layers, same names</h2>
-          <p>The library had about 1,270&nbsp;layers and 200&nbsp;different names: the same heading was called text, Title or&nbsp;“Заголовок” (Russian for “heading”). I&nbsp;put together a&nbsp;glossary where each role has one name</p>
+          <p>The library had about 1,270 layers and 200 different names. I wrote a guide with shared rules and examples for the team.</p>
         </div>
+      </div>
+      <div class="ds-guide">
+        <div class="ds-guide__description">
+          <p class="eyebrow ds-only-mobile">From the guide</p>
+          <h3 class="t-h3">Name layers by their role</h3>
+          <p>For example, name a container with content <code>Content</code> and a label <code>Label</code>.</p>
+        </div>
+        <table class="ds-guide__examples">
+          <thead><tr><th scope="col">Layer</th><th scope="col">Original name</th><th scope="col">Name in the guide</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Frame</th><td><code>Frame 12</code><code class="ds-only-desktop">Block</code><code class="ds-only-desktop">112</code></td><td><code>Content</code></td></tr>
+            <tr><th scope="row">Text</th><td><code lang="ru">О БАЗАР</code><code class="ds-only-desktop">text_block</code></td><td><code>Label</code></td></tr>
+          </tbody>
+        </table>
+        <a class="ds-only-mobile ds-guide__link" href="https://www.figma.com/design/nPBQrtT8B7OgHLzjnsPOmX?node-id=2692-689" data-goatcounter-click="Ссылка: figma.com — Новая дизайн-система (EN)" data-goatcounter-title="Ссылка: figma.com — Новая дизайн-система (EN)">Open the guide in Figma</a>
       </div>
       <div class="args">
         <div class="arg"><h4>Overrides don’t get lost</h4><p>When you switch a&nbsp;component variant, Figma keeps overrides only on&nbsp;layers with matching names</p></div>
@@ -206,29 +270,20 @@ if (location.hostname === "tanyazu.com") {
       <div class="section__head">
         <p class="eyebrow">05 · Process</p>
         <div class="title-block">
-          <h2 class="t-h2">We&nbsp;dropped branches in&nbsp;Figma</h2>
-          <p>Each stage of&nbsp;a&nbsp;task is&nbsp;a&nbsp;separate page in&nbsp;the file. We&nbsp;wrote the rules down, and both people and AI&nbsp;follow them</p>
+          <h2 class="t-h2"><span class="ds-only-desktop">We stopped using Figma branches</span><span class="ds-only-mobile">One Figma page for each stage</span></h2>
+          <p class="ds-only-desktop">Branches made it hard to find the current mockup. Links in user stories pointed to branches and confused developers and analysts. The draft, the development version and the production version now live on separate pages in one file. Designers and AI follow the documented rules.</p>
+          <p class="ds-only-mobile">Branches made it hard to find the current mockup. The draft, the development version and the production version now live on separate pages in one file.</p>
         </div>
       </div>
-      <div class="split split--wide-gap" style="grid-template-columns: 519fr 569fr">
-        <div class="args--col">
-          <div class="arg"><h4>Branches mixed up&nbsp;versions</h4><p>It&nbsp;was unclear where the current mockup was</p></div>
-          <div class="arg"><h4>Production isn’t edited by&nbsp;accident</h4><p>The final mockup on&nbsp;the “In&nbsp;production” page is&nbsp;frozen&nbsp;— nobody touches&nbsp;it</p></div>
-          <div class="arg"><h4>Four component statuses</h4><p>🚧 in&nbsp;progress,<br>👀 in&nbsp;review,<br>✅ ready,<br>⛔ deprecated</p></div>
-        </div>
-        <ol class="steps" aria-label="Task stages">
-          <li class="step"><h4>In&nbsp;progress</h4><p>the designer builds the mockup</p></li>
-          <li aria-hidden="true"><img class="step-arrow" src="../../assets/img/arrow_down.png" width="20" height="20" alt=""></li>
-          <li class="step"><h4>In&nbsp;development</h4><p>the page is&nbsp;frozen while the feature is&nbsp;being coded</p></li>
-          <li aria-hidden="true"><img class="step-arrow" src="../../assets/img/arrow_down.png" width="20" height="20" alt=""></li>
-          <li class="step"><h4>In&nbsp;production</h4><p>the final snapshot, hands off</p></li>
-          <li aria-hidden="true"><img class="step-arrow" src="../../assets/img/arrow_down.png" width="20" height="20" alt=""></li>
-          <li class="step"><h4>Main Flow</h4><p>the current version of&nbsp;the whole section</p></li>
-        </ol>
-      </div>
+      <ol class="ds-process" aria-label="Task stages">
+        <li class="ds-process__stage"><h3>In progress</h3><p>The designer builds the mockup</p></li>
+        <li class="ds-process__stage"><h3>In development</h3><p>We lock the version while it’s in development</p></li>
+        <li class="ds-process__stage"><h3>In production</h3><p>We save the final mockup after release</p></li>
+        <li class="ds-process__stage ds-process__main"><h3>Main Flow</h3><p>The current flow for the whole section</p></li>
+      </ol>
     </section>
 
-    <section class="card">
+    <section class="card ds-results-mobile">
       <div class="section__head">
         <p class="eyebrow">06 · Results</p>
         <div class="title-block">
