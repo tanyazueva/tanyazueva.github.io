@@ -69,8 +69,10 @@
 
   <div class="sections">
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 600fr 480fr">
-        <img class="shot" src="{{P}}assets/img/sandyq/v1.webp" width="600" height="415" alt="PRIME subscription screens: home with a&nbsp;subscription banner, a&nbsp;free drink with the subscription, profile" loading="lazy">
+      <div class="fsec fsec--image-left">
+        <div class="shot shot--screens">
+          <img src="{{P}}assets/img/sandyq/v1.webp" width="1280" height="702" alt="PRIME subscription screens: home with a&nbsp;subscription banner, a&nbsp;free drink with the subscription, profile" loading="lazy">
+        </div>
         <div class="fsec__text">
           <p class="eyebrow">01</p>
           <h2 class="t-h2">PRIME subscription</h2>
@@ -80,19 +82,23 @@
     </section>
 
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 480fr 600fr">
+      <div class="fsec">
         <div class="fsec__text">
           <p class="eyebrow">02</p>
           <h2 class="t-h2">QR&nbsp;menu</h2>
           <div class="box"><p>Customers scan the QR&nbsp;code on&nbsp;the table and land in&nbsp;a&nbsp;menu where they can see photos of&nbsp;the dishes right away. This lifts order conversion, since choosing is&nbsp;easier, and increases the average check</p></div>
         </div>
-        <img class="shot" src="{{P}}assets/img/sandyq/v2.webp" width="600" height="415" alt="QR&nbsp;menu screens: dish catalog with photos, dish card, cart" loading="lazy">
+        <div class="shot shot--screens">
+          <img src="{{P}}assets/img/sandyq/v2.webp" width="1280" height="702" alt="QR&nbsp;menu screens: dish catalog with photos, dish card, cart" loading="lazy">
+        </div>
       </div>
     </section>
 
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 460fr 620fr">
-        <img class="shot" src="{{P}}assets/img/sandyq/v3.webp" width="460" height="310" alt="A&nbsp;table sign with a&nbsp;QR&nbsp;code for payment at&nbsp;the restaurant" loading="lazy">
+      <div class="fsec fsec--photo-left">
+        <div class="shot shot--photo">
+          <img src="{{P}}assets/img/sandyq/v3.webp" width="960" height="596" alt="A&nbsp;table sign with a&nbsp;QR&nbsp;code for payment at&nbsp;the restaurant" loading="lazy">
+        </div>
         <div class="fsec__text">
           <p class="eyebrow">03</p>
           <h2 class="t-h2">QR&nbsp;payment for orders</h2>
@@ -102,19 +108,23 @@
     </section>
 
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 460fr 600fr">
+      <div class="fsec fsec--promo">
         <div class="fsec__text">
           <p class="eyebrow">04</p>
           <h2 class="t-h2">Discount promo code at&nbsp;checkout and referral promo code</h2>
           <div class="box"><p>Users share the app with friends and get bonuses for the customers they bring in. Bonuses can cover part of&nbsp;the next order</p></div>
         </div>
-        <img class="shot" src="{{P}}assets/img/sandyq/v4.webp" width="600" height="394" alt="Referral program screens and entering a&nbsp;promo code at&nbsp;checkout" loading="lazy">
+        <div class="shot shot--promo">
+          <img src="{{P}}assets/img/sandyq/v4.webp" width="1072" height="660" alt="Referral program screens and entering a&nbsp;promo code at&nbsp;checkout" loading="lazy">
+        </div>
       </div>
     </section>
 
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 600fr 480fr">
-        <img class="shot" src="{{P}}assets/img/sandyq/v5.webp" width="600" height="415" alt="Table booking screens: choosing a&nbsp;date and time, booking confirmation, list of&nbsp;bookings" loading="lazy">
+      <div class="fsec fsec--image-left">
+        <div class="shot shot--screens">
+          <img src="{{P}}assets/img/sandyq/v5.webp" width="1280" height="702" alt="Table booking screens: choosing a&nbsp;date and time, booking confirmation, list of&nbsp;bookings" loading="lazy">
+        </div>
         <div class="fsec__text">
           <p class="eyebrow">05</p>
           <h2 class="t-h2">Table booking</h2>
@@ -124,13 +134,15 @@
     </section>
 
     <section class="card">
-      <div class="fsec" style="grid-template-columns: 480fr 600fr">
+      <div class="fsec">
         <div class="fsec__text">
           <p class="eyebrow">06</p>
           <h2 class="t-h2">Visit review</h2>
           <div class="box"><p>We&nbsp;built a&nbsp;review flow to&nbsp;get guest feedback quickly and improve service quality</p></div>
         </div>
-        <img class="shot" src="{{P}}assets/img/sandyq/v6.webp" width="600" height="415" alt="Visit review screens: star rating, comment, thank-you for the review" loading="lazy">
+        <div class="shot shot--screens">
+          <img src="{{P}}assets/img/sandyq/v6.webp" width="1280" height="702" alt="Visit review screens: star rating, comment, thank-you for the review" loading="lazy">
+        </div>
       </div>
     </section>
 
@@ -141,25 +153,22 @@
         <a class="accent-link" href="{{P}}cases/daladev.html">→ DalaDev core design system</a>
         <blockquote class="quote t-italic-m">This project reused the core design system we&nbsp;had built on&nbsp;earlier projects</blockquote>
         <p class="text">We&nbsp;had only designed light interfaces before, but thanks to&nbsp;well-structured design tokens the switch to&nbsp;a&nbsp;dark theme was quick and painless. Developers simply loaded a&nbsp;JSON file with the updated tokens, which cut implementation time significantly</p>
-        <div class="row2 lib-row" style="grid-template-columns: 650fr 460fr; gap: 10px">
-          <div class="stack">
-            <div class="box">
-              <h3>Adapting the design library:</h3>
-              <ul class="bullets">
-                <li>Copying the Figma file with tokens, components and assets</li>
-                <li>Updating color tokens for the dark theme</li>
-                <li>Checking that they apply correctly in&nbsp;components</li>
-                <li>Customizing product cards for the project</li>
-                <li>Launching the library in&nbsp;a&nbsp;separate file for mockups</li>
-              </ul>
-              <p>Typography and sizes stayed the same, but we&nbsp;tested the tokens for quick customization</p>
-            </div>
-            <div class="box">
-              <p>As&nbsp;a&nbsp;result, adapting the interface took minimal time, and the design stayed consistent in&nbsp;both themes</p>
-            </div>
+        <div class="row2 lib-row">
+          <div class="box">
+            <h3>Adapting the design library:</h3>
+            <ul class="bullets">
+              <li>Copying the Figma file with tokens, components and assets</li>
+              <li>Updating color tokens for the dark theme</li>
+              <li>Checking that they apply correctly in&nbsp;components</li>
+              <li>Customizing product cards for the project</li>
+              <li>Launching the library in&nbsp;a&nbsp;separate file for mockups</li>
+            </ul>
+            <p>Typography and sizes stayed the same, but we&nbsp;tested the tokens for quick customization</p>
+            <img class="lib-arrow" src="{{P}}assets/img/sandyq/library-arrow.svg" width="14" height="14" alt="">
+            <p>As&nbsp;a&nbsp;result, <strong>adapting the interface took minimal time</strong>, and the design stayed consistent in&nbsp;both themes</p>
           </div>
           <figure class="panel">
-            <img src="{{P}}assets/img/sandyq/lib.webp" width="396" height="342" alt="Component library showcase built on&nbsp;core tokens, and the Sandyq Prime library in&nbsp;the dark theme" loading="lazy">
+            <img src="{{P}}assets/img/sandyq/lib.webp" width="1312" height="1133" alt="Component library showcase built on&nbsp;core tokens, and the Sandyq Prime library in&nbsp;the dark theme" loading="lazy">
             <figcaption class="panel__cap">Left&nbsp;— the component library showcase on&nbsp;core design tokens. Right&nbsp;— the Sandyq Prime library on&nbsp;relinked tokens</figcaption>
           </figure>
         </div>
@@ -205,13 +214,13 @@
           </ul>
         </div>
       </div>
-      <p class="text">Bottom line: a&nbsp;systematic approach let&nbsp;us launch the app quickly, minimize errors and get high user engagement from day one</p>
+      <p class="text">Bottom line: a&nbsp;systematic approach let&nbsp;us launch the app quickly, minimize errors and get high user engagement from day one 💪</p>
     </section>
 
     <section class="card">
       <p class="eyebrow">09</p>
       <h2 class="t-h2">Results</h2>
-      <img class="pic" src="{{P}}assets/img/sandyq/results.webp" width="1120" height="248" alt="Orders dashboard: orders today, yesterday, over 30&nbsp;days and all time, with charts" loading="lazy">
+      <img class="pic" src="{{P}}assets/img/sandyq/results.webp" width="2048" height="455" alt="Orders dashboard: orders today, yesterday, over 30&nbsp;days and all time, with charts" loading="lazy">
       <div class="row2">
         <div class="box">
           <h3>Business metrics:</h3>

@@ -1,4 +1,7 @@
-/* Кейс Sandyq Prime: компоненты кейсов из Notion (дополняют case.css) */
+/* Кейс Sandyq Prime */
+.case-top { padding-top: 16px; padding-bottom: 40px; }
+.cover img { aspect-ratio: 2 / 1; object-fit: cover; }
+.case .eyebrow { font-size: 13px; line-height: 19px; color: rgba(255, 255, 255, .58); }
 
 /* Ссылки-пилюли под заголовком */
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -12,8 +15,7 @@ a.pill[href]:hover { border-color: var(--ink); }
 .box { background: var(--card-raised); border-radius: var(--r-l); padding: 24px; display: flex; flex-direction: column; gap: 12px; }
 .box h3 { font: var(--type-body-medium); color: var(--ink); }
 .box p, .text { font: var(--type-text); color: var(--ink-soft); }
-.stack { display: flex; flex-direction: column; gap: 24px; }
-.stack > .box:last-child { flex: 1; }
+.box .lib-arrow { flex: none; margin-block: 12px; }
 
 /* Маркированный список с акцентными точками */
 .bullets { display: flex; flex-direction: column; gap: 8px; }
@@ -31,11 +33,23 @@ a.pill[href]:hover { border-color: var(--ink); }
 .figures { display: flex; flex-direction: column; gap: 16px; }
 
 /* Раздел «визуал + текст» */
-.fsec { display: grid; gap: 40px; align-items: start; }
+.fsec {
+  display: grid;
+  grid-template-columns: minmax(0, 480fr) minmax(0, 600fr);
+  gap: 40px;
+  align-items: start;
+}
+.fsec--image-left { grid-template-columns: minmax(0, 600fr) minmax(0, 480fr); }
+.fsec--photo-left { grid-template-columns: minmax(0, 460fr) minmax(0, 620fr); }
+.fsec--promo { grid-template-columns: minmax(0, 460fr) minmax(0, 600fr); justify-content: start; max-width: 1100px; }
+.lib-row { grid-template-columns: minmax(0, 650fr) minmax(0, 460fr); gap: 10px; }
 .fsec__text { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-.shot { width: 100%; border-radius: var(--r-l); }
+.shot { display: grid; align-self: center; justify-items: unsafe center; overflow: hidden; border-radius: var(--r-l); }
+.shot img { width: 100%; }
+.shot--screens img { width: 106.6667%; max-width: none; }
+.shot--photo, .shot--promo { padding-inline: 32px; }
+.shot--photo img { border-radius: 14px; }
 .pic { width: 100%; border-radius: var(--r-m); }
-.row2 > .shot { align-self: center; }
 
 /* Плашка-визуал с подписью */
 .panel { margin: 0; background: var(--card-raised); border-radius: var(--r-l); padding: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; }
@@ -47,14 +61,23 @@ a.pill[href]:hover { border-color: var(--ink); }
 .accent-link { align-self: flex-start; font: var(--type-body-medium); color: var(--accent); }
 .accent-link:hover { text-decoration: underline; }
 
+@media (min-width: 761px) {
+  .case .t-h1 { font: 600 39px/53px var(--sans); }
+  .case .t-h2, .figures .tile__num { font: 600 31px/42px var(--sans); }
+  .box p, .text, .bullets li, .intro .sub, .fact__value, .figures .tile p { font-size: 17px; line-height: 23px; }
+  .fact__value { font-weight: 600; }
+}
+
 @media (max-width: 1100px) {
-  .fsec, .row2, .lib-row { grid-template-columns: 1fr !important; }
+  .fsec, .row2 { grid-template-columns: minmax(0, 1fr); }
   .fsec { gap: 24px; }
   .fsec__text { order: -1; }
   .minis--3 { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 760px) {
+  .case-top { padding-top: 12px; padding-bottom: 16px; }
+  .shot--photo, .shot--promo { padding-inline: 0; }
   .row2 { gap: 16px; }
   .box { padding: 20px; }
   .box h3 { font: var(--type-body-medium); }
