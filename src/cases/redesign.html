@@ -3,6 +3,7 @@
 <head>
 <!--HEAD Полный редизайн БАЗАР&nbsp;— Таня Зуева|Рестайлинг, а&nbsp;не&nbsp;редизайн: новый визуальный язык БАЗАР на&nbsp;iOS, Android и&nbsp;Web&nbsp;— шрифт, иконки, цвет бренда, стекло, 3D-графика и&nbsp;универсальный лейаут|cases/redesign.html-->
 <link rel="stylesheet" href="{{P}}assets/css/case.css">
+<link rel="stylesheet" href="{{P}}assets/css/case-icons.css">
 <link rel="stylesheet" href="{{P}}assets/css/cases/redesign.css">
 </head>
 <body class="redesign">
@@ -106,60 +107,79 @@
         <div class="section__head">
           <p class="eyebrow">02 · Иконки</p>
           <div class="title-block">
-            <h2 class="t-h2">Единый стиль иконок</h2>
+            <h2 class="t-h2">Иконки в&nbsp;одном стиле</h2>
             <p>Иконки были разные по&nbsp;стилю и&nbsp;толщине. Я перерисовала 213&nbsp;иконок и&nbsp;описала гайд: 53&nbsp;правила&nbsp;— толщина, зазоры, радиусы, три размера под&nbsp;толщину шрифта. По&nbsp;нему новые иконки может рисовать даже Claude 😳</p>
           </div>
         </div>
-        <div class="rd-icons">
-          <div class="rd-icon-set" role="img" aria-label="Набор перерисованных иконок">
-            <img src="{{P}}assets/img/redesign/rd-glyph-home.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-search.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-bell.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-chat-bubble.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-user.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-share.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-pie-chart.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-images.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-smile.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-settings.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-calendar.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-lock.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-camera.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-eye.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-link.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-pdf.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-pinned.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-suitcase.svg" width="24" height="24" alt="" loading="lazy">
-            <img src="{{P}}assets/img/redesign/rd-glyph-thumbs-up.svg" width="24" height="24" alt="" loading="lazy">
+        <div class="case-icons">
+          <div class="case-icons__comparison" role="img" aria-label="Было и&nbsp;стало: старые иконки разного стиля и&nbsp;новые в&nbsp;едином стиле">
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-rocket.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-rocket.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-post.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-post.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-send.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-send.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-bell.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-bell.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-chat.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-chat.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-share.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-share.svg" width="32" height="32" alt="">
+            </div>
+            <div class="case-icons__pair">
+              <img class="case-icons__old" src="{{P}}assets/img/design-system/old-smile.svg" width="32" height="32" alt="">
+              <img src="{{P}}assets/img/design-system/arrow-down.svg" width="14" height="14" alt="">
+              <img src="{{P}}assets/img/design-system/new-smile.svg" width="32" height="32" alt="">
+            </div>
           </div>
-          <div class="rd-icon-sizes">
-            <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="" loading="lazy">Избранное</span>
-            <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark1.svg" width="20" height="20" alt="" loading="lazy">Избранное</span>
-            <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark2.svg" width="16" height="16" alt="" loading="lazy">Избранное</span>
+          <div class="case-icons__examples">
+            <div class="case-icons__set" role="img" aria-label="Набор перерисованных иконок">
+              <img src="{{P}}assets/img/redesign/rd-glyph-home.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-search.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-bell.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-chat-bubble.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-user.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-share.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-pie-chart.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-images.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-smile.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-settings.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-calendar.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-lock.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-camera.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-eye.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-link.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-pdf.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-pinned.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-suitcase.svg" width="24" height="24" alt="">
+              <img src="{{P}}assets/img/redesign/rd-glyph-thumbs-up.svg" width="24" height="24" alt="">
+            </div>
+            <div class="case-icons__sizes" role="img" aria-label="Иконка «Избранное» в трёх размерах">
+              <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark.svg" width="24" height="24" alt="">Избранное</span>
+              <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark1.svg" width="20" height="20" alt="">Избранное</span>
+              <span><img src="{{P}}assets/img/redesign/rd-glyph-bookmark2.svg" width="16" height="16" alt="">Избранное</span>
+            </div>
           </div>
-        </div>
-        <div class="rd-icon-changes">
-          <div class="rd-icon-changes__row"><span>Было</span><div>
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-rocket.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-post.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-send-message.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-bell.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-chat-bubble.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-share.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-ico-smile-plus1.svg" width="32" height="32" alt="" loading="lazy">
-            </div></div>
-<div class="rd-icon-changes__row"><span>Стало</span><div>
-              <img src="{{P}}assets/img/redesign/rd-glyph-rocket.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-post.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-send-message.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-bell1.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-chat-bubble1.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-share1.svg" width="32" height="32" alt="" loading="lazy">
-              <img src="{{P}}assets/img/redesign/rd-glyph-smile-plus.svg" width="32" height="32" alt="" loading="lazy">
-            </div></div>
         </div>
       </div>
     </section>

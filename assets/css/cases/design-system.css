@@ -40,27 +40,6 @@
   color: var(--ink); font: var(--type-small);
 }
 
-.ds-icons-section, .ds-icons { gap: 24px; }
-.ds-icons { display: grid; }
-.ds-icons__comparison {
-  display: grid; grid-template-columns: repeat(7, minmax(0, 32px));
-  justify-content: center; gap: 24px; padding: 34px 40px;
-}
-.ds-icons__pair {
-  display: grid; grid-template-rows: 32px 16px 32px;
-  place-items: center; gap: 6px;
-}
-.ds-icons__pair img { max-width: 100%; object-fit: contain; }
-.ds-icons__old { opacity: .76; }
-.ds-icons__examples { display: grid; gap: 12px; }
-.ds-icons__set, .ds-icons__sizes {
-  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
-  border-radius: var(--r-l); background: var(--card-raised);
-}
-.ds-icons__set { gap: 16px; padding: 32px; }
-.ds-icons__sizes { gap: 16px 32px; padding: 16px; font: var(--type-label-strong); }
-.ds-icons__sizes span { display: flex; gap: 4px; align-items: center; }
-
 .ds-guide {
   display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(0, 55.56%);
   gap: 16px 24px; padding: 16px 20px; border-radius: var(--r-m); background: var(--card-raised);
@@ -108,9 +87,6 @@
   .case--ds .sections { gap: 12px; }
   .ds-results-intro .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ds-results-intro .tile__num { font-size: clamp(19px, 6.15vw, 24px); }
-  .ds-icons__comparison { gap: 7px; padding: 22px 12px; }
-  .ds-icons__set { gap: 12px; padding: 16px; }
-  .ds-icons__sizes { gap: 12px 16px; }
   .ds-guide { padding-inline: 16px; gap: 12px; }
   .ds-guide__layer { width: 17.6%; }
   .ds-guide__original { width: min(51%, 162px); }

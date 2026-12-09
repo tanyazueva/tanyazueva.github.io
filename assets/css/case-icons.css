@@ -1,0 +1,26 @@
+.case-icons-section, .case-icons { gap: 24px; }
+.case-icons { display: grid; }
+.case-icons__comparison {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 32px));
+  justify-content: center; gap: 24px; padding: 34px 40px;
+}
+.case-icons__pair {
+  display: grid; grid-template-rows: 32px 16px 32px;
+  place-items: center; gap: 6px;
+}
+.case-icons__pair img { max-width: 100%; object-fit: contain; }
+.case-icons__old { opacity: .76; }
+.case-icons__examples { display: grid; gap: 12px; }
+.case-icons__set, .case-icons__sizes {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  border-radius: var(--r-l); background: var(--card-raised);
+}
+.case-icons__set { gap: 16px; padding: 32px; }
+.case-icons__sizes { gap: 16px 32px; padding: 16px; font: var(--type-label-strong); }
+.case-icons__sizes span { display: flex; gap: 4px; align-items: center; }
+
+@media (max-width: 760px) {
+  .case-icons__comparison { gap: 7px; padding: 22px 12px; }
+  .case-icons__set { gap: 12px; padding: 16px; }
+  .case-icons__sizes { gap: 12px 16px; }
+}
