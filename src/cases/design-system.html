@@ -71,7 +71,6 @@
             <h4>Общие токены по роли</h4>
             <p>Для одной роли заливки используем общий семантический токен.</p>
             <p class="ds-token-example__mapping"><span>Было</span> <code>badge/bg/secondary</code> → <span>стало</span> <code>bg/secondary</code></p>
-            <p class="ds-only-mobile ds-token-example__note">Ещё пример · <code>bg/brand</code> для кнопки, чипа и FAB</p>
           </div>
           <div class="arg"><h4>Один макет на&nbsp;все платформы</h4><p>Manrope вместо трёх системных шрифтов и&nbsp;общие компоненты для&nbsp;iOS, Android и&nbsp;Web</p></div>
         </div>
@@ -104,7 +103,7 @@
       </div>
       <div class="ds-status">
         <div>
-          <h4>Дополнительно · <span class="ds-only-desktop">Новые статусы компонентов</span><span class="ds-only-mobile">Статусы компонентов</span></h4>
+          <h4>Дополнительно · Новые статусы компонентов</h4>
           <p>По статусу видно, что ещё в работе и что уже можно передавать в разработку.</p>
         </div>
         <ul class="ds-status__list" aria-label="Статусы компонентов"><li>🚧 В работе</li><li>👀 На проверке</li><li>✅ Готов</li><li>⛔ Устарел</li></ul>
@@ -201,18 +200,17 @@
       </div>
       <div class="ds-guide">
         <div class="ds-guide__description">
-          <p class="eyebrow ds-only-mobile">Фрагмент гайда</p>
           <h3 class="t-h3">Имя слоя описывает его роль</h3>
           <p>Например, контейнер с содержимым называем <code>Content</code>, а подпись — <code>Label</code>.</p>
         </div>
         <table class="ds-guide__examples">
+          <colgroup><col class="ds-guide__layer"><col class="ds-guide__original"><col></colgroup>
           <thead><tr><th scope="col">Слой</th><th scope="col">Исходное имя</th><th scope="col">Имя по гайду</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Frame</th><td><code>Frame 12</code><code class="ds-only-desktop">Block</code><code class="ds-only-desktop">112</code></td><td><code>Content</code></td></tr>
-            <tr><th scope="row">Text</th><td><code lang="ru">О БАЗАР</code><code class="ds-only-desktop">text_block</code></td><td><code>Label</code></td></tr>
+            <tr><th scope="row">Frame</th><td><code>Frame 12</code><code>Block</code><code>112</code></td><td><code>Content</code></td></tr>
+            <tr><th scope="row">Text</th><td><code lang="ru">О БАЗАР</code><code>text_block</code></td><td><code>Label</code></td></tr>
           </tbody>
         </table>
-        <a class="ds-only-mobile ds-guide__link" href="https://www.figma.com/design/nPBQrtT8B7OgHLzjnsPOmX?node-id=2692-689">Открыть гайд в Figma</a>
       </div>
       <div class="args">
         <div class="arg"><h4>Правки не&nbsp;слетают</h4><p>Когда меняешь вариант компонента, Figma сохраняет правки только у&nbsp;слоёв с&nbsp;одинаковыми именами</p></div>
@@ -224,34 +222,18 @@
       <div class="section__head">
         <p class="eyebrow">05 · Процесс</p>
         <div class="title-block">
-          <h2 class="t-h2"><span class="ds-only-desktop">Отказались от веток в Figma</span><span class="ds-only-mobile">У каждого этапа — своя страница в Figma</span></h2>
-          <p class="ds-only-desktop">В ветках было трудно найти актуальный макет, они путали разработчиков и аналитиков, потому что в сторях расставлены ссылки на ветки. Теперь черновик, макет для разработки и версия на проде лежат на отдельных страницах одного файла. Правила записали в документы, по ним работают и люди, и ИИ.</p>
-          <p class="ds-only-mobile">В ветках было трудно найти актуальный макет. Теперь черновик, макет для разработки и версия на проде лежат на отдельных страницах одного файла.</p>
+          <h2 class="t-h2">Отказались от веток в Figma</h2>
+          <p>В ветках было трудно найти актуальный макет, они путали разработчиков и аналитиков, потому что в сторях расставлены ссылки на ветки. Теперь черновик, макет для разработки и версия на проде лежат на отдельных страницах одного файла. Правила записали в документы, по ним работают и люди, и ИИ.</p>
         </div>
       </div>
       <ol class="ds-process" aria-label="Этапы задачи">
         <li class="ds-process__stage"><h3>В работе</h3><p>Дизайнер собирает макет</p></li>
         <li class="ds-process__stage"><h3>В разработке</h3><p>Фиксируем версию на время разработки</p></li>
         <li class="ds-process__stage"><h3>На проде</h3><p>Сохраняем финальный макет после релиза</p></li>
-        <li class="ds-process__stage ds-process__main"><h3>Main Flow</h3><p>Актуальный сценарий всего раздела</p></li>
+        <li class="ds-process__stage"><h3>Main Flow</h3><p>Актуальный сценарий всего раздела</p></li>
       </ol>
     </section>
 
-    <section class="card ds-results-mobile">
-      <div class="section__head">
-        <p class="eyebrow">06 · Результаты</p>
-        <div class="title-block">
-          <h2 class="t-h2">Что изменилось за&nbsp;полгода</h2>
-          <p>Цифры команды и&nbsp;мои&nbsp;— за&nbsp;полгода</p>
-        </div>
-      </div>
-      <ul class="tiles">
-        <li class="tile"><span class="tile__num">507 → ~190</span><p>цветов в&nbsp;палитре&nbsp;— без&nbsp;дублей и&nbsp;опечаток</p></li>
-        <li class="tile"><span class="tile__num">17 → 6</span><p>библиотек вместо разрозненных файлов</p></li>
-        <li class="tile"><span class="tile__num">48</span><p>задач на&nbsp;компоненты для&nbsp;трёх платформ за&nbsp;две недели</p></li>
-        <li class="tile"><span class="tile__num">≈2×</span><p>быстрее сборка новой фичи</p></li>
-      </ul>
-    </section>
   </div>
 </main>
 

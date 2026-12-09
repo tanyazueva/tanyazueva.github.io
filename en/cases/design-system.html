@@ -40,7 +40,7 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../../assets/css/case.css?v=a940e6f2">
-<link rel="stylesheet" href="../../assets/css/cases/design-system.css?v=accaf434">
+<link rel="stylesheet" href="../../assets/css/cases/design-system.css?v=bbb232f6">
 </head>
 <body class="ds-case">
 <div class="wrap">
@@ -114,7 +114,6 @@ if (location.hostname === "tanyazu.com") {
             <h4>Shared tokens by role</h4>
             <p>We use one semantic token for fills that serve the same role.</p>
             <p class="ds-token-example__mapping"><span>Before</span> <code>badge/bg/secondary</code> → <span>after</span> <code>bg/secondary</code></p>
-            <p class="ds-only-mobile ds-token-example__note">Another example · <code>bg/brand</code> for a button, chip and FAB</p>
           </div>
           <div class="arg"><h4>One mockup for every platform</h4><p>Manrope instead of&nbsp;three system fonts, plus shared components for iOS, Android and Web</p></div>
         </div>
@@ -147,7 +146,7 @@ if (location.hostname === "tanyazu.com") {
       </div>
       <div class="ds-status">
         <div>
-          <h4>Additional · <span class="ds-only-desktop">New component statuses</span><span class="ds-only-mobile">Component statuses</span></h4>
+          <h4>Additional · New component statuses</h4>
           <p>Statuses show what’s still in progress and what’s ready for development.</p>
         </div>
         <ul class="ds-status__list" aria-label="Component statuses"><li>🚧 In progress</li><li>👀 In review</li><li>✅ Ready</li><li>⛔ Deprecated</li></ul>
@@ -244,18 +243,17 @@ if (location.hostname === "tanyazu.com") {
       </div>
       <div class="ds-guide">
         <div class="ds-guide__description">
-          <p class="eyebrow ds-only-mobile">From the guide</p>
           <h3 class="t-h3">Name layers by their role</h3>
           <p>For example, name a container with content <code>Content</code> and a label <code>Label</code>.</p>
         </div>
         <table class="ds-guide__examples">
+          <colgroup><col class="ds-guide__layer"><col class="ds-guide__original"><col></colgroup>
           <thead><tr><th scope="col">Layer</th><th scope="col">Original name</th><th scope="col">Name in the guide</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Frame</th><td><code>Frame 12</code><code class="ds-only-desktop">Block</code><code class="ds-only-desktop">112</code></td><td><code>Content</code></td></tr>
-            <tr><th scope="row">Text</th><td><code lang="ru">О БАЗАР</code><code class="ds-only-desktop">text_block</code></td><td><code>Label</code></td></tr>
+            <tr><th scope="row">Frame</th><td><code>Frame 12</code><code>Block</code><code>112</code></td><td><code>Content</code></td></tr>
+            <tr><th scope="row">Text</th><td><code lang="ru">О БАЗАР</code><code>text_block</code></td><td><code>Label</code></td></tr>
           </tbody>
         </table>
-        <a class="ds-only-mobile ds-guide__link" href="https://www.figma.com/design/nPBQrtT8B7OgHLzjnsPOmX?node-id=2692-689" data-goatcounter-click="Ссылка: figma.com — Новая дизайн-система (EN)" data-goatcounter-title="Ссылка: figma.com — Новая дизайн-система (EN)">Open the guide in Figma</a>
       </div>
       <div class="args">
         <div class="arg"><h4>Overrides don’t get lost</h4><p>When you switch a&nbsp;component variant, Figma keeps overrides only on&nbsp;layers with matching names</p></div>
@@ -267,34 +265,18 @@ if (location.hostname === "tanyazu.com") {
       <div class="section__head">
         <p class="eyebrow">05 · Process</p>
         <div class="title-block">
-          <h2 class="t-h2"><span class="ds-only-desktop">We stopped using Figma branches</span><span class="ds-only-mobile">One Figma page for each stage</span></h2>
-          <p class="ds-only-desktop">Branches made it hard to find the current mockup. Links in user stories pointed to branches and confused developers and analysts. The draft, the development version and the production version now live on separate pages in one file. Designers and AI follow the documented rules.</p>
-          <p class="ds-only-mobile">Branches made it hard to find the current mockup. The draft, the development version and the production version now live on separate pages in one file.</p>
+          <h2 class="t-h2">We stopped using Figma branches</h2>
+          <p>Branches made it hard to find the current mockup. Links in user stories pointed to branches and confused developers and analysts. The draft, the development version and the production version now live on separate pages in one file. Designers and AI follow the documented rules.</p>
         </div>
       </div>
       <ol class="ds-process" aria-label="Task stages">
         <li class="ds-process__stage"><h3>In progress</h3><p>The designer builds the mockup</p></li>
         <li class="ds-process__stage"><h3>In development</h3><p>We lock the version while it’s in development</p></li>
         <li class="ds-process__stage"><h3>In production</h3><p>We save the final mockup after release</p></li>
-        <li class="ds-process__stage ds-process__main"><h3>Main Flow</h3><p>The current flow for the whole section</p></li>
+        <li class="ds-process__stage"><h3>Main Flow</h3><p>The current flow for the whole section</p></li>
       </ol>
     </section>
 
-    <section class="card ds-results-mobile">
-      <div class="section__head">
-        <p class="eyebrow">06 · Results</p>
-        <div class="title-block">
-          <h2 class="t-h2">What changed in&nbsp;six months</h2>
-          <p>Team numbers and mine&nbsp;— over six months</p>
-        </div>
-      </div>
-      <ul class="tiles">
-        <li class="tile"><span class="tile__num">507 → ~190</span><p>colors in&nbsp;the palette&nbsp;— no&nbsp;duplicates or&nbsp;typos</p></li>
-        <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;scattered files</p></li>
-        <li class="tile"><span class="tile__num">48</span><p>component tasks for three platforms in&nbsp;two weeks</p></li>
-        <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
-      </ul>
-    </section>
   </div>
 </main>
 
