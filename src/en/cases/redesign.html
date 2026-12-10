@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!--HEAD BAZAR full redesign&nbsp;— Tanya Zueva|A&nbsp;restyle, not a&nbsp;redesign: a&nbsp;new visual language for BAZAR on&nbsp;iOS, Android and Web&nbsp;— typeface, icons, brand color, glass, 3D&nbsp;graphics and a&nbsp;universal layout|cases/redesign.html-->
+<!--HEAD How we redesigned BAZAR&nbsp;— Tanya Zueva|We updated the interface on iOS, Android and web without interrupting development.|cases/redesign.html-->
 <link rel="stylesheet" href="{{P}}assets/css/case.css">
 <link rel="stylesheet" href="{{P}}assets/css/case-icons.css">
 <link rel="stylesheet" href="{{P}}assets/css/cases/redesign.css">
@@ -15,45 +15,56 @@
 </div>
 
 <main class="wrap wrap--case case">
-  <section class="card intro">
-    <ul class="tags"><li class="tag">Fintech</li><li class="tag">Social network</li><li class="tag">iOS · Android · Web</li></ul>
-    <div class="title-block">
-      <h1 class="t-h1">BAZAR</h1>
-      <p class="sub">A&nbsp;social network for retail investors and financial services in&nbsp;one app</p>
-    </div>
-    <dl class="facts">
-      <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
-      <div class="fact"><dt class="fact__label">Timeline</dt><dd class="fact__value">Since June 2026</dd></div>
-      <div class="fact"><dt class="fact__label">Platforms</dt><dd class="fact__value">iOS, Android and Web</dd></div>
-    </dl>
-    <div class="block">
-      <h3 class="t-h3">Challenge</h3>
-      <p>The CEO wanted design with its own visual signature&nbsp;— and speed: design must not slow development down. Four designers, three platforms, and development could not stop</p>
-    </div>
-    <div class="block block--tiles">
-      <h3 class="t-h3">Results</h3>
-      <ul class="tiles">
-        <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
-        <li class="tile"><span class="tile__num">−62&nbsp;%</span><p>color variables: 507&nbsp;→&nbsp;190</p></li>
-        <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;a&nbsp;mess of&nbsp;files</p></li>
-        <li class="tile"><span class="tile__num">100&nbsp;%</span><p>of&nbsp;the plan approved by&nbsp;the CEO</p></li>
-      </ul>
-    </div>
-    <div class="block block--list">
-      <h3 class="t-h3">One product language</h3>
-      <ul class="done">
-        <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h4>One system for three platforms</h4><p>A&nbsp;few shared libraries for iOS, Android and Web instead of&nbsp;17</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_smile.svg" width="24" height="24" alt=""></span><div><h4>Icons in&nbsp;one style</h4><p>A&nbsp;single style and a&nbsp;guide for drawing new ones</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_chat.svg" width="24" height="24" alt=""></span><div><h4>Editorial guidelines</h4><p>Shared interface copy rules for the whole team</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_images.svg" width="24" height="24" alt=""></span><div><h4>Graphics with one signature</h4><p>We&nbsp;keep the prompts, so&nbsp;illustrations stay in&nbsp;one style</p></div></li>
-      </ul>
-    </div>
-  </section>
+  <div class="rd-overview">
+    <aside class="card rd-product" aria-label="BAZAR">
+      <div class="rd-product__identity">
+        <img src="{{P}}assets/img/redesign/rd_bazar_logo.svg" width="176" height="50" alt="BAZAR">
+        <p>A social network about investing and personal finance</p>
+      </div>
+      <a class="rd-product__link" href="https://finbazar.ru/" target="_blank" rel="noopener">Open BAZAR <span aria-hidden="true">→</span></a>
+    </aside>
+    <section class="card intro" aria-labelledby="redesign-title">
+      <div class="title-block">
+        <h1 id="redesign-title" class="t-h1">How we redesigned BAZAR</h1>
+        <p class="sub">We updated the interface on iOS, Android and web without interrupting development.</p>
+      </div>
+      <div class="rd-cover">
+        <img src="{{P}}assets/img/redesign/rd_case_cover.webp" width="1774" height="887" alt="The BAZAR mark in its previous purple and new lime brand colors" decoding="async">
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
+        <div class="fact"><dt class="fact__label">Timeline</dt><dd class="fact__value">Since June 2026</dd></div>
+        <div class="fact"><dt class="fact__label">Platforms</dt><dd class="fact__value">iOS, Android and Web</dd></div>
+      </dl>
+      <div class="block">
+        <h2 class="t-h3">Challenge</h2>
+        <p>The CEO wanted design with its own visual signature&nbsp;— and speed: design must not slow development down. Four designers, three platforms, and development could not stop</p>
+      </div>
+      <div class="block block--tiles">
+        <h2 class="t-h3">Results</h2>
+        <ul class="tiles">
+          <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
+          <li class="tile"><span class="tile__num">−62&nbsp;%</span><p>color variables: 507&nbsp;→&nbsp;190</p></li>
+          <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;a&nbsp;mess of&nbsp;files</p></li>
+          <li class="tile"><span class="tile__num">100&nbsp;%</span><p>of&nbsp;the plan approved by&nbsp;the CEO</p></li>
+        </ul>
+      </div>
+      <div class="block block--list">
+        <h2 class="t-h3">One product language</h2>
+        <ul class="done">
+          <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h4>One system for three platforms</h4><p>A&nbsp;few shared libraries for iOS, Android and Web instead of&nbsp;17</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_smile.svg" width="24" height="24" alt=""></span><div><h4>Icons in&nbsp;one style</h4><p>A&nbsp;single style and a&nbsp;guide for drawing new ones</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_chat.svg" width="24" height="24" alt=""></span><div><h4>Editorial guidelines</h4><p>Shared interface copy rules for the whole team</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="{{P}}assets/img/redesign/rd_ic_images.svg" width="24" height="24" alt=""></span><div><h4>Graphics with one signature</h4><p>We&nbsp;keep the prompts, so&nbsp;illustrations stay in&nbsp;one style</p></div></li>
+        </ul>
+      </div>
+    </section>
+  </div>
 
   <div class="sections">
     <section class="card rd-main">
       <div class="title-block">
-        <h2 class="t-h2">A&nbsp;restyle, not a&nbsp;redesign</h2>
+        <h2 class="t-h2">What changed</h2>
         <p class="sub">We&nbsp;change the visual language, not the user flows. Users don’t have to&nbsp;relearn anything, and development switches over in&nbsp;batches</p>
       </div>
       <div class="block block--list">
