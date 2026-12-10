@@ -167,8 +167,8 @@ def header(lang: str, path: str, prefix: str, pages: str) -> str:
     page = path or "index.html"
     ru_href = prefix + page
     en_href = prefix + "en/" + page
-    show_logo = not path or path in ("cases/redpolitika.html", "cases/redesign.html", "cases/ai.html", "cases/design-system.html")
-    logo_file = "mandarin-logo-128.webp" if path in ("", "cases/ai.html", "cases/design-system.html") else "mandarin-logo.png"
+    show_logo = not path or path in ("cases/redpolitika.html", "cases/redesign.html", "cases/ai.html", "cases/design-system.html", "cases/sandyq.html")
+    logo_file = "mandarin-logo-128.webp" if path in ("", "cases/ai.html", "cases/design-system.html", "cases/sandyq.html") else "mandarin-logo.png"
     logo = f'<img class="site-header__logo" src="{prefix}assets/img/home-v2/{logo_file}" width="32" height="32" alt="">' if show_logo else ""
     if lang == "ru":
         ru = '<span class="lang__item lang__item--active" aria-current="true">RU</span>'
