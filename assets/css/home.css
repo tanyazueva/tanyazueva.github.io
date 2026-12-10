@@ -105,10 +105,10 @@
   flex-direction: column;
   height: 100%;
   overflow: hidden;
-  border-radius: var(--r-m);
+  border-radius: var(--r-l);
   background: #1e1e1e;
 }
-.feature:focus-visible { border-radius: var(--r-m); }
+.feature:focus-visible { border-radius: var(--r-l); }
 .feature__preview { display: block; aspect-ratio: 313 / 176; overflow: hidden; }
 .feature__preview img { width: 100%; height: 100%; object-fit: cover; }
 .feature__preview--contain { background: #1b1c20; }
