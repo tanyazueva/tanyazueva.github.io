@@ -1,53 +1,121 @@
-/* Кейс Pana: блоки из Notion-кейса (плашки, буллеты, ряды «визуал + текст») */
-
-/* Ссылки-пилюли под заголовком */
-.cs-links { display: flex; flex-wrap: wrap; gap: 10px; }
-.cs-pill { display: inline-flex; align-items: center; padding: 10px 18px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); font: var(--type-body-medium); color: var(--ink); }
-a.cs-pill { transition: border-color .2s; }
-a.cs-pill:hover { border-color: var(--ink-soft); }
-
-/* Плашка на card-raised */
-.cs-panel { background: var(--card-raised); border-radius: var(--r-l); padding: 24px; display: flex; flex-direction: column; gap: 12px; }
-.cs-panel__title { font: var(--type-body-medium); }
-.cs-panel p { font: var(--type-text); color: var(--ink-soft); }
-
-/* Буллеты с акцентным маркером */
-.cs-bullets { display: flex; flex-direction: column; gap: 8px; }
-.cs-bullets li { display: flex; gap: 10px; font: var(--type-text); color: var(--ink-soft); }
-.cs-bullets li::before { content: "•"; flex: none; width: 11px; color: var(--accent); }
-
-/* Вводная */
-.cs-nums { display: flex; flex-direction: column; gap: 16px; }
-.cs-role .done { column-gap: 40px; }
-
-/* Раздел: визуал + текстовая колонка */
-.card.cs-row { display: grid; gap: 40px; align-items: start; }
-.cs-text { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-.cs-vis { display: block; width: 100%; height: auto; }
-
-/* 04 · B2B-кабинет */
-.cs-b2b { display: grid; grid-template-columns: 510fr 600fr; gap: 10px; align-items: start; }
-
-/* Выводы */
-.cs-outro { gap: 20px; }
-.cs-outro > p { font: var(--type-text); }
-.cs-outro .cs-bullets li { color: var(--ink); }
-.cs-outro .cs-bullets li::before { font-weight: 500; }
-
-@media (max-width: 1100px) {
-  .card.cs-row, .cs-b2b { grid-template-columns: 1fr !important; }
-  .cs-row .cs-vis { order: -1; }
+/* Pana case study */
+.pana {
+  --pana-body: 400 17px/23px var(--sans);
+  --pana-caption: 400 13px/19px var(--sans);
 }
+.pana .site-header__name { display: flex; align-items: center; gap: 12px; }
+.pana .lang__item--active { background: var(--card); }
+.pana .case-top { padding-top: 16px; padding-bottom: 40px; }
+.pana .cover img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
+.pana .t-h1 { font: 600 39px/53px var(--sans); }
+.pana .t-h2 { font: 600 31px/42px var(--sans); }
+.pana .t-h3 { font: 600 23px/31px var(--sans); }
+.pana .eyebrow { color: rgb(255 255 255 / 58%); font: var(--pana-caption); }
+.pana .tag { border-width: .5px; }
+.pana .sub, .pana .block > p, .pana-copy { color: var(--ink-soft); font: var(--pana-body); }
 
+.pana-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.pana-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-pill);
+  font: var(--type-body-medium);
+  transition: border-color .2s;
+}
+.pana-pill:hover, .pana-pill:focus-visible { border-color: var(--ink); }
+.pana-pill > img, .pana-play { flex: none; }
+.pana-play { width: 24px; height: 24px; display: grid; place-items: center; }
+.pana-play img { mask: url("../../img/pana/google-play-clip.svg") -1px 0 / 16px 16px no-repeat; }
+
+.pana-role .done { column-gap: 40px; }
+.pana-role-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  background: var(--line);
+  border-radius: var(--r-m);
+}
+.pana-role h3 { font: 600 17px/23px var(--sans); }
+
+.pana-feature, .pana-dashboard__row {
+  display: grid;
+  grid-template-columns: minmax(0, 480fr) minmax(0, 600fr);
+  gap: 40px;
+  align-items: start;
+}
+.pana-dashboard { gap: 24px; }
+.pana-dashboard__row { grid-template-columns: minmax(0, 462fr) minmax(0, 600fr); gap: 10px; }
+.pana-feature__text, .pana-detail { display: grid; gap: 24px; min-width: 0; }
+.pana-detail { gap: 10px; }
+.pana-detail h3 { font: var(--pana-body); }
+.pana-bullets { display: grid; gap: 8px; }
+.pana-bullets li { display: flex; gap: 10px; color: var(--ink-soft); font: var(--type-text); }
+.pana-bullets li::before { content: "•"; flex: none; width: 11px; color: var(--accent); }
+
+.pana-shot {
+  display: grid;
+  align-items: center;
+  justify-items: unsafe center;
+  align-self: center;
+  overflow: hidden;
+}
+.pana-shot img { width: 100%; height: auto; }
+.pana-shot--booking { aspect-ratio: 600 / 396; }
+.pana-shot--booking img { width: 108.3333%; max-width: none; }
+.pana-shot--reviews img, .pana-shot--corporate img, .pana-shot--dashboard img { width: 107.6667%; max-width: none; }
+.pana-shot--pricing img { width: 109.6667%; max-width: none; }
+.pana-shot--web img, .pana-shot--illustrations img { width: 89.3333%; }
+.pana-shot--illustrations img { aspect-ratio: 536 / 222; object-fit: cover; border-radius: 14px; }
+
+.pana-outcome { gap: 20px; }
+.pana-outcome > h2 { font: var(--type-heading-l); }
+.pana-outcome strong { color: var(--ink); font-weight: 500; }
+.pana-press {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  padding: 20px;
+  border-radius: var(--r-m);
+  background: var(--card-raised);
+}
+.pana-press__image { width: 100%; aspect-ratio: 200 / 127; object-fit: cover; border-radius: var(--r-sm); }
+.pana-press__content { display: grid; gap: 16px; justify-items: start; }
+.pana-press__text { display: grid; gap: 4px; }
+.pana-press__text p { color: var(--ink-soft); font: var(--type-small); }
+.pana-press__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 16px;
+  border-radius: var(--r-pill);
+  background: white;
+  color: var(--bg);
+  font: 600 13px/19px var(--sans);
+}
+.pana-press:hover .pana-press__action { background: var(--ink); }
+.pana-press:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+@media (max-width: 960px) {
+  .pana-feature, .pana-dashboard__row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .pana-shot { width: min(100%, 600px); justify-self: center; }
+  .pana-shot img { width: 100%; }
+  .pana-shot--booking { aspect-ratio: auto; }
+}
 @media (max-width: 760px) {
-  .cs-role .done { gap: 20px; }
-  .cs-panel { padding: 20px; }
-  .cs-pill { font: var(--type-small-medium); }
-  .card.cs-row { gap: 24px; }
-  .cs-bullets li, .cs-panel p, .cs-outro > p { font: var(--type-text); }
+  .pana .case-top { padding-top: 12px; padding-bottom: 16px; }
+  .pana .t-h1 { font: 600 32px/41px var(--sans); }
+  .pana .t-h2 { font: var(--type-heading-m); }
+  .pana .t-h3 { font: var(--type-heading-s); }
+  .pana-role .done { gap: 20px; }
+  .pana-feature__text, .pana-dashboard { gap: 12px; }
+  .pana-press { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .pana-press__image { max-width: 360px; }
+  .pana-press__action { min-height: 44px; }
 }
-
-/* Плитка-ссылка на статью Forbes */
-.tile--link { padding: 0; transition: background .2s; }
-.tile--link a { display: flex; flex-direction: column; gap: 4px; padding: 16px; height: 100%; }
-.tile--link:hover { background: #313136; }
