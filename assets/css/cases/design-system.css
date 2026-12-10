@@ -87,6 +87,7 @@
   .case--ds .sections { gap: 12px; }
   .ds-results-intro .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ds-results-intro .tile__num { font-size: clamp(19px, 6.15vw, 24px); }
+  .case--ds .case-results__metrics .tile__num { font-size: clamp(18px, 5.1vw, 26px); line-height: 1.35; }
   .ds-guide { padding-inline: 16px; gap: 12px; }
   .ds-guide__layer { width: 17.6%; }
   .ds-guide__original { width: min(51%, 162px); }
