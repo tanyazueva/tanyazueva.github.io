@@ -108,6 +108,9 @@ img.rd-sec__visual { align-self: center; }
 
 .redesign .footer-projects { padding-bottom: 24px; margin-bottom: 48px; }
 .redesign .contacts { padding: 64px 0 48px; }
+@media (min-width: 761px) {
+  .redesign .case-results__contribution { gap: 16px; }
+}
 
 @media (max-width: 1240px) {
   .rd-font { padding-inline: 12px; }
