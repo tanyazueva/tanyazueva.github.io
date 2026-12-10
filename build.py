@@ -227,6 +227,24 @@ def home_hero_art(lang: str, prefix: str) -> str:
     return "\n      ".join(out)
 
 
+def bazar_product(lang: str) -> str:
+    if lang == "ru":
+        brand = "БАЗАР"
+        description = "Соцсеть об инвестициях и личных финансах"
+        link = "Открыть БАЗАР"
+    else:
+        brand = "BAZAR"
+        description = "A social network about investing and personal finance"
+        link = "Open BAZAR"
+    return f"""<aside class="card bazar-product" aria-label="{brand}">
+      <div class="bazar-product__identity">
+        <img src="{{{{P}}}}assets/img/redesign/rd_bazar_logo.svg" width="176" height="50" alt="{brand}">
+        <p>{description}</p>
+      </div>
+      <a class="bazar-product__link" href="https://finbazar.ru/" target="_blank" rel="noopener">{link} <span aria-hidden="true">→</span></a>
+    </aside>"""
+
+
 def footer(current: str, lang: str, prefix: str, asset_prefix: str) -> str:
     """prefix — путь к главной своего языка, asset_prefix — к ресурсам сайта."""
     t = T[lang]
@@ -307,6 +325,8 @@ def build() -> None:
             html,
         )
         html = html.replace("<!--HEADER-->", header(lang, path, prefix, pages))
+        if "<!--BAZAR-PRODUCT-->" in html:
+            html = html.replace("<!--BAZAR-PRODUCT-->", bazar_product(lang))
         if "<!--HERO-ART-->" in html:
             html = html.replace("<!--HERO-ART-->", home_hero_art(lang, prefix))
         fm = re.search(r"<!--FOOTER (\S+)-->", html)

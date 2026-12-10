@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!--HEAD New design system&nbsp;— Tanya Zueva|One design system for iOS, Android and Web instead of&nbsp;17&nbsp;libraries: an&nbsp;audit, components for the redesign, icons, layer naming and a&nbsp;process without branches in&nbsp;Figma|cases/design-system.html-->
+<!--HEAD How we switched design systems&nbsp;— Tanya Zueva|One design system for iOS, Android and Web instead of&nbsp;17&nbsp;libraries: an&nbsp;audit, components for the redesign, icons, layer naming and a&nbsp;process without branches in&nbsp;Figma|cases/design-system.html-->
 <link rel="stylesheet" href="{{P}}assets/css/case.css">
 <link rel="stylesheet" href="{{P}}assets/css/case-icons.css">
+<link rel="stylesheet" href="{{P}}assets/css/cases/bazar-case.css">
 <link rel="stylesheet" href="{{P}}assets/css/cases/design-system.css">
 </head>
 <body class="ds-case">
@@ -15,47 +16,52 @@
 </div>
 
 <main class="wrap wrap--case case case--ds">
-  <section class="card intro">
-    <ul class="tags"><li class="tag">Design system</li><li class="tag">Figma</li><li class="tag">iOS · Android · Web</li></ul>
-    <div class="title-block">
-      <h1 class="t-h1">New design system</h1>
-      <p class="sub">One system for iOS, Android and Web instead of&nbsp;17&nbsp;libraries&nbsp;— so&nbsp;a&nbsp;small team can keep up&nbsp;with the business</p>
-    </div>
-    <dl class="facts">
-      <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
-      <div class="fact"><dt class="fact__label">My&nbsp;scope</dt><dd class="fact__value">Icons, components for the redesign, rules</dd></div>
-      <div class="fact"><dt class="fact__label">Platforms</dt><dd class="fact__value">iOS, Android and Web</dd></div>
-    </dl>
-    <div class="block">
-      <h3 class="t-h3">Challenge</h3>
-      <p>The system was built for a&nbsp;large company: 17&nbsp;libraries, 507&nbsp;colors, and its own font and components on&nbsp;each platform. Four designers each worked their own way, and the product needed speed</p>
-    </div>
-    <div class="block block--list">
-      <h3 class="t-h3">What I&nbsp;did</h3>
-      <ul class="done">
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt=""></span><div><h4>Icons</h4><p>Redrew all 213&nbsp;icons and wrote a&nbsp;guide&nbsp;— an&nbsp;agent can use it&nbsp;to&nbsp;draw and check icons</p></div></li>
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt=""></span><div><h4>A&nbsp;sandbox for the agent</h4><p>The agent edits a&nbsp;copy of&nbsp;a&nbsp;component, I&nbsp;review&nbsp;it&nbsp;— and only then do&nbsp;the changes go&nbsp;into the library</p></div></li>
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/ai/ic-document.svg" width="24" height="24" alt=""></span><div><h4>Layer naming</h4><p>We&nbsp;agreed to&nbsp;give identical layers identical names: one name instead of&nbsp;default layer names or&nbsp;3–5&nbsp;variants</p></div></li>
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd_ic_info.svg" width="24" height="24" alt=""></span><div><h4>Specifications</h4><p>Documented how to&nbsp;build, check and hand off a&nbsp;component to&nbsp;development</p></div></li>
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h4>Rules for AI</h4><p>Wrote rules Claude uses to&nbsp;check components before they go&nbsp;to&nbsp;development</p></div></li>
-        <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h4>Components for the redesign</h4><p>Updated 16&nbsp;components and filed 48&nbsp;development tasks for them</p></div></li>
-      </ul>
-    </div>
-    <section class="ds-results-intro">
-      <div class="section__head">
-        <div class="title-block">
-          <h2 class="t-h2">What changed in&nbsp;six months</h2>
-          <p>Team numbers and mine&nbsp;— over six months</p>
-        </div>
+  <div class="bazar-overview">
+    <!--BAZAR-PRODUCT-->
+    <section class="card intro" aria-labelledby="bazar-case-title">
+      <div class="title-block">
+        <h1 id="bazar-case-title" class="t-h1">How we switched design systems</h1>
+        <p class="sub">One system for iOS, Android and Web instead of&nbsp;17&nbsp;libraries&nbsp;— so&nbsp;a&nbsp;small team can keep up&nbsp;with the business</p>
       </div>
-      <ul class="tiles">
-        <li class="tile"><span class="tile__num">507 → ~190</span><p>colors in&nbsp;the palette&nbsp;— no&nbsp;duplicates or&nbsp;typos</p></li>
-        <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;scattered files</p></li>
-        <li class="tile"><span class="tile__num">48</span><p>component tasks for three platforms in&nbsp;two weeks</p></li>
-        <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
-      </ul>
+      <div class="bazar-cover">
+        <img src="{{P}}assets/img/design-system/case-cover.webp" width="2172" height="724" alt="Lime BAZAR logo and the BAZAR 2.0, Design and System tiles" decoding="async">
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
+        <div class="fact"><dt class="fact__label">My&nbsp;scope</dt><dd class="fact__value">Icons, components for the redesign, rules</dd></div>
+        <div class="fact"><dt class="fact__label">Platforms</dt><dd class="fact__value">iOS, Android and Web</dd></div>
+      </dl>
+      <div class="block">
+        <h3 class="t-h3">Challenge</h3>
+        <p>The system was built for a&nbsp;large company: 17&nbsp;libraries, 507&nbsp;colors, and its own font and components on&nbsp;each platform. Four designers each worked their own way, and the product needed speed</p>
+      </div>
+      <div class="block block--list">
+        <h3 class="t-h3">What I&nbsp;did</h3>
+        <ul class="done">
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd-glyph-image.svg" width="24" height="24" alt=""></span><div><h4>Icons</h4><p>Redrew all 213&nbsp;icons and wrote a&nbsp;guide&nbsp;— an&nbsp;agent can use it&nbsp;to&nbsp;draw and check icons</p></div></li>
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd-glyph-stars.svg" width="24" height="24" alt=""></span><div><h4>A&nbsp;sandbox for the agent</h4><p>The agent edits a&nbsp;copy of&nbsp;a&nbsp;component, I&nbsp;review&nbsp;it&nbsp;— and only then do&nbsp;the changes go&nbsp;into the library</p></div></li>
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/ai/ic-document.svg" width="24" height="24" alt=""></span><div><h4>Layer naming</h4><p>We&nbsp;agreed to&nbsp;give identical layers identical names: one name instead of&nbsp;default layer names or&nbsp;3–5&nbsp;variants</p></div></li>
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd_ic_info.svg" width="24" height="24" alt=""></span><div><h4>Specifications</h4><p>Documented how to&nbsp;build, check and hand off a&nbsp;component to&nbsp;development</p></div></li>
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h4>Rules for AI</h4><p>Wrote rules Claude uses to&nbsp;check components before they go&nbsp;to&nbsp;development</p></div></li>
+          <li class="done__item"><span class="done__icon ds-contribution-icon"><img src="{{P}}assets/img/redesign/rd_ic_copy.svg" width="24" height="24" alt=""></span><div><h4>Components for the redesign</h4><p>Updated 16&nbsp;components and filed 48&nbsp;development tasks for them</p></div></li>
+        </ul>
+      </div>
+      <section class="ds-results-intro">
+        <div class="section__head">
+          <div class="title-block">
+            <h2 class="t-h2">What changed in&nbsp;six months</h2>
+            <p>Team numbers and mine&nbsp;— over six months</p>
+          </div>
+        </div>
+        <ul class="tiles">
+          <li class="tile"><span class="tile__num">507 → ~190</span><p>colors in&nbsp;the palette&nbsp;— no&nbsp;duplicates or&nbsp;typos</p></li>
+          <li class="tile"><span class="tile__num">17 → 6</span><p>libraries instead of&nbsp;scattered files</p></li>
+          <li class="tile"><span class="tile__num">48</span><p>component tasks for three platforms in&nbsp;two weeks</p></li>
+          <li class="tile"><span class="tile__num">≈2×</span><p>faster to&nbsp;build a&nbsp;new feature</p></li>
+        </ul>
+      </section>
     </section>
-  </section>
+  </div>
 
   <div class="sections">
     <section class="card">

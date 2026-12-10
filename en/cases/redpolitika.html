@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Editorial guidelines&nbsp;— Tanya Zueva</title>
+<title>How I wrote the style guide&nbsp;— Tanya Zueva</title>
 <meta name="description" content="An interface copy guide for the BAZAR product: voice, punctuation, numbers, money, buttons and notifications&nbsp;— plus the same rules in&nbsp;an&nbsp;md file that Claude writes by">
 <link rel="canonical" href="https://tanyazu.com/en/cases/redpolitika">
 <link rel="alternate" hreflang="ru" href="https://tanyazu.com/cases/redpolitika">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:site_name" content="Tanya Zueva">
-<meta property="og:title" content="Editorial guidelines&nbsp;— Tanya Zueva">
+<meta property="og:title" content="How I wrote the style guide&nbsp;— Tanya Zueva">
 <meta property="og:description" content="An interface copy guide for the BAZAR product: voice, punctuation, numbers, money, buttons and notifications&nbsp;— plus the same rules in&nbsp;an&nbsp;md file that Claude writes by">
 <meta property="og:url" content="https://tanyazu.com/en/cases/redpolitika">
 <meta property="og:image" content="https://tanyazu.com/assets/img/og.png">
@@ -40,7 +40,8 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../../assets/css/case.css?v=a940e6f2">
-<link rel="stylesheet" href="../../assets/css/cases/redpolitika.css?v=52d5776c">
+<link rel="stylesheet" href="../../assets/css/cases/bazar-case.css?v=ea170390">
+<link rel="stylesheet" href="../../assets/css/cases/redpolitika.css?v=d67fe314">
 </head>
 <body class="redpolitika">
 <div class="wrap">
@@ -57,39 +58,50 @@ if (location.hostname === "tanyazu.com") {
 </div>
 
 <main class="wrap wrap--case case">
-  <section class="card intro">
-    <ul class="tags"><li class="tag">UX writing</li><li class="tag">Guide</li><li class="tag">BAZAR</li></ul>
-    <div class="title-block">
-      <h1 class="t-h1">Editorial guidelines</h1>
-      <p class="sub">An interface copy guide for the BAZAR product: voice, punctuation, numbers, money, buttons and notifications</p>
-    </div>
-    <dl class="facts">
-      <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
-      <div class="fact"><dt class="fact__label">Format</dt><dd class="fact__value">Guide in&nbsp;Figma</dd></div>
-      <div class="fact"><dt class="fact__label">Audience</dt><dd class="fact__value">Designers, marketing, analytics, development</dd></div>
-    </dl>
-    <div class="block">
-      <h2 class="t-h3">Challenge</h2>
-      <p>BAZAR had no&nbsp;shared rules for interface copy. There was even an&nbsp;agreement on&nbsp;the letter ё, but nobody followed&nbsp;it, and screens looked inconsistent. I&nbsp;proposed creating editorial guidelines and built them entirely on&nbsp;my&nbsp;own</p>
-    </div>
-    <div class="block block--list">
-      <h2 class="t-h3">How I&nbsp;worked</h2>
-      <ul class="done">
-        <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_search.svg" width="24" height="24" alt=""></span><div><h3>Benchmark</h3><p>Studied the guides of&nbsp;15&nbsp;Russian brands: Ozon, T-Bank, Dodo, Kontur, Avito, Sber and others</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_copy.svg" width="24" height="24" alt=""></span><div><h3>Aligned with development</h3><p>Showed how non-breaking spaces work and convinced developers to&nbsp;copy text from Figma instead of&nbsp;retyping&nbsp;it</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h3>Decisions</h3><p>Where sources disagree, I&nbsp;picked one rule: always write “ё”, no&nbsp;period at&nbsp;the end of&nbsp;a&nbsp;block, no&nbsp;emoji in&nbsp;the interface</p></div></li>
-        <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_doc.svg" width="24" height="24" alt=""></span><div><h3>Guide in&nbsp;Figma</h3><p>Designed an&nbsp;interactive guide built on&nbsp;one pattern: rule → why → do&nbsp;/&nbsp;don’t examples</p></div></li>
-      </ul>
-    </div>
-    <div class="block block--tiles">
-      <h2 class="t-h3">Results</h2>
-      <ul class="tiles tiles--3">
-        <li class="tile"><span class="tile__num">4</span><p>designers, plus marketing and analytics, work by&nbsp;the guide</p></li>
-        <li class="tile"><span class="tile__num">60</span><p>rules in&nbsp;total, and 27&nbsp;decisions on&nbsp;disputed points</p></li>
-        <li class="tile"><span class="tile__num">1&nbsp;review</span><p>the guide was approved with almost no&nbsp;edits</p></li>
-      </ul>
-    </div>
-  </section>
+  <div class="bazar-overview">
+    <aside class="card bazar-product" aria-label="BAZAR">
+      <div class="bazar-product__identity">
+        <img src="../../assets/img/redesign/rd_bazar_logo.svg" width="176" height="50" alt="BAZAR">
+        <p>A social network about investing and personal finance</p>
+      </div>
+      <a class="bazar-product__link" href="https://finbazar.ru/" target="_blank" rel="noopener" data-goatcounter-click="Ссылка: finbazar.ru — Редполитика (EN)" data-goatcounter-title="Ссылка: finbazar.ru — Редполитика (EN)">Open BAZAR <span aria-hidden="true">→</span></a>
+    </aside>
+    <section class="card intro" aria-labelledby="bazar-case-title">
+      <div class="title-block">
+        <h1 id="bazar-case-title" class="t-h1">How I wrote the style guide</h1>
+        <p class="sub">An interface copy guide for the product: voice, punctuation, numbers, money, buttons and notifications</p>
+      </div>
+      <div class="bazar-cover bazar-cover--editorial">
+        <img src="../../assets/img/redpolitika/case-cover.webp" width="2164" height="727" alt="A letter ё, text card, bell and megaphone" decoding="async">
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Senior Product Designer</dd></div>
+        <div class="fact"><dt class="fact__label">Format</dt><dd class="fact__value">Guide in&nbsp;Figma</dd></div>
+        <div class="fact"><dt class="fact__label">Audience</dt><dd class="fact__value">Designers, marketing, analytics, development</dd></div>
+      </dl>
+      <div class="block">
+        <h2 class="t-h3">Challenge</h2>
+        <p>BAZAR had no&nbsp;shared rules for interface copy. There was even an&nbsp;agreement on&nbsp;the letter ё, but nobody followed&nbsp;it, and screens looked inconsistent. I&nbsp;proposed creating editorial guidelines and built them entirely on&nbsp;my&nbsp;own</p>
+      </div>
+      <div class="block block--list">
+        <h2 class="t-h3">How I&nbsp;worked</h2>
+        <ul class="done">
+          <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_search.svg" width="24" height="24" alt=""></span><div><h3>Benchmark</h3><p>Studied the guides of&nbsp;15&nbsp;Russian brands: Ozon, T-Bank, Dodo, Kontur, Avito, Sber and others</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_copy.svg" width="24" height="24" alt=""></span><div><h3>Aligned with development</h3><p>Showed how non-breaking spaces work and convinced developers to&nbsp;copy text from Figma instead of&nbsp;retyping&nbsp;it</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_check.svg" width="24" height="24" alt=""></span><div><h3>Decisions</h3><p>Where sources disagree, I&nbsp;picked one rule: always write “ё”, no&nbsp;period at&nbsp;the end of&nbsp;a&nbsp;block, no&nbsp;emoji in&nbsp;the interface</p></div></li>
+          <li class="done__item"><span class="done__icon ic-box"><img src="../../assets/img/redpolitika/rp_ic_doc.svg" width="24" height="24" alt=""></span><div><h3>Guide in&nbsp;Figma</h3><p>Designed an&nbsp;interactive guide built on&nbsp;one pattern: rule → why → do&nbsp;/&nbsp;don’t examples</p></div></li>
+        </ul>
+      </div>
+      <div class="block block--tiles">
+        <h2 class="t-h3">Results</h2>
+        <ul class="tiles tiles--3">
+          <li class="tile"><span class="tile__num">4</span><p>designers, plus marketing and analytics, work by&nbsp;the guide</p></li>
+          <li class="tile"><span class="tile__num">60</span><p>rules in&nbsp;total, and 27&nbsp;decisions on&nbsp;disputed points</p></li>
+          <li class="tile"><span class="tile__num">1&nbsp;review</span><p>the guide was approved with almost no&nbsp;edits</p></li>
+        </ul>
+      </div>
+    </section>
+  </div>
 
   <div class="rp-grid">
     <section class="card rp-part">

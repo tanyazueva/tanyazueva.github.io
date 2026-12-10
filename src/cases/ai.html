@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<!--HEAD AI в&nbsp;команде&nbsp;— Таня Зуева|Claude работает с&nbsp;дизайнерами на&nbsp;каждом этапе&nbsp;— от&nbsp;исследования до&nbsp;передачи в&nbsp;разработку: общие правила, скиллы и&nbsp;автопроверки макетов и&nbsp;компонентов|cases/ai.html-->
+<!--HEAD Как мы внедрили AI в дизайн-процесс&nbsp;— Таня Зуева|Claude работает с&nbsp;дизайнерами на&nbsp;каждом этапе&nbsp;— от&nbsp;исследования до&nbsp;передачи в&nbsp;разработку: общие правила, скиллы и&nbsp;автопроверки макетов и&nbsp;компонентов|cases/ai.html-->
 <link rel="stylesheet" href="{{P}}assets/css/case.css">
+<link rel="stylesheet" href="{{P}}assets/css/cases/bazar-case.css">
 <link rel="stylesheet" href="{{P}}assets/css/cases/ai.css">
 </head>
 <body class="ai-case">
@@ -14,97 +15,102 @@
 </div>
 
 <main class="wrap wrap--case case case--ai">
-  <section class="card intro">
-    <ul class="tags"><li class="tag">AI</li><li class="tag">Процессы</li><li class="tag">Команда</li></ul>
-    <div class="title-block">
-      <h1 class="t-h1">AI в&nbsp;команде</h1>
-      <p class="sub">Встроили Claude Code и&nbsp;Figma MCP в&nbsp;работу четырёх дизайнеров. Claude работает с&nbsp;нами на&nbsp;каждом этапе&nbsp;— от&nbsp;исследования до&nbsp;передачи в&nbsp;разработку. У&nbsp;всех дизайнеров общие правила, скиллы и&nbsp;автопроверки макетов и&nbsp;компонентов. Агент собирает макет по&nbsp;правилам дизайн-системы и&nbsp;что мы&nbsp;проверяем перед передачей в&nbsp;разработку.</p>
-    </div>
-    <div class="block">
-      <h2 class="t-h3">С&nbsp;чего началось</h2>
-      <p>Первыми доступ к&nbsp;Claude получили разработчики и&nbsp;закрыли много задач из&nbsp;бэклога. Тогда стало ясно: работа разработки начинается с&nbsp;макетов, и&nbsp;начинать надо было с&nbsp;дизайна. Мы сами попросили доступ. Теперь агент берёт задачи из&nbsp;Jira и&nbsp;требования из&nbsp;Confluence&nbsp;— на&nbsp;дискавери это экономит время.</p>
-    </div>
-    <div class="block">
-      <h2 class="t-h3">Как AI встроился в&nbsp;дизайн-процесс</h2>
-      <ol class="ai-process">
-        <li class="ai-stage">
-          <div class="ai-stage__marker" aria-hidden="true"><span>01</span></div>
-          <div class="ai-stage__card">
-            <h3 class="t-h3">Ресёрч</h3>
-            <dl class="ai-stage__roles">
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
-                <dd>Собирает примеры из&nbsp;Mobbin в&nbsp;таблицу</dd>
-              </div>
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
-                <dd>Сравнивает решения и&nbsp;уточняет вопросы к&nbsp;продукту</dd>
-              </div>
-            </dl>
-          </div>
-        </li>
-        <li class="ai-stage">
-          <div class="ai-stage__marker" aria-hidden="true"><span>02</span></div>
-          <div class="ai-stage__card">
-            <h3 class="t-h3">Концепт</h3>
-            <dl class="ai-stage__roles">
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
-                <dd>Собирает черновик из&nbsp;компонентов дизайн-системы</dd>
-              </div>
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
-                <dd>Выбирает сценарий и&nbsp;дорабатывает прототип</dd>
-              </div>
-            </dl>
-          </div>
-        </li>
-        <li class="ai-stage">
-          <div class="ai-stage__marker" aria-hidden="true"><span>03</span></div>
-          <div class="ai-stage__card">
-            <h3 class="t-h3">Компоненты</h3>
-            <dl class="ai-stage__roles">
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
-                <dd>Собирает и&nbsp;переносит компоненты по&nbsp;правилам</dd>
-              </div>
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
-                <dd>Проверяет свойства, токены и&nbsp;связи экземпляров</dd>
-              </div>
-            </dl>
-          </div>
-        </li>
-        <li class="ai-stage">
-          <div class="ai-stage__marker" aria-hidden="true"><span>04</span></div>
-          <div class="ai-stage__card">
-            <h3 class="t-h3">В&nbsp;разработку</h3>
-            <dl class="ai-stage__roles">
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
-                <dd>Проверяет макет, размечает локализацию и&nbsp;пишет описания</dd>
-              </div>
-              <div>
-                <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
-                <dd>Проверяет правки и&nbsp;передаёт макет команде</dd>
-              </div>
-            </dl>
-          </div>
-        </li>
-      </ol>
-    </div>
-    <div class="ai-results">
+  <div class="bazar-overview">
+    <!--BAZAR-PRODUCT-->
+    <section class="card intro" aria-labelledby="bazar-case-title">
       <div class="title-block">
-        <h2 class="t-h2">Что изменилось за&nbsp;6&nbsp;месяцев</h2>
-        <p class="sub">Медианы Jira за&nbsp;90&nbsp;дней, июнь&nbsp;— ноябрь 2026. За&nbsp;это время менялся и&nbsp;сам процесс команды.</p>
+        <h1 id="bazar-case-title" class="t-h1">Как мы внедрили AI в дизайн-процесс</h1>
+        <p class="sub">Встроили Claude Code и&nbsp;Figma MCP в&nbsp;работу четырёх дизайнеров. Claude работает с&nbsp;нами на&nbsp;каждом этапе&nbsp;— от&nbsp;исследования до&nbsp;передачи в&nbsp;разработку. У&nbsp;всех дизайнеров общие правила, скиллы и&nbsp;автопроверки макетов и&nbsp;компонентов. Агент собирает макет по&nbsp;правилам дизайн-системы и&nbsp;что мы&nbsp;проверяем перед передачей в&nbsp;разработку.</p>
       </div>
-      <ul class="tiles ai-tiles-3">
-        <li class="tile"><span class="tile__num">29 → 18</span><p>дней от&nbsp;создания задачи до&nbsp;<strong>релиза</strong> у&nbsp;всей команды</p></li>
-        <li class="tile"><span class="tile__num">24 → 11</span><p>дней работы над&nbsp;задачей у&nbsp;<strong>дизайна</strong> и&nbsp;аналитики</p></li>
-        <li class="tile"><span class="tile__num">0</span><p><strong>возвратов</strong> с&nbsp;ревью лида на&nbsp;моих макетах с&nbsp;июня&nbsp;— около 23&nbsp;задач</p></li>
-      </ul>
-    </div>
-  </section>
+      <div class="bazar-cover bazar-cover--ai">
+        <img src="{{P}}assets/img/ai/case-cover.webp" width="3360" height="840" alt="Claude Code и Figma соединены через MCP" decoding="async">
+      </div>
+      <div class="block">
+        <h2 class="t-h3">С&nbsp;чего началось</h2>
+        <p>Первыми доступ к&nbsp;Claude получили разработчики и&nbsp;закрыли много задач из&nbsp;бэклога. Тогда стало ясно: работа разработки начинается с&nbsp;макетов, и&nbsp;начинать надо было с&nbsp;дизайна. Мы сами попросили доступ. Теперь агент берёт задачи из&nbsp;Jira и&nbsp;требования из&nbsp;Confluence&nbsp;— на&nbsp;дискавери это экономит время.</p>
+      </div>
+      <div class="block">
+        <h2 class="t-h3">Как AI встроился в&nbsp;дизайн-процесс</h2>
+        <ol class="ai-process">
+          <li class="ai-stage">
+            <div class="ai-stage__marker" aria-hidden="true"><span>01</span></div>
+            <div class="ai-stage__card">
+              <h3 class="t-h3">Ресёрч</h3>
+              <dl class="ai-stage__roles">
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                  <dd>Собирает примеры из&nbsp;Mobbin в&nbsp;таблицу</dd>
+                </div>
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
+                  <dd>Сравнивает решения и&nbsp;уточняет вопросы к&nbsp;продукту</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+          <li class="ai-stage">
+            <div class="ai-stage__marker" aria-hidden="true"><span>02</span></div>
+            <div class="ai-stage__card">
+              <h3 class="t-h3">Концепт</h3>
+              <dl class="ai-stage__roles">
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                  <dd>Собирает черновик из&nbsp;компонентов дизайн-системы</dd>
+                </div>
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
+                  <dd>Выбирает сценарий и&nbsp;дорабатывает прототип</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+          <li class="ai-stage">
+            <div class="ai-stage__marker" aria-hidden="true"><span>03</span></div>
+            <div class="ai-stage__card">
+              <h3 class="t-h3">Компоненты</h3>
+              <dl class="ai-stage__roles">
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                  <dd>Собирает и&nbsp;переносит компоненты по&nbsp;правилам</dd>
+                </div>
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
+                  <dd>Проверяет свойства, токены и&nbsp;связи экземпляров</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+          <li class="ai-stage">
+            <div class="ai-stage__marker" aria-hidden="true"><span>04</span></div>
+            <div class="ai-stage__card">
+              <h3 class="t-h3">В&nbsp;разработку</h3>
+              <dl class="ai-stage__roles">
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-ai.svg" width="12" height="12" alt="">AI</dt>
+                  <dd>Проверяет макет, размечает локализацию и&nbsp;пишет описания</dd>
+                </div>
+                <div>
+                  <dt><img src="{{P}}assets/img/ai/role-designer.svg" width="12" height="12" alt="">Дизайнер</dt>
+                  <dd>Проверяет правки и&nbsp;передаёт макет команде</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="ai-results">
+        <div class="title-block">
+          <h2 class="t-h2">Что изменилось за&nbsp;6&nbsp;месяцев</h2>
+          <p class="sub">Медианы Jira за&nbsp;90&nbsp;дней, июнь&nbsp;— ноябрь 2026. За&nbsp;это время менялся и&nbsp;сам процесс команды.</p>
+        </div>
+        <ul class="tiles ai-tiles-3">
+          <li class="tile"><span class="tile__num">29 → 18</span><p>дней от&nbsp;создания задачи до&nbsp;<strong>релиза</strong> у&nbsp;всей команды</p></li>
+          <li class="tile"><span class="tile__num">24 → 11</span><p>дней работы над&nbsp;задачей у&nbsp;<strong>дизайна</strong> и&nbsp;аналитики</p></li>
+          <li class="tile"><span class="tile__num">0</span><p><strong>возвратов</strong> с&nbsp;ревью лида на&nbsp;моих макетах с&nbsp;июня&nbsp;— около 23&nbsp;задач</p></li>
+        </ul>
+      </div>
+    </section>
+  </div>
 
   <div class="sections">
     <section class="card card--row ai-system">

@@ -1,8 +1,8 @@
 .ds-case .site-header__name { display: flex; align-items: center; gap: 12px; }
 .ds-case .lang__item--active { background: var(--card); }
-.ds-case .case-top { padding-top: 16px; padding-bottom: 32px; }
+.ds-case .case-top { padding-top: 16px; padding-bottom: 40px; }
 .case--ds {
-  padding-top: 0;
+  padding-top: 20px;
   --ds-body: 400 17px/23px var(--sans);
   --ds-medium: 500 17px/23px var(--sans);
   --ds-small: 400 13px/19px var(--sans);
@@ -82,7 +82,7 @@
 }
 @media (max-width: 760px) {
   .ds-case .case-top { padding-top: 12px; padding-bottom: 16px; }
-  .case--ds { --ds-heading: 600 24px/32px var(--sans); }
+  .case--ds { --ds-heading: 600 24px/32px var(--sans); padding-top: 0; }
   .case--ds .t-h1 { font: 600 31px/42px var(--sans); }
   .case--ds .sections { gap: 12px; }
   .ds-results-intro .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
