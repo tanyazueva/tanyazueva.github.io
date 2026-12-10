@@ -1,65 +1,89 @@
-/* Кейс DalaDev Core: компоненты кейсов из Notion (дополняют case.css) */
-
-/* Ссылки-пилюли под заголовком */
-.pills { display: flex; flex-wrap: wrap; gap: 8px; }
-.pill { display: inline-flex; align-items: center; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); font: var(--type-body-medium); color: var(--ink); transition: border-color .2s; }
-a.pill[href]:hover { border-color: var(--ink); }
-
-/* Ряд из двух блоков */
-.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
-
-/* Блок: приподнятая плашка с заголовком, текстом и списком */
-.box { background: var(--card-raised); border-radius: var(--r-l); padding: 24px; display: flex; flex-direction: column; gap: 12px; }
-.box h3 { font: var(--type-body-medium); color: var(--ink); }
-.box p, .text { font: var(--type-text); color: var(--ink-soft); }
-.stack { display: flex; flex-direction: column; gap: 24px; }
-.stack > .box:last-child { flex: 1; }
-
-/* Маркированный список с акцентными точками */
-.bullets { display: flex; flex-direction: column; gap: 8px; }
-.bullets li { display: flex; gap: 12px; font: var(--type-text); color: var(--ink-soft); }
-.bullets li::before { content: "•"; flex: none; width: 11px; color: var(--accent); }
-
-/* Плитки «Для бизнеса / Для клиентов» */
-.minis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; align-items: start; }
-.minis--3 { grid-template-columns: repeat(3, 1fr); }
-.mini { background: var(--card-raised); border-radius: var(--r-m); padding: 16px; display: flex; flex-direction: column; gap: 4px; }
-.mini h4 { font: var(--type-body-medium); color: var(--ink); }
-.mini p { font: var(--type-small); color: var(--muted); }
-
-/* Цифры результата */
-.figures { display: flex; flex-direction: column; gap: 16px; }
-
-/* Раздел «визуал + текст» */
-.fsec { display: grid; gap: 40px; align-items: start; }
-.fsec__text { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-.shot { width: 100%; border-radius: var(--r-l); }
-.pic { width: 100%; border-radius: var(--r-m); }
-.row2 > .shot { align-self: center; }
-
-/* Плашка-визуал с подписью */
-.panel { margin: 0; background: var(--card-raised); border-radius: var(--r-l); padding: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; }
-.panel img { width: 100%; border-radius: 14px; }
-.panel__cap { width: 100%; font: var(--type-small); color: var(--muted); }
-
-/* Цитата и акцентная ссылка */
-.quote { margin: 0; border-left: 2px solid var(--accent); padding-left: 20px; color: var(--ink); }
-.accent-link { align-self: flex-start; font: var(--type-body-medium); color: var(--accent); }
-.accent-link:hover { text-decoration: underline; }
-
-@media (max-width: 1100px) {
-  .fsec, .row2, .lib-row { grid-template-columns: 1fr !important; }
-  .fsec { gap: 24px; }
-  .fsec__text { order: -1; }
-  .minis--3 { grid-template-columns: repeat(2, 1fr); }
+/* DalaDev Core case study */
+.daladev {
+  --dala-body: 400 17px/23px var(--sans);
+  --dala-medium: 500 17px/23px var(--sans);
+  --dala-caption: 400 13px/19px var(--sans);
+}
+.daladev .site-header__name { display: flex; align-items: center; gap: 12px; }
+.daladev .lang__item--active { background: var(--card); }
+.daladev .case-top { padding-top: 16px; padding-bottom: 40px; }
+.daladev .cover img { aspect-ratio: 2 / 1; object-fit: cover; }
+.daladev .tag { border-width: .5px; }
+.daladev .t-h1 { font: 600 39px/53px var(--sans); }
+.daladev .t-h2, .dala-figures .tile__num { font: 600 31px/42px var(--sans); }
+.daladev .t-h3 { font: 600 23px/31px var(--sans); }
+.daladev .eyebrow { color: rgb(255 255 255 / 58%); font: var(--dala-caption); }
+.daladev .title-block .sub, .daladev .block > p, .dala-copy, .dala-piece > p {
+  font: var(--dala-body); color: var(--ink-soft);
 }
 
+.dala-panel { padding: 16px; border-radius: var(--r-m); background: var(--card-raised); }
+.dala-block, .dala-task { gap: 16px; }
+.dala-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.dala-pair h3, .dala-case-link h3, .dala-piece h3 { font: var(--dala-medium); }
+.dala-pair p, .dala-case-link p { margin-top: 4px; font: var(--type-small); color: var(--ink-soft); }
+.dala-task { padding-block: 20px; }
+.dala-task h2, .dala-role { display: flex; align-items: flex-start; gap: 16px; }
+.dala-task h2 { align-items: center; gap: 8px; }
+.dala-task img, .dala-icon { flex: none; }
+.dala-icon {
+  display: grid; place-items: center; width: 48px; height: 48px;
+  border-radius: var(--r-m); background: var(--line);
+}
+
+.dala-stage, .dala-stage__copy { display: grid; gap: 24px; min-width: 0; }
+.dala-stage__row {
+  display: grid; grid-template-columns: minmax(0, 636fr) minmax(0, 460fr);
+  align-items: start; gap: 24px;
+}
+.dala-stage__row--research { grid-template-columns: minmax(0, 736fr) minmax(0, 360fr); }
+.dala-stage__row--code { grid-template-columns: minmax(0, 496fr) minmax(0, 600fr); }
+.dala-piece { display: grid; gap: 12px; min-width: 0; }
+.dala-bullets { display: grid; gap: 8px; padding-left: 21px; list-style: disc; }
+.dala-bullets li { color: var(--ink-soft); font: var(--type-text); }
+.dala-bullets li::marker { color: var(--accent); }
+.dala-piece .dala-token-path { color: var(--ink); font: var(--dala-medium); }
+
+.dala-figure { display: grid; gap: 12px; margin: 0; padding-inline: min(32px, 3vw); }
+.dala-figure--research { width: min(100%, 300px); gap: 20px; padding-inline: 0; justify-self: center; }
+.dala-figure--code { align-self: center; gap: 0; }
+.dala-figure img { width: 100%; height: auto; border-radius: 14px; object-fit: cover; }
+.dala-figure--research img { aspect-ratio: 300 / 400; }
+.dala-figure--slides img { aspect-ratio: 396 / 284.735; }
+.dala-figure--code img { aspect-ratio: 536 / 326; }
+.dala-figure figcaption, .dala-note { font: var(--type-small); color: var(--ink-soft); }
+.dala-figure--slides figcaption { color: var(--muted); }
+
+.dala-logos { width: 100%; aspect-ratio: 1120 / 211; object-fit: cover; border-radius: var(--r-m); }
+.dala-projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.dala-case-link {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+  height: 100%; min-height: 132px; transition: background .2s;
+}
+.dala-case-link p { margin: 0; }
+.dala-case-link span { font: var(--type-small); }
+.dala-case-link:hover { background: var(--line); }
+.dala-case-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.dala-outcome { gap: 20px; }
+.dala-quote { margin: 0; border-left: 2px solid var(--accent); padding-left: 20px; font: var(--type-quote); }
+.dala-figures .tile { border-radius: var(--r-m); }
+.dala-figures .tile p { font: var(--type-small); }
+
+@media (max-width: 960px) {
+  .dala-stage__row { grid-template-columns: minmax(0, 1fr); }
+  .dala-figure { width: min(100%, 536px); padding-inline: 0; justify-self: start; }
+  .dala-figure--research { width: min(100%, 300px); }
+  .dala-figure--slides { width: min(100%, 396px); }
+  .dala-figure--code { gap: 8px; }
+}
 @media (max-width: 760px) {
-  .row2 { gap: 16px; }
-  .box { padding: 20px; }
-  .box h3 { font: var(--type-body-medium); }
-  .box p, .text, .bullets li { font: var(--type-text); }
-  .minis, .minis--3 { grid-template-columns: 1fr; }
-  .panel { padding: 20px; }
-  .fsec__text { gap: 16px; }
+  .daladev .case-top { padding-top: 12px; padding-bottom: 16px; }
+  .daladev .t-h1 { font: 600 32px/41px var(--sans); }
+  .daladev .t-h2, .dala-figures .tile__num { font: var(--type-heading-m); }
+  .daladev .t-h3 { font: var(--type-heading-s); }
+  .dala-pair, .dala-projects { grid-template-columns: minmax(0, 1fr); }
+  .dala-stage, .dala-stage__copy, .dala-outcome { gap: 16px; }
+  .dala-case-link { min-height: 0; }
+  .dala-figures .tile { padding: 12px; }
 }

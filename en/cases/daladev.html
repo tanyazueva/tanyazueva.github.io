@@ -40,12 +40,12 @@ if (location.hostname === "tanyazu.com") {
 </script>
 <script src="../../assets/js/lightbox.js?v=2539dd05" defer></script>
 <link rel="stylesheet" href="../../assets/css/case.css?v=a940e6f2">
-<link rel="stylesheet" href="../../assets/css/cases/daladev.css?v=317db8eb">
+<link rel="stylesheet" href="../../assets/css/cases/daladev.css?v=a397625d">
 </head>
-<body>
+<body class="daladev">
 <div class="wrap">
 <header class="site-header">
-  <a class="site-header__name" href="../">Tanya Zueva</a>
+  <a class="site-header__name" href="../"><img class="site-header__logo" src="../../assets/img/home-v2/mandarin-logo-128.webp" width="32" height="32" alt="">Tanya Zueva</a>
   <div class="lang" role="group" aria-label="Language">
     <a class="lang__item" href="../../cases/daladev" hreflang="ru" lang="ru" title="Русская версия" data-goatcounter-click="Язык: EN → RU" data-goatcounter-title="Язык: EN → RU">RU</a>
     <span class="lang__item lang__item--active" aria-current="true">EN</span>
@@ -63,187 +63,145 @@ if (location.hostname === "tanyazu.com") {
   <section class="card intro">
     <ul class="tags"><li class="tag">Design System</li><li class="tag">Design tokens</li><li class="tag">Product design</li></ul>
     <div class="title-block">
-      <h1 class="t-h1">DalaDev core design system</h1>
-      <p class="sub">How we&nbsp;built the DalaDev Core Design System to&nbsp;speed up&nbsp;designers and developers and keep interfaces consistent across all products</p>
+      <h1 class="t-h1">DalaDev Core design system</h1>
+      <p class="sub">A shared component library for mobile and web products across brands.</p>
     </div>
-    <dl class="facts">
-      <div class="fact"><dt class="fact__label">Role</dt><dd class="fact__value">Design side of&nbsp;the design system</dd></div>
-      <div class="fact"><dt class="fact__label">Type</dt><dd class="fact__value">Design system, tokens</dd></div>
-      <div class="fact"><dt class="fact__label">Tools</dt><dd class="fact__value">Figma</dd></div>
-    </dl>
-    <div class="row2">
-      <div class="box">
-        <h3>Why did we&nbsp;need&nbsp;it?</h3>
-        <p>At&nbsp;DalaDev we&nbsp;had a&nbsp;choice:</p>
-        <ul class="bullets">
-          <li>Use an&nbsp;existing design system</li>
-          <li>Build our own, tailored to&nbsp;our needs</li>
-        </ul>
-        <p>Analyzing existing solutions showed that none of&nbsp;them covered our needs. So&nbsp;we&nbsp;decided to&nbsp;create DalaDev Core Design System&nbsp;— a&nbsp;universal multi-brand system to&nbsp;speed up&nbsp;designers and developers</p>
-      </div>
-      <div class="box">
-        <h3>Problems we&nbsp;solved</h3>
-        <ul class="bullets">
-          <li>Duplicated work&nbsp;— standard elements were rebuilt for every project</li>
-          <li>No&nbsp;standards&nbsp;— fonts, styles and sizes needed constant recalibration</li>
-          <li>Poor file structure&nbsp;— components were badly organized</li>
-          <li>Inconsistent web and mobile design&nbsp;— web interfaces were poorly adapted</li>
-        </ul>
-      </div>
+    <div class="block">
+      <h2 class="t-h3">Why we built our own design system</h2>
+      <p>We reviewed existing design systems. Our products spanned several brands and platforms, so we built a shared core that could support them all.</p>
     </div>
-    <h2 class="t-body-m">Goals</h2>
-    <div class="minis minis--3">
-      <div class="mini"><h4>Unified UI&nbsp;kit</h4><p>Create a&nbsp;unified UI&nbsp;kit based on&nbsp;design tokens</p></div>
-      <div class="mini"><h4>Flexible components</h4><p>Build a&nbsp;flexible component system for all products</p></div>
-      <div class="mini"><h4>Training</h4><p>Teach the team to&nbsp;work with tokens</p></div>
-      <div class="mini"><h4>Adoption</h4><p>Build the system into development processes</p></div>
-      <div class="mini"><h4>Evolution</h4><p>Maintain and evolve the system</p></div>
+    <div class="block dala-block">
+      <h2 class="t-h3">The problems we needed to solve</h2>
+      <ul class="dala-pair">
+        <li class="dala-panel"><h3>Duplicated work</h3><p>Teams rebuilt common elements for every project.</p></li>
+        <li class="dala-panel"><h3>Inconsistent standards</h3><p>Fonts, styles and sizes had to be agreed on each time.</p></li>
+        <li class="dala-panel"><h3>Fragmented files</h3><p>The file structure made components hard to find.</p></li>
+        <li class="dala-panel"><h3>A gap between web and mobile</h3><p>Web versions needed a separate design pass.</p></li>
+      </ul>
     </div>
-    <div class="figures">
-      <h2 class="t-h3">Results</h2>
-      <ul class="tiles">
-        <li class="tile"><span class="tile__num">58</span><p>components built on&nbsp;design tokens</p></li>
-        <li class="tile"><span class="tile__num">2</span><p>modes in&nbsp;Variables: mobile and desktop</p></li>
-        <li class="tile"><span class="tile__num">90%</span><p>of&nbsp;time saved on&nbsp;routine tasks</p></li>
-        <li class="tile"><span class="tile__num">4&nbsp;px</span><p>grid step&nbsp;— we&nbsp;moved to&nbsp;a&nbsp;4-pixel grid</p></li>
+    <div class="block dala-task dala-panel">
+      <h2 class="t-h3"><img src="../../assets/img/chayla/goal.svg" width="24" height="24" alt="">The goal</h2>
+      <p>Build a shared, token-based core so teams could reuse components across brands and pass updates into development.</p>
+    </div>
+    <div class="block block--list">
+      <h2 class="t-h3">My role</h2>
+      <ul class="dala-pair">
+        <li class="dala-role"><span class="dala-icon"><img src="../../assets/img/daladev/components.svg" width="24" height="24" alt=""></span><div><h3>Components and tokens</h3><p>I worked on the design side of the library, including the audit, components, tokens and guidelines.</p></div></li>
+        <li class="dala-role"><span class="dala-icon"><img src="../../assets/img/chayla/design.svg" width="24" height="24" alt=""></span><div><h3>Adoption</h3><p>I tested how tokens moved into code, reviewed implementations and helped the team adopt the library.</p></div></li>
       </ul>
     </div>
   </section>
 
   <div class="sections">
-    <section class="card">
+    <section class="card dala-stage">
       <p class="eyebrow">01</p>
-      <h2 class="t-h2">Products using DalaDev Core</h2>
-      <img class="pic" src="../../assets/img/daladev/products.webp" width="1120" height="211" alt="Product logos: Sandyq Prime, QR&nbsp;PAY, Chayla Group, Pana, Taza, Minmin" loading="lazy">
-      <ul class="bullets">
-        <li>Sandyq Prime&nbsp;— loyalty program and QR&nbsp;menu for Sandyq Group restaurants</li>
-        <li>QR&nbsp;PAY&nbsp;— payments, tips, pickup tablets</li>
-        <li>Chayla Group&nbsp;— loyalty program and QR&nbsp;menu for Chayla Group restaurants</li>
-        <li>Pana&nbsp;— booking stays and experiences</li>
-        <li>Taza&nbsp;— B2B purchasing</li>
-        <li>Minmin&nbsp;— classifieds</li>
-        <li>Naprocat&nbsp;— rentals (project closed)</li>
+      <div class="title-block">
+        <h2 class="t-h2">How we researched existing systems</h2>
+      </div>
+      <div class="dala-stage__row dala-stage__row--research">
+        <div class="dala-stage__copy">
+          <div class="dala-piece"><h3>Systems we reviewed</h3>
+          <p>We compared Atomaro, Material Design, Atlassian and Ant Design to see how they organize tokens and support multiple platforms.</p>
+        </div>
+          <div class="dala-piece"><h3>What we compared</h3>
+          <ul class="dala-bullets">
+            <li>Token names and semantics</li>
+            <li>Grouping and nesting</li>
+            <li>Spacing increments and base size units</li>
+            <li>Variables for mobile and desktop</li>
+          </ul>
+        </div>
+        </div>
+        <figure class="dala-figure dala-figure--research">
+          <img src="../../assets/img/daladev/core-research.webp" width="720" height="960" alt="Handwritten notes on sizing scales across design systems" loading="lazy" decoding="async">
+          <figcaption>Working notes on structure and sizing.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card dala-stage">
+      <p class="eyebrow">02</p>
+      <div class="title-block">
+        <h2 class="t-h2">How we built the library</h2>
+      </div>
+      <div class="dala-stage__row dala-stage__row--slides">
+        <div class="dala-stage__copy">
+          <div class="dala-piece"><h3>From audit to guidelines</h3>
+          <ul class="dala-bullets">
+            <li>Audited recurring elements across existing products</li>
+            <li>Built component variants and states in a shared library</li>
+            <li>Defined colors, sizes and typography as tokens</li>
+            <li>Wrote documentation and trained the team</li>
+          </ul>
+        </div>
+          <div class="dala-piece"><h3>What we standardized</h3>
+          <ul class="dala-bullets">
+            <li>Integrated Ionicons</li>
+            <li>Created a shared set of illustrations for dialogs and empty states</li>
+            <li>Established a consistent voice for interface copy</li>
+            <li>Standardized image sizes and adopted a 4 px spacing grid</li>
+          </ul>
+        </div>
+        </div>
+        <figure class="dala-figure dala-figure--slides">
+          <img src="../../assets/img/daladev/core-slides.webp" width="1000" height="718" alt="Slides from the design system presentation" loading="lazy" decoding="async">
+          <figcaption>Team training slides showing an early version of the library.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card dala-stage">
+      <p class="eyebrow">03</p>
+      <div class="title-block">
+        <h2 class="t-h2">How we moved tokens into code</h2>
+        <p class="dala-copy">The developers built a JSON-to-Flutter converter. I tested token handoff and checked the implementation against the designs.</p>
+      </div>
+      <div class="dala-stage__row dala-stage__row--code">
+        <div class="dala-stage__copy">
+          <div class="dala-piece"><h3>One component, two modes</h3>
+          <p>Where applicable, components use Mobile and Desktop modes. Switching modes applies the right values for that platform.</p>
+        </div>
+          <div class="dala-piece"><h3>How tokens travel</h3>
+          <p class="dala-token-path">Figma Variables → JSON → Flutter</p>
+          <p>The converter loads updated token values into the codebase.</p>
+        </div>
+        </div>
+        <figure class="dala-figure dala-figure--code">
+          <img src="../../assets/img/daladev/core-code.webp" width="1280" height="696" alt="Pana mobile and web screens" loading="lazy" decoding="async">
+          <figcaption>Pana’s mobile and web interfaces use shared components.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card dala-stage">
+      <p class="eyebrow">04</p>
+      <h2 class="t-h2">Where we used DalaDev Core</h2>
+      <img class="dala-logos" src="../../assets/img/daladev/core-products.webp" width="2048" height="385" alt="Sandyq Prime, QR PAY, Chayla Group, Pana, Taza and Minmin logos" loading="lazy" decoding="async">
+      <ul class="dala-projects">
+        <li><a class="dala-panel dala-case-link" href="../cases/sandyq" target="_blank" rel="noopener"><h3>Sandyq Prime</h3><p>Core components for a restaurant loyalty program and QR menus.</p><span>View case study →</span></a></li>
+        <li><a class="dala-panel dala-case-link" href="../cases/chayla" target="_blank" rel="noopener"><h3>Chayla App</h3><p>Light and dark themes built with the core color tokens.</p><span>View case study →</span></a></li>
+        <li><a class="dala-panel dala-case-link" href="../cases/pana" target="_blank" rel="noopener"><h3>Pana</h3><p>Reusable components for new screens.</p><span>View case study →</span></a></li>
       </ul>
+      <p class="dala-note">Taza and Minmin were pilot products. QR PAY and Naprocat also used the core library.</p>
     </section>
 
-    <section class="card">
-      <div class="fsec__text">
-        <p class="eyebrow">02</p>
-        <h2 class="t-h2">Research</h2>
-        <div class="row2 lib-row" style="grid-template-columns: 636fr 460fr; gap: 24px">
-          <div class="stack">
-            <div class="box">
-              <h3>We&nbsp;studied open design systems:</h3>
-              <ul class="bullets">
-                <li>Atomaro (Avito)</li>
-                <li>Material Design</li>
-                <li>Atlassian</li>
-                <li>Ant Design</li>
-              </ul>
-              <p>We&nbsp;read many articles on&nbsp;how design systems work: Dodo IS&nbsp;by&nbsp;Dodo, OZI by&nbsp;OZON, Encore by&nbsp;Spotify, Lightning by&nbsp;Salesforce, Carbon by&nbsp;IBM, Base by&nbsp;Uber, Polaris by&nbsp;Shopify and Microsoft Fluent</p>
-            </div>
-            <div class="box">
-              <h3>Analysis criteria:</h3>
-              <ul class="bullets">
-                <li>Token semantics&nbsp;— how they name their tokens and why</li>
-                <li>Token structure&nbsp;— nesting and complexity of&nbsp;token groups</li>
-                <li>Sizing scale&nbsp;— which units they break numeric values into, and how sizing scales relate to&nbsp;each other across categories</li>
-                <li>Whether there’s a&nbsp;base unit that sizes are calculated from, or&nbsp;sizes are set manually</li>
-                <li>Mobile and desktop tokens&nbsp;— whether they use Modes in&nbsp;variables or&nbsp;a&nbsp;separate file</li>
-              </ul>
-            </div>
-          </div>
-          <img class="shot" src="../../assets/img/daladev/research.webp" width="460" height="620" alt="Handwritten notes comparing the tokens and sizing scales of&nbsp;different design systems" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="card">
-      <div class="fsec__text">
-        <p class="eyebrow">03</p>
-        <h2 class="t-h2">Building the design side</h2>
-        <div class="row2 lib-row" style="grid-template-columns: 636fr 460fr; gap: 24px">
-          <div class="stack">
-            <div class="box">
-              <h3>Key steps</h3>
-              <ul class="bullets">
-                <li>Audit and componentization of&nbsp;existing elements</li>
-                <li>A&nbsp;component library with variants and states</li>
-                <li>Design tokens (colors, sizes, typography)</li>
-                <li>Documentation and guides for the system</li>
-                <li>A&nbsp;presentation for the team&nbsp;— training on&nbsp;how to&nbsp;use the system</li>
-              </ul>
-            </div>
-            <div class="box">
-              <h3>Extras</h3>
-              <p>To&nbsp;speed up&nbsp;the work, we:</p>
-              <ul class="bullets">
-                <li>Adopted the ion icons icon font</li>
-                <li>Put together a&nbsp;universal set of&nbsp;neutral images for modals and empty states that works across all products</li>
-                <li>Unified interface copy (removed brand references, standardized the tone)</li>
-                <li>Optimized and standardized the sizes and aspect ratios of&nbsp;images used in&nbsp;the apps</li>
-                <li>Moved to&nbsp;a&nbsp;4-pixel grid</li>
-              </ul>
-            </div>
-          </div>
-          <figure class="panel">
-            <img src="../../assets/img/daladev/slides.webp" width="396" height="285" alt="Slides from the design system presentation for the team" loading="lazy">
-            <figcaption class="panel__cap">Slides from the presentation we&nbsp;gave the team (some data is&nbsp;outdated since)</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="card">
-      <div class="fsec__text">
-        <p class="eyebrow">04</p>
-        <div class="title-block">
-          <h2 class="t-h2">Implementation in&nbsp;code</h2>
-          <p class="sub">Developers built a&nbsp;JSON → Flutter converter. I&nbsp;tested handoff methods, ran design reviews and helped with implementation</p>
-        </div>
-        <div class="row2 lib-row" style="grid-template-columns: 496fr 600fr; gap: 24px">
-          <div class="stack">
-            <div class="box">
-              <h3>Component flexibility</h3>
-              <p>Most components (where applicable) are set up&nbsp;to&nbsp;work on&nbsp;both mobile and desktop screens. This is&nbsp;done with Modes in&nbsp;Variables, where we&nbsp;created two modes&nbsp;— mobile and desktop</p>
-            </div>
-            <div class="box">
-              <h3>Results</h3>
-              <ul class="bullets">
-                <li>58&nbsp;components on&nbsp;design tokens</li>
-                <li>Universal adaptation for mobile and desktop</li>
-                <li>Modes in&nbsp;Variables for flexible scaling</li>
-                <li>Easier work for developers&nbsp;— interfaces are assembled like a&nbsp;construction kit</li>
-              </ul>
-            </div>
-          </div>
-          <img class="shot" src="../../assets/img/daladev/code.webp" width="600" height="480" alt="The same Pana interface built on&nbsp;core components in&nbsp;mobile and desktop modes" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="card">
+    <section class="card dala-outcome">
       <p class="eyebrow">05</p>
-      <h2 class="t-h2">Use in&nbsp;products</h2>
-      <p class="text">The new system sped up&nbsp;work on&nbsp;Sandyq Prime, QR&nbsp;PAY and Chayla Group</p>
-      <ul class="bullets">
-        <li>Pana uses the system for new screens</li>
-        <li>Taza and Minmin were the first test products</li>
+      <h2 class="t-h2">What we achieved</h2>
+      <blockquote class="dala-quote"><p>“You can’t create a design system once and be done. You can only keep building it.” Viktor Teplov (OZON)</p></blockquote>
+      <p class="dala-copy">In Sandyq Prime, QR PAY and Chayla Group, the team built common screens faster using existing core components. Pana reused the same library for new screens.</p>
+      <ul class="dala-bullets">
+            <li>DalaDev Core shortened development time</li>
+            <li>Design became more consistent across products</li>
+            <li>The library is actively maintained</li>
+            <li>Adopting the design system made the team’s work more flexible and predictable</li>
+          </ul>
+      <ul class="tiles dala-figures" aria-label="The library in numbers">
+        <li class="tile"><span class="tile__num">58</span><p>token-based components</p></li>
+        <li class="tile"><span class="tile__num">2</span><p>modes in Variables: Mobile and Desktop</p></li>
+        <li class="tile"><span class="tile__num">10 → 2</span><p>days to set up a design system for a new project</p></li>
+        <li class="tile"><span class="tile__num">90%</span><p>time saved on recurring tasks</p></li>
       </ul>
-      <div class="box"><p>Today developers and designers don’t build interfaces from scratch&nbsp;— they use ready-made components. This saves 90% of&nbsp;the time on&nbsp;routine tasks</p></div>
-    </section>
-
-    <section class="card">
-      <p class="eyebrow">06</p>
-      <h2 class="t-h2">Takeaways</h2>
-      <ul class="bullets">
-        <li>DalaDev Core cut development time</li>
-        <li>Design became consistent across all products</li>
-        <li>The library file is&nbsp;kept up&nbsp;to&nbsp;date and maintained</li>
-        <li>Adopting the design system gave the team flexibility and predictability</li>
-      </ul>
-      <blockquote class="quote t-italic-m">“You can’t create a&nbsp;design system, you can only keep building&nbsp;it” Viktor Teplov (OZON)</blockquote>
-      <p class="text">I&nbsp;keep exploring new approaches: I&nbsp;read the Design Systems chat on&nbsp;Telegram and follow Figma updates and conferences</p>
     </section>
   </div>
 </main>
