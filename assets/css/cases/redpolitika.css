@@ -105,6 +105,7 @@
   .case-top { padding-top: 12px; padding-bottom: 16px; }
   .case { padding-top: 0; }
   .tiles.tiles--3 { grid-template-columns: 1fr; }
+  .redpolitika .case-results__metrics .tile__num { font-size: clamp(18px, 5.6vw, 26px); line-height: 1.35; }
   .rp-grid { grid-template-columns: 1fr; gap: 16px; }
   .rp-part, .rp-ba, .rp-claude { gap: 24px; }
   .topics__row { padding: 16px 0; }
