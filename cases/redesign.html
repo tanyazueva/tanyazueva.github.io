@@ -119,7 +119,12 @@ if (location.hostname === "tanyazu.com") {
           <button class="screens__tab" type="button" role="tab" id="tab-before" aria-controls="panel-before" aria-selected="false" tabindex="-1">Как было</button>
         </div>
         <div class="screens__frame">
-          <div class="screens__panel" role="tabpanel" id="panel-dark" aria-labelledby="tab-dark"><img src="../assets/img/redesign/rd_dark_figma.webp" width="1440" height="800" alt="Лента БАЗАР в&nbsp;новом дизайне, тёмная тема" loading="lazy"></div>
+          <div class="screens__panel" role="tabpanel" id="panel-dark" aria-labelledby="tab-dark">
+            <img src="../assets/img/redesign/rd_dark_figma.webp?v=2"
+              srcset="../assets/img/redesign/rd_dark_figma.webp?v=2 1440w, ../assets/img/redesign/rd_dark_figma_2x.webp 2880w"
+              sizes="(max-width: 760px) calc(100vw - 42px), (max-width: 1100px) calc(100vw - 162px), (max-width: 1440px) calc(100vw - 322px), 1118px"
+              width="1440" height="800" alt="Лента БАЗАР в&nbsp;новом дизайне, тёмная тема" loading="lazy">
+          </div>
           <div class="screens__panel" role="tabpanel" id="panel-light" aria-labelledby="tab-light" hidden><img src="../assets/img/redesign/rd_light.webp" width="1440" height="800" alt="Лента БАЗАР в&nbsp;новом дизайне, светлая тема" loading="lazy"></div>
           <div class="screens__panel" role="tabpanel" id="panel-before" aria-labelledby="tab-before" hidden><img src="../assets/img/redesign/rd_before.webp" width="1440" height="800" alt="Лента БАЗАР до&nbsp;редизайна" loading="lazy"></div>
         </div>
